@@ -1,0 +1,29 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Kernel.Index
+
+namespace AuLaw.Act.C2017A00043
+open AuLaw
+
+noncomputable def «1» : Sec := ⟨"/au/act/C2017A00043/1", .inForce, []⟩
+noncomputable def «10» : Sec := ⟨"/au/act/C2017A00043/10", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/b/i", .inForce), ("5/b/ii", .inForce), ("5/b/iii", .inForce), ("5/b/iv", .inForce), ("5/b/v", .inForce), ("5/c", .inForce), ("5/d", .inForce), ("5/e", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce), ("7", .inForce), ("7/a", .inForce), ("7/b", .inForce), ("7/c", .inForce), ("7/d", .inForce), ("8", .inForce), ("8/a", .inForce), ("8/b", .inForce)]⟩
+noncomputable def «11» : Sec := ⟨"/au/act/C2017A00043/11", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("5", .inForce)]⟩
+noncomputable def «12» : Sec := ⟨"/au/act/C2017A00043/12", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+noncomputable def «13» : Sec := ⟨"/au/act/C2017A00043/13", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «2» : Sec := ⟨"/au/act/C2017A00043/2", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «3» : Sec := ⟨"/au/act/C2017A00043/3", .inForce, []⟩
+noncomputable def «4» : Sec := ⟨"/au/act/C2017A00043/4", .inForce, []⟩
+noncomputable def «5» : Sec := ⟨"/au/act/C2017A00043/5", .inForce, []⟩
+noncomputable def «6» : Sec := ⟨"/au/act/C2017A00043/6", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «7» : Sec := ⟨"/au/act/C2017A00043/7", .inForce, [("def:ASIC", .inForce), ("def:audit entity", .inForce), ("def:audit entity/a", .inForce), ("def:audit entity/b", .inForce), ("def:audit entity/c", .inForce), ("def:audit entity/d", .inForce), ("def:audit entity/e", .inForce), ("def:audit entity/f", .inForce), ("def:company", .inForce), ("def:company/a", .inForce), ("def:company/b", .inForce), ("def:company/c", .inForce), ("def:company/d", .inForce), ("def:credit services entity", .inForce), ("def:credit services entity/a", .inForce), ("def:credit services entity/b", .inForce), ("def:credit services entity/b/i", .inForce), ("def:credit services entity/b/ii", .inForce), ("def:credit services entity/b/iii", .inForce), ("def:credit services entity/c", .inForce), ("def:credit services entity/d", .inForce), ("def:exempt entity", .inForce), ("def:financial services entity", .inForce), ("def:financial services entity/a", .inForce), ("def:financial services entity/b", .inForce), ("def:financial services entity/c", .inForce), ("def:financial services entity/c/i", .inForce), ("def:financial services entity/c/ii", .inForce), ("def:financial services entity/c/iii", .inForce), ("def:financial services entity/d", .inForce), ("def:financial services entity/e", .inForce), ("def:leviable entity", .inForce), ("def:leviable entity/a", .inForce), ("def:leviable entity/b", .inForce), ("def:liquidator entity", .inForce), ("def:liquidator entity/a", .inForce), ("def:liquidator entity/b", .inForce), ("def:market infrastructure entity", .inForce), ("def:market infrastructure entity/a", .inForce), ("def:market infrastructure entity/b", .inForce), ("def:market infrastructure entity/c", .inForce), ("def:market infrastructure entity/d", .inForce), ("def:market infrastructure entity/d/i", .inForce), ("def:market infrastructure entity/d/ii", .inForce), ("def:market infrastructure entity/e", .inForce), ("def:market infrastructure entity/f", .inForce), ("def:market infrastructure entity/g", .inForce), ("def:market infrastructure entity/ga", .inForce), ("def:market infrastructure entity/h", .inForce), ("def:market infrastructure entity/i", .inForce), ("def:market infrastructure entity/j", .inForce), ("def:market infrastructure entity/ja", .inForce), ("def:market infrastructure entity/ja/i", .inForce), ("def:market infrastructure entity/ja/ii", .inForce), ("def:market infrastructure entity/k", .inForce), ("def:person", .inForce), ("def:regulated entity", .inForce), ("def:regulated entity/a", .inForce), ("def:regulated entity/b", .inForce), ("def:regulated entity/c", .inForce), ("def:regulated entity/d", .inForce), ("def:regulated entity/e", .inForce), ("def:regulated entity/f", .inForce), ("def:regulated entity/g", .inForce), ("def:regulated entity/h", .inForce), ("def:regulatory costs", .inForce), ("def:RSE licensee", .inForce), ("def:sector", .inForce), ("def:sector/a", .inForce), ("def:sector/b", .inForce), ("def:sub", .inForce)]⟩
+noncomputable def «8» : Sec := ⟨"/au/act/C2017A00043/8", .inForce, []⟩
+noncomputable def «9» : Sec := ⟨"/au/act/C2017A00043/9", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/c", .inForce), ("5/d", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("9/a", .inForce), ("9/b", .inForce)]⟩
+
+namespace S0
+/-- The units of this file, in the order of the title's index. -/
+noncomputable def secs : List Sec := [«1», «10», «11», «12», «13», «2», «3», «4», «5», «6», «7», «8», «9»]
+/-- This file's part of the title's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/au/act/C2017A00043/", "", "", secs,
+  [⟨"1", ["1"]⟩, ⟨"10", ["10"]⟩, ⟨"11", ["11"]⟩, ⟨"12", ["12"]⟩, ⟨"13", ["13"]⟩, ⟨"2", ["2"]⟩, ⟨"3", ["3"]⟩, ⟨"4", ["4"]⟩, ⟨"5", ["5"]⟩, ⟨"6", ["6"]⟩, ⟨"7", ["7"]⟩, ⟨"8", ["8"]⟩, ⟨"9", ["9"]⟩], by decide +kernel⟩
+end S0
+
+end AuLaw.Act.C2017A00043

@@ -1,0 +1,42 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Kernel.Index
+
+namespace AuLaw.Instr.F2008L02216
+open AuLaw
+
+noncomputable def «sch1/1» : Sec := ⟨"/au/li/F2008L02216/sch1/1", .inForce, []⟩
+noncomputable def «sch1/2» : Sec := ⟨"/au/li/F2008L02216/sch1/2", .inForce, []⟩
+noncomputable def «sch1/3» : Sec := ⟨"/au/li/F2008L02216/sch1/3", .inForce, []⟩
+noncomputable def «sch1/4» : Sec := ⟨"/au/li/F2008L02216/sch1/4", .inForce, []⟩
+noncomputable def «sch1/5» : Sec := ⟨"/au/li/F2008L02216/sch1/5", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce)]⟩
+noncomputable def «sch1/6» : Sec := ⟨"/au/li/F2008L02216/sch1/6", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «sch1/7» : Sec := ⟨"/au/li/F2008L02216/sch1/7", .inForce, []⟩
+noncomputable def «sch1/8» : Sec := ⟨"/au/li/F2008L02216/sch1/8", .inForce, []⟩
+noncomputable def «sch1/9» : Sec := ⟨"/au/li/F2008L02216/sch1/9", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «sch1/10» : Sec := ⟨"/au/li/F2008L02216/sch1/10", .inForce, []⟩
+noncomputable def «sch1/11» : Sec := ⟨"/au/li/F2008L02216/sch1/11", .inForce, []⟩
+noncomputable def «sch1/12» : Sec := ⟨"/au/li/F2008L02216/sch1/12", .inForce, [("1", .inForce), ("1/def:ESA", .inForce), ("1/def:K", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «sch1/13» : Sec := ⟨"/au/li/F2008L02216/sch1/13", .inForce, []⟩
+noncomputable def «sch1/14» : Sec := ⟨"/au/li/F2008L02216/sch1/14", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «sch1/1~2» : Sec := ⟨"/au/li/F2008L02216/sch1/1~2", .inForce, [("1", .inForce), ("2", .inForce), ("2/def:RA", .inForce), ("2/def:RL", .inForce), ("2/def:UA", .inForce), ("2/def:UL", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «sch1/2~2» : Sec := ⟨"/au/li/F2008L02216/sch1/2~2", .inForce, [("1", .inForce), ("2", .inForce), ("2/def:expenditure", .inForce), ("2/def:expenditure/a", .inForce), ("2/def:expenditure/b", .inForce), ("2/def:expenditure/c", .inForce), ("2/def:expenditure/d", .inForce), ("2/def:index number", .inForce), ("2/def:most recent annual report of the NTC", .inForce), ("2/def:Year 1", .inForce), ("2/def:Year 2", .inForce), ("2/def:Year 3", .inForce), ("2/def:Year 4", .inForce), ("2/def:Year 5", .inForce), ("2/def:Year 6", .inForce), ("2/def:Year 7", .inForce), ("2/def:Year 8", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("6/def:Combined Adjusted Expenditure for Years 2 – 8", .inForce), ("6/def:Combined Adjusted Expenditure for Years 1 – 7", .inForce), ("4", .inForce), ("5", .inForce)]⟩
+noncomputable def «sch1/3~2» : Sec := ⟨"/au/li/F2008L02216/sch1/3~2", .inForce, [("1", .inForce), ("1/def:amount of adjusted expenditure", .inForce), ("1/def:Combined Expenditure", .inForce), ("1/def:Base Combined Expenditure", .inForce), ("1/def:Base Combined Expenditure/a", .inForce), ("1/def:Base Combined Expenditure/b", .inForce), ("2", .inForce)]⟩
+noncomputable def «sch2/1» : Sec := ⟨"/au/li/F2008L02216/sch2/1", .inForce, [("def:articulated bus", .inForce), ("def:axle", .inForce), ("def:axle group", .inForce), ("def:B", .inForce), ("def:B", .inForce), ("def:B", .inForce), ("def:B", .inForce), ("def:B", .inForce), ("def:bus", .inForce), ("def:bus (type 1)", .inForce), ("def:bus (type 2)", .inForce), ("def:bus (type 2)/a", .inForce), ("def:bus (type 2)/b", .inForce), ("def:compliance", .inForce), ("def:converter dolly", .inForce), ("def:dog trailer", .inForce), ("def:dog trailer/a", .inForce), ("def:dog trailer/b", .inForce), ("def:drawbar", .inForce), ("def:driver", .inForce), ("def:fifth wheel coupling", .inForce), ("def:financial year", .inForce), ("def:lead trailer", .inForce), ("def:load carrying vehicle", .inForce), ("def:loaded mass", .inForce), ("def:long combination truck", .inForce), ("def:low loader", .inForce), ("def:low loader dolly", .inForce), ("def:low loader dolly/a", .inForce), ("def:low loader dolly/b", .inForce), ("def:low loader dolly/c", .inForce), ("def:low loader dolly/d", .inForce), ("def:medium combination truck", .inForce), ("def:MRC (Mass Rating for Charging)", .inForce), ("def:MRC (Mass Rating for Charging)/a", .inForce), ("def:MRC (Mass Rating for Charging)/b", .inForce), ("def:multi", .inForce), ("def:nominated", .inForce), ("def:operating mass", .inForce), ("def:pig trailer", .inForce), ("def:pole type trailer", .inForce), ("def:pole type trailer/a", .inForce), ("def:pole type trailer/b", .inForce), ("def:prime mover", .inForce), ("def:quad", .inForce), ("def:Registration Authority", .inForce), ("def:road", .inForce), ("def:road related area", .inForce), ("def:road related area/a", .inForce), ("def:road related area/b", .inForce), ("def:road related area/c", .inForce), ("def:road related area/d", .inForce), ("def:road related area/e", .inForce), ("def:road related area/f", .inForce), ("def:semi trailer", .inForce), ("def:semi trailer/a", .inForce), ("def:semi trailer/b", .inForce), ("def:short combination prime mover", .inForce), ("def:short combination truck", .inForce), ("def:short combination truck/a", .inForce), ("def:short combination truck/b", .inForce), ("def:single axle", .inForce), ("def:single axle group", .inForce), ("def:special purpose vehicle", .inForce), ("def:special purpose vehicle/a", .inForce), ("def:special purpose vehicle/b", .inForce), ("def:special purpose vehicle/b/i", .inForce), ("def:special purpose vehicle/b/ii", .inForce), ("def:special purpose vehicle/b/iii", .inForce), ("def:special purpose vehicle/b/iv", .inForce), ("def:special purpose vehicle/c", .inForce), ("def:special purpose vehicle (type O)", .inForce), ("def:special purpose vehicle (type O)/a", .inForce), ("def:special purpose vehicle (type O)/b", .inForce), ("def:special purpose vehicle (type P)", .inForce), ("def:special purpose vehicle (type P)/a", .inForce), ("def:special purpose vehicle (type P)/b", .inForce), ("def:special purpose vehicle (type P)/c", .inForce), ("def:special purpose vehicle (type T)", .inForce), ("def:special purpose vehicle (type T)/a", .inForce), ("def:special purpose vehicle (type T)/b", .inForce), ("def:tandem axle group", .inForce), ("def:trailer", .inForce), ("def:tri", .inForce), ("def:truck", .inForce), ("def:truck (type 1)", .inForce), ("def:truck (type 1)/a", .inForce), ("def:truck (type 1)/b", .inForce), ("def:truck (type 1)/c", .inForce), ("def:truck (type 2)", .inForce), ("def:truck (type 2)/a", .inForce), ("def:truck (type 2)/b", .inForce), ("def:truck (type 2)/c", .inForce), ("def:twinsteer axle group", .inForce), ("def:twinsteer axle group/a", .inForce), ("def:twinsteer axle group/b", .inForce), ("def:twinsteer axle group/c", .inForce), ("def:twinsteer axle group/d", .inForce), ("def:vehicle", .inForce)]⟩
+noncomputable def «sch2/2» : Sec := ⟨"/au/li/F2008L02216/sch2/2", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce)]⟩
+noncomputable def «sch2/3» : Sec := ⟨"/au/li/F2008L02216/sch2/3", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «sch2/4» : Sec := ⟨"/au/li/F2008L02216/sch2/4", .inForce, [("def:goods", .inForce), ("def:passengers", .inForce)]⟩
+noncomputable def «sch3/1» : Sec := ⟨"/au/li/F2008L02216/sch3/1", .inForce, []⟩
+noncomputable def «sch3/2» : Sec := ⟨"/au/li/F2008L02216/sch3/2", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «1» : Sec := ⟨"/au/li/F2008L02216/1", .inForce, []⟩
+noncomputable def «2» : Sec := ⟨"/au/li/F2008L02216/2", .inForce, []⟩
+noncomputable def «3» : Sec := ⟨"/au/li/F2008L02216/3", .inForce, []⟩
+
+namespace S0
+/-- The units of this file, in the order of the title's index. -/
+noncomputable def secs : List Sec := [«sch1/1», «sch1/2», «sch1/3», «sch1/4», «sch1/5», «sch1/6», «sch1/7», «sch1/8», «sch1/9», «sch1/10», «sch1/11», «sch1/12», «sch1/13», «sch1/14», «sch1/1~2», «sch1/2~2», «sch1/3~2», «sch2/1», «sch2/2», «sch2/3», «sch2/4», «sch3/1», «sch3/2», «1», «2», «3»]
+/-- This file's part of the title's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/au/li/F2008L02216/", "", "", secs,
+  [⟨"", ["sch1/1", "sch1/2", "sch1/3", "sch1/4", "sch1/5", "sch1/6", "sch1/7", "sch1/8", "sch1/9", "sch1/10", "sch1/11", "sch1/12", "sch1/13", "sch1/14", "sch1/1~2", "sch1/2~2", "sch1/3~2", "sch2/1", "sch2/2", "sch2/3", "sch2/4", "sch3/1", "sch3/2"]⟩, ⟨"1", ["1"]⟩, ⟨"2", ["2"]⟩, ⟨"3", ["3"]⟩], by decide +kernel⟩
+end S0
+
+end AuLaw.Instr.F2008L02216

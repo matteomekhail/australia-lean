@@ -1,0 +1,30 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Kernel.Index
+
+namespace AuLaw.Instr.F2018L00276
+open AuLaw
+
+noncomputable def «1» : Sec := ⟨"/au/li/F2018L00276/1", .inForce, []⟩
+noncomputable def «10» : Sec := ⟨"/au/li/F2018L00276/10", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/def:total quantity overall", .inForce), ("2/def:total quantity overall/a", .inForce), ("2/def:total quantity overall/b", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/a/i", .inForce), ("3/a/ii", .inForce), ("3/a/iii", .inForce), ("3/b", .inForce), ("4", .inForce), ("4/def:total quantity overall", .inForce), ("4/def:total quantity overall/a", .inForce), ("4/def:total quantity overall/b", .inForce), ("5", .inForce)]⟩
+noncomputable def «11» : Sec := ⟨"/au/li/F2018L00276/11", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «12» : Sec := ⟨"/au/li/F2018L00276/12", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/a/i", .inForce), ("1/a/ii", .inForce), ("1/a/iii", .inForce), ("1/a/iv", .inForce), ("1/a/v", .inForce), ("1/a/vi", .inForce), ("1/a/vii", .inForce), ("1/a/viii", .inForce), ("1/b", .inForce), ("1/b/i", .inForce), ("1/b/ii", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("3/def:authorised person", .inForce)]⟩
+noncomputable def «13» : Sec := ⟨"/au/li/F2018L00276/13", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce)]⟩
+noncomputable def «14» : Sec := ⟨"/au/li/F2018L00276/14", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «2» : Sec := ⟨"/au/li/F2018L00276/2", .repealed, []⟩
+noncomputable def «3» : Sec := ⟨"/au/li/F2018L00276/3", .inForce, []⟩
+noncomputable def «4» : Sec := ⟨"/au/li/F2018L00276/4", .repealed, []⟩
+noncomputable def «5» : Sec := ⟨"/au/li/F2018L00276/5", .inForce, [("def:acquisition", .inForce), ("def:applicable whole cost", .inForce), ("def:applicable whole price", .inForce), ("def:associate", .inForce), ("def:condensate producer", .inForce), ("def:delivered by pipeline", .inForce), ("def:due", .inForce), ("def:due/a", .inForce), ("def:due/b", .inForce), ("def:effective credit day", .inForce), ("def:excisable quantity cost", .inForce), ("def:excisable quantity price", .inForce), ("def:f.o.b. contract", .inForce), ("def:f.o.b. contract/a", .inForce), ("def:f.o.b. contract/b", .inForce), ("def:f.o.b. contract/b/i", .inForce), ("def:f.o.b. contract/b/ii", .inForce), ("def:f.o.b. contract/b/iii", .inForce), ("def:f.o.b. contract/b/iv", .inForce), ("def:f.o.b. contract/b/v", .inForce), ("def:f.o.b. contract/b/vi", .inForce), ("def:f.o.b. contract/b/vii", .inForce), ("def:GST", .inForce), ("def:input tax credit", .inForce), ("def:maximum indicator interest rate", .inForce), ("def:mid", .inForce), ("def:number of credit days allowed", .inForce), ("def:relevant delivery price", .inForce), ("def:sale price", .inForce), ("def:sale price/a", .inForce), ("def:sale price/b", .inForce), ("def:supply", .inForce), ("def:the Act", .inForce)]⟩
+noncomputable def «6» : Sec := ⟨"/au/li/F2018L00276/6", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)]⟩
+noncomputable def «7» : Sec := ⟨"/au/li/F2018L00276/7", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «8» : Sec := ⟨"/au/li/F2018L00276/8", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/c/i", .inForce), ("2/c/ii", .inForce), ("2/c/iii", .inForce), ("2/c/iv", .inForce), ("2/c/v", .inForce), ("2/c/vi", .inForce), ("2/c/vii", .inForce), ("2/c/viii", .inForce), ("2/c/ix", .inForce), ("2/c/x", .inForce), ("2/c/xi", .inForce), ("2/c/xii", .inForce), ("2/c/xiii", .inForce), ("2/c/xiv", .inForce), ("2/c/xv", .inForce), ("2/c/xvi", .inForce), ("2/c/xvii", .inForce), ("2/c/xviii", .inForce), ("2/c/xix", .inForce), ("2/c/xx", .inForce), ("2/c/xxi", .inForce), ("2/c/xxii", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("2/e/i", .inForce), ("2/e/ii", .inForce), ("2/e/iii", .inForce), ("2/f", .inForce), ("2/g", .inForce), ("2/g/i", .inForce), ("2/g/ii", .inForce), ("2/h", .inForce), ("2/h/i", .inForce), ("2/h/ii", .inForce), ("2/h/iii", .inForce), ("2/h/iv", .inForce), ("2/h/v", .inForce), ("2/h/vi", .inForce), ("2/h/vii", .inForce), ("2/h/viii", .inForce), ("2/h/ix", .inForce), ("2/h/x", .inForce), ("2/h/xi", .inForce), ("2/h/xii", .inForce), ("2/h/xiii", .inForce), ("2/h/xiv", .inForce), ("2/h/xv", .inForce), ("2/h/xvi", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("5", .inForce)]⟩
+noncomputable def «9» : Sec := ⟨"/au/li/F2018L00276/9", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/def:interest rate", .inForce), ("2/def:interest rate/a", .inForce), ("2/def:interest rate/b", .inForce), ("2/def:number of days in the applicable year", .inForce), ("2/def:number of days in the applicable year/a", .inForce), ("2/def:number of days in the applicable year/b", .inForce), ("2/def:number of days in the applicable year/b/i", .inForce), ("2/def:number of days in the applicable year/b/ii", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/def:IR", .inForce), ("3/def:RDP", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/b/i", .inForce), ("4/b/ii", .inForce)]⟩
+
+namespace S0
+/-- The units of this file, in the order of the title's index. -/
+noncomputable def secs : List Sec := [«1», «10», «11», «12», «13», «14», «2», «3», «4», «5», «6», «7», «8», «9»]
+/-- This file's part of the title's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/au/li/F2018L00276/", "", "", secs,
+  [⟨"1", ["1"]⟩, ⟨"10", ["10"]⟩, ⟨"11", ["11"]⟩, ⟨"12", ["12"]⟩, ⟨"13", ["13"]⟩, ⟨"14", ["14"]⟩, ⟨"2", ["2"]⟩, ⟨"3", ["3"]⟩, ⟨"4", ["4"]⟩, ⟨"5", ["5"]⟩, ⟨"6", ["6"]⟩, ⟨"7", ["7"]⟩, ⟨"8", ["8"]⟩, ⟨"9", ["9"]⟩], by decide +kernel⟩
+end S0
+
+end AuLaw.Instr.F2018L00276

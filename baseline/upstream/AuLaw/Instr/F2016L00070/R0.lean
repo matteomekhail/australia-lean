@@ -1,0 +1,72 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Const.S0
+import AuLaw.Instr.F2016L00070.S0
+
+namespace AuLaw.Instr.F2016L00070.Refs0
+open AuLaw
+
+/-- Cross-references read from the words of this title, each to a unit or subdivision in force. -/
+noncomputable def refs : List Ref := [
+  ⟨⟨AuLaw.Instr.F2016L00070.«9», "2", some 10⟩, ⟨AuLaw.Instr.F2016L00070.«9», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«11», "2", some 1⟩, ⟨AuLaw.Instr.F2016L00070.«11», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«11», "4", some 8⟩, ⟨AuLaw.Instr.F2016L00070.«11», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«15», "2", some 1⟩, ⟨AuLaw.Instr.F2016L00070.«15», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«15», "4", some 9⟩, ⟨AuLaw.Instr.F2016L00070.«15», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«19», "4", some 16⟩, ⟨AuLaw.Instr.F2016L00070.«19», "3/m", some 15⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«19», "5/a", some 18⟩, ⟨AuLaw.Instr.F2016L00070.«19», "3", some 2⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«19», "7", some 26⟩, ⟨AuLaw.Instr.F2016L00070.«20», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«20», "2", some 1⟩, ⟨AuLaw.Instr.F2016L00070.«19», "3/g", some 9⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«20», "3", some 2⟩, ⟨AuLaw.Instr.F2016L00070.«19», "3/k", some 13⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«20», "4", some 3⟩, ⟨AuLaw.Instr.F2016L00070.«19», "3/l", some 14⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«20», "6", some 7⟩, ⟨AuLaw.Instr.F2016L00070.«20», "5", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«22», "4", some 8⟩, ⟨AuLaw.Instr.F2016L00070.«19», "3", some 2⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«23», "1", some 0⟩, ⟨AuLaw.Instr.F2016L00070.«23», "5", some 10⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«23», "2", some 1⟩, ⟨AuLaw.Instr.F2016L00070.«23», "5", some 10⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«23», "5/a", some 11⟩, ⟨AuLaw.Instr.F2016L00070.«23», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«23», "5/b", some 12⟩, ⟨AuLaw.Instr.F2016L00070.«23», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«27», "1/d", some 4⟩, ⟨AuLaw.Instr.F2016L00070.«25», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«27», "1/e", some 5⟩, ⟨AuLaw.Instr.F2016L00070.«25», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«27», "3", some 15⟩, ⟨AuLaw.Instr.F2016L00070.«27», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«27», "4", some 18⟩, ⟨AuLaw.Instr.F2016L00070.«27», "3", some 15⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«27», "4", some 18⟩, ⟨AuLaw.Instr.F2016L00070.«27», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«27», "4/a", some 19⟩, ⟨AuLaw.Instr.F2016L00070.«27», "3", some 15⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«27», "4/c", some 21⟩, ⟨AuLaw.Instr.F2016L00070.«27», "3", some 15⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«35», "1/b", some 2⟩, ⟨AuLaw.Instr.F2016L00070.«35», "2", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«38», "1", some 0⟩, ⟨AuLaw.Instr.F2016L00070.«38», "5", some 10⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«38», "2", some 1⟩, ⟨AuLaw.Instr.F2016L00070.«38», "5", some 10⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«38», "5/a", some 11⟩, ⟨AuLaw.Instr.F2016L00070.«38», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«38», "5/b", some 12⟩, ⟨AuLaw.Instr.F2016L00070.«38», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«42», "1/e", some 9⟩, ⟨AuLaw.Instr.F2016L00070.«40», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«42», "3/a", some 12⟩, ⟨AuLaw.Instr.F2016L00070.«46», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«43», "2", some 1⟩, ⟨AuLaw.Instr.F2016L00070.«43», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«43», "3", some 5⟩, ⟨AuLaw.Instr.F2016L00070.«43», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«44», "2/a", some 2⟩, ⟨AuLaw.Instr.F2016L00070.«19», "3/a", some 3⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«44», "4", some 23⟩, ⟨AuLaw.Instr.F2016L00070.«44», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«46», "4", some 5⟩, ⟨AuLaw.Instr.F2016L00070.«46», "1/b", some 2⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«48», "2/a", some 2⟩, ⟨AuLaw.Instr.F2016L00070.«19», "3/e", some 7⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«48», "4", some 15⟩, ⟨AuLaw.Instr.F2016L00070.«48», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«48», "5", some 16⟩, ⟨AuLaw.Instr.F2016L00070.«48», "3/a", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«50», "2", some 1⟩, ⟨AuLaw.Instr.F2016L00070.«20», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«50», "4", some 12⟩, ⟨AuLaw.Instr.F2016L00070.«50», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«51», "b", some 6⟩, ⟨AuLaw.Instr.F2016L00070.«51», "a", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«54», "3", some 2⟩, ⟨AuLaw.Instr.F2016L00070.«54», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«57», "2", some 1⟩, ⟨AuLaw.Instr.F2016L00070.«57», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«59», "1", some 0⟩, ⟨AuLaw.Instr.F2016L00070.«59», "4", some 3⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«59», "2", some 1⟩, ⟨AuLaw.Instr.F2016L00070.«59», "4", some 3⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«59», "4/a", some 4⟩, ⟨AuLaw.Instr.F2016L00070.«59», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«59», "4/b", some 5⟩, ⟨AuLaw.Instr.F2016L00070.«59», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«64», "3", some 4⟩, ⟨AuLaw.Instr.F2016L00070.«64», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«64», "4", some 5⟩, ⟨AuLaw.Instr.F2016L00070.«64», "3", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«70», "3", some 4⟩, ⟨AuLaw.Instr.F2016L00070.«70», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«72», "def:exempt matter", some 4⟩, ⟨AuLaw.Instr.F2016L00070.«81», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«72», "def:transfer day", some 13⟩, ⟨AuLaw.Instr.F2016L00070.«73», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«75», "2", some 1⟩, ⟨AuLaw.Instr.F2016L00070.«74», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«80», "2", some 3⟩, ⟨AuLaw.Instr.F2016L00070.«74», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«82», "", none⟩, ⟨AuLaw.Instr.F2016L00070.«76», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«83», "1", some 0⟩, ⟨AuLaw.Instr.F2016L00070.«36», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«83», "2", some 1⟩, ⟨AuLaw.Instr.F2016L00070.«83», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«83», "3", some 2⟩, ⟨AuLaw.Instr.F2016L00070.«83», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2016L00070.«84», "1", some 0⟩, ⟨AuLaw.Const.«51», "xxxi", some 31⟩⟩]
+theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
+
+end AuLaw.Instr.F2016L00070.Refs0

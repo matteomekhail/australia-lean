@@ -1,0 +1,23 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Kernel.Index
+
+namespace AuLaw.Act.C2009A00135
+open AuLaw
+
+noncomputable def «1» : Sec := ⟨"/au/act/C2009A00135/1", .inForce, []⟩
+noncomputable def «2» : Sec := ⟨"/au/act/C2009A00135/2", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «3» : Sec := ⟨"/au/act/C2009A00135/3", .inForce, []⟩
+noncomputable def «4» : Sec := ⟨"/au/act/C2009A00135/4", .inForce, [("1", .inForce), ("1/def:appeal or review proceedings", .inForce), ("1/def:carried over instrument", .inForce), ("1/def:carried over instrument/a", .inForce), ("1/def:carried over instrument/b", .inForce), ("1/def:carried over instrument/c", .inForce), ("1/def:carried over provision", .inForce), ("1/def:carried over provision/a", .inForce), ("1/def:carried over provision/b", .inForce), ("1/def:Chapter", .inForce), ("1/def:civil penalty provision", .inForce), ("1/def:civil penalty provision/a", .inForce), ("1/def:civil penalty provision/b", .inForce), ("1/def:commencement", .inForce), ("1/def:contract or other instrument", .inForce), ("1/def:corresponds", .inForce), ("1/def:enforcement proceedings", .inForce), ("1/def:enforcement proceedings/a", .inForce), ("1/def:enforcement proceedings/b", .inForce), ("1/def:interlocutory application", .inForce), ("1/def:interlocutory application/a", .inForce), ("1/def:interlocutory application/b", .inForce), ("1/def:interlocutory application/b/i", .inForce), ("1/def:interlocutory application/b/ii", .inForce), ("1/def:interlocutory application/b/iii", .inForce), ("1/def:interlocutory order", .inForce), ("1/def:interlocutory order/a", .inForce), ("1/def:interlocutory order/b", .inForce), ("1/def:interlocutory proceedings", .inForce), ("1/def:interlocutory proceedings/a", .inForce), ("1/def:interlocutory proceedings/b", .inForce), ("1/def:liability", .inForce), ("1/def:made", .inForce), ("1/def:National Credit Act", .inForce), ("1/def:new Credit Code", .inForce), ("1/def:new Credit Code/a", .inForce), ("1/def:new Credit Code/b", .inForce), ("1/def:old Credit Code", .inForce), ("1/def:old Credit Code/a", .inForce), ("1/def:old Credit Code/b", .inForce), ("1/def:old Credit Code/c", .inForce), ("1/def:old Credit Code/d", .inForce), ("1/def:old Credit Code/e", .inForce), ("1/def:old Credit Code/f", .inForce), ("1/def:old Credit Code/g", .inForce), ("1/def:old Credit Code/h", .inForce), ("1/def:old right or liability", .inForce), ("1/def:order", .inForce), ("1/def:preserved instrument", .inForce), ("1/def:primary proceedings", .inForce), ("1/def:proceedings", .inForce), ("1/def:registered", .inForce), ("1/def:registered person", .inForce), ("1/def:registered to engage in a credit activity", .inForce), ("1/def:registrable corporation", .inForce), ("1/def:registration", .inForce), ("1/def:representative", .inForce), ("1/def:representative/a", .inForce), ("1/def:representative/a/i", .inForce), ("1/def:representative/a/ii", .inForce), ("1/def:representative/a/iii", .inForce), ("1/def:representative/a/iv", .inForce), ("1/def:representative/b", .inForce), ("1/def:representative/b/i", .inForce), ("1/def:representative/b/ii", .inForce), ("1/def:representative/b/iii", .inForce), ("1/def:right", .inForce), ("1/def:sale contract", .inForce), ("1/def:substituted right or liability", .inForce), ("1/def:this Act", .inForce), ("1/def:transition end day", .inForce), ("1/def:tribunal", .inForce), ("2", .inForce)]⟩
+noncomputable def «5» : Sec := ⟨"/au/act/C2009A00135/5", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/c/i", .inForce), ("2/c/ii", .inForce), ("2/c/iii", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «6» : Sec := ⟨"/au/act/C2009A00135/6", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/c", .inForce), ("5/c/i", .inForce), ("5/c/ii", .inForce), ("6", .inForce)]⟩
+noncomputable def «7» : Sec := ⟨"/au/act/C2009A00135/7", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+
+namespace S0
+/-- The units of this file, in the order of the title's index. -/
+noncomputable def secs : List Sec := [«1», «2», «3», «4», «5», «6», «7»]
+/-- This file's part of the title's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/au/act/C2009A00135/", "", "", secs,
+  [⟨"1", ["1"]⟩, ⟨"2", ["2"]⟩, ⟨"3", ["3"]⟩, ⟨"4", ["4"]⟩, ⟨"5", ["5"]⟩, ⟨"6", ["6"]⟩, ⟨"7", ["7"]⟩], by decide +kernel⟩
+end S0
+
+end AuLaw.Act.C2009A00135

@@ -1,0 +1,13 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Act.C2004A03349.S0
+import AuLaw.Act.C2004A03847.S0
+
+namespace AuLaw.Act.C2004A03847.Refs0
+open AuLaw
+
+/-- Cross-references read from the words of this title, each to a unit or subdivision in force. -/
+noncomputable def refs : List Ref := [
+  ⟨⟨AuLaw.Act.C2004A03847.«3», "", none⟩, ⟨AuLaw.Act.C2004A03349.«5», "4", some 4⟩⟩]
+theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
+
+end AuLaw.Act.C2004A03847.Refs0

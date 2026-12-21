@@ -1,0 +1,92 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Act.C1901A00002.S0
+import AuLaw.Act.C1914A00012.S2
+import AuLaw.Act.C1953A00095.S0
+import AuLaw.Act.C2004A00100.S0
+import AuLaw.Act.C2004A00101.S0
+import AuLaw.Act.C2004A04868.S0
+
+namespace AuLaw.Act.C2004A00100.Refs0
+open AuLaw
+
+/-- Cross-references read from the words of this title, each to a unit or subdivision in force. -/
+noncomputable def refs : List Ref := [
+  ⟨⟨AuLaw.Act.C2004A00100.«3», "def:authorised officer", some 1⟩, ⟨AuLaw.Act.C2004A00100.«8M», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«3», "def:Chief Executive Medicare", some 6⟩, ⟨AuLaw.Act.C2004A00100.«4», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«3», "def:Departmental employee/a", some 17⟩, ⟨AuLaw.Act.C2004A00100.«3», "def:Departmental employee/b", some 18⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«3», "def:medicare functions", some 24⟩, ⟨AuLaw.Act.C2004A00100.«6», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«3», "def:medicare program", some 25⟩, ⟨AuLaw.Act.C2004A00100.«41G», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«3», "def:relevant civil contravention", some 33⟩, ⟨AuLaw.Act.C2004A00101.«124B», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«3», "def:relevant offence", some 34⟩, ⟨AuLaw.Act.C2004A00100.«3A», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«3», "def:service delivery functions", some 37⟩, ⟨AuLaw.Act.C2004A00100.«7», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«3A», "1/h", some 11⟩, ⟨AuLaw.Act.C1914A00012.«6», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«3A», "1/h", some 11⟩, ⟨AuLaw.Act.C2004A04868.«sch/11.1», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«4A», "2", some 5⟩, ⟨AuLaw.Act.C2004A00100.«4A», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«5», "1/a", some 1⟩, ⟨AuLaw.Act.C2004A00100.«6», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«5», "1/b", some 2⟩, ⟨AuLaw.Act.C2004A00100.«7», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«5», "6", some 9⟩, ⟨AuLaw.Act.C2004A00100.«5», "3", some 6⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«5», "7", some 10⟩, ⟨AuLaw.Act.C2004A00100.«5», "3", some 6⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«5», "8", some 11⟩, ⟨AuLaw.Act.C2004A00100.«5», "1/e", some 4⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«5», "11", some 14⟩, ⟨AuLaw.Act.C2004A00100.«5», "10", some 13⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«5», "14", some 17⟩, ⟨AuLaw.Act.C2004A00100.«5», "1/e", some 4⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8AC», "1A", some 1⟩, ⟨AuLaw.Act.C2004A00100.«5», "3", some 6⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8AE», "6", some 9⟩, ⟨AuLaw.Act.C2004A00100.«8AD», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8N», "4", some 5⟩, ⟨AuLaw.Act.C2004A00100.«8N», "3", some 4⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8N», "6", some 7⟩, ⟨AuLaw.Act.C2004A00100.«8N», "4", some 5⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8P», "3", some 4⟩, ⟨AuLaw.Act.C2004A00100.«8P», "4", some 7⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8Q», "1/d", some 4⟩, ⟨AuLaw.Act.C2004A00100.«8P», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8Q», "2", some 5⟩, ⟨AuLaw.Act.C2004A00100.«8Q», "1/b", some 2⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8R», "1", some 0⟩, ⟨AuLaw.Act.C2004A00100.«8P», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8R», "2", some 3⟩, ⟨AuLaw.Act.C2004A00100.«8R», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8RA», "1/a", some 1⟩, ⟨AuLaw.Act.C2004A00100.«8P», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8RA», "1/b", some 2⟩, ⟨AuLaw.Act.C2004A00100.«8P», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8RA», "2/a", some 4⟩, ⟨AuLaw.Act.C2004A00101.«124F», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8RA», "2/b", some 5⟩, ⟨AuLaw.Act.C2004A00101.«124FF», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8RA», "2/c", some 6⟩, ⟨AuLaw.Act.C1953A00095.«133», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8U», "1/b", some 2⟩, ⟨AuLaw.Act.C2004A00100.«8V», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8U», "2", some 3⟩, ⟨AuLaw.Act.C2004A00100.«8U», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8U», "4", some 5⟩, ⟨AuLaw.Act.C2004A00100.«8U», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8U», "6", some 11⟩, ⟨AuLaw.Act.C2004A00100.«8L», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8V», "1/e", some 5⟩, ⟨AuLaw.Act.C2004A00100.«8V», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8V», "1/f", some 6⟩, ⟨AuLaw.Act.C2004A00100.«8V», "2", some 7⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8V», "2", some 7⟩, ⟨AuLaw.Act.C2004A00100.«8V», "1/f", some 6⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8V», "3", some 12⟩, ⟨AuLaw.Act.C2004A00100.«8V», "1/f", some 6⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8X», "2/b", some 6⟩, ⟨AuLaw.Act.C2004A00100.«8Y», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8Y», "2/b", some 5⟩, ⟨AuLaw.Act.C2004A00100.«8L», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8Z», "1", some 0⟩, ⟨AuLaw.Act.C2004A00100.«8Y», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8Z», "2", some 1⟩, ⟨AuLaw.Act.C2004A00100.«8Y», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZA», "1", some 0⟩, ⟨AuLaw.Act.C2004A00100.«8Z», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZA», "4", some 11⟩, ⟨AuLaw.Act.C2004A00100.«8ZA», "3", some 8⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZA», "4/b", some 13⟩, ⟨AuLaw.Act.C2004A00100.«8Y», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZF», "3", some 6⟩, ⟨AuLaw.Act.C2004A00100.«8ZF», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZF», "4", some 9⟩, ⟨AuLaw.Act.C2004A00100.«8ZF», "3/a", some 7⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZG», "5", some 16⟩, ⟨AuLaw.Act.C2004A00100.«8ZG», "4/a", some 14⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZG», "5/a", some 17⟩, ⟨AuLaw.Act.C2004A00100.«8ZG», "4/b", some 15⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZGA», "1", some 0⟩, ⟨AuLaw.Act.C2004A00100.«8ZF», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZGA», "5", some 12⟩, ⟨AuLaw.Act.C2004A00100.«8ZGA», "4/a", some 10⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZGA», "5/a", some 13⟩, ⟨AuLaw.Act.C2004A00100.«8ZGA», "4/b", some 11⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZGB», "1/a/ii", some 3⟩, ⟨AuLaw.Act.C2004A00100.«8ZF», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZGB», "1/b", some 5⟩, ⟨AuLaw.Act.C2004A00100.«8ZGB», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZGB», "1/c/i", some 7⟩, ⟨AuLaw.Act.C2004A00100.«8ZGB», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZGB», "1/c/ii", some 8⟩, ⟨AuLaw.Act.C2004A00100.«8ZGB», "1/b", some 5⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZGB», "1/c/iii", some 9⟩, ⟨AuLaw.Act.C2004A00100.«8ZG», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZGC», "1/a", some 1⟩, ⟨AuLaw.Act.C2004A00100.«8ZG», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZGC», "1/d", some 4⟩, ⟨AuLaw.Act.C2004A00100.«8ZG», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZH», "1/a", some 1⟩, ⟨AuLaw.Act.C2004A00100.«8ZF», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZK», "1", some 0⟩, ⟨AuLaw.Act.C2004A00100.«8ZF», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZL», "1", some 0⟩, ⟨AuLaw.Act.C2004A00100.«8ZL», "2", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZL», "2", some 3⟩, ⟨AuLaw.Act.C2004A00100.«8ZG», "4/b", some 15⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«8ZP», "a", some 0⟩, ⟨AuLaw.Act.C2004A00100.«8Z», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«41C», "7", some 26⟩, ⟨AuLaw.Act.C2004A00100.«41C», "9", some 32⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«41C», "8/a", some 30⟩, ⟨AuLaw.Act.C2004A00100.«41C», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«41C», "11", some 34⟩, ⟨AuLaw.Act.C2004A00100.«41C», "10", some 33⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«41CA», "2", some 1⟩, ⟨AuLaw.Act.C2004A00100.«41CA», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«41CA», "4", some 3⟩, ⟨AuLaw.Act.C1901A00002.«33», "3", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«41CA», "5", some 4⟩, ⟨AuLaw.Act.C2004A00100.«41CA», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«41CA», "7", some 9⟩, ⟨AuLaw.Act.C2004A00100.«41CA», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«41D», "", none⟩, ⟨AuLaw.Act.C2004A00100.«41C», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«43», "4", some 3⟩, ⟨AuLaw.Act.C2004A00100.«43», "3", some 2⟩⟩,
+  ⟨⟨AuLaw.Act.C2004A00100.«43», "6", some 5⟩, ⟨AuLaw.Act.C2004A00100.«43», "5", some 4⟩⟩]
+theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
+
+end AuLaw.Act.C2004A00100.Refs0

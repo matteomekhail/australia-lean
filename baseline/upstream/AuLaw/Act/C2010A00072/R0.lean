@@ -1,0 +1,116 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Act.C1903A00020.S0
+import AuLaw.Act.C2004A00100.S0
+import AuLaw.Act.C2004A01224.S0
+import AuLaw.Act.C2004A01285.S0
+import AuLaw.Act.C2004A03268.S0
+import AuLaw.Act.C2004A03712.S0
+import AuLaw.Act.C2006A00135.S0
+import AuLaw.Act.C2010A00072.S0
+import AuLaw.Act.C2013A00123.S0
+import AuLaw.Act.C2019A00041.S0
+import AuLaw.Const.S0
+
+namespace AuLaw.Act.C2010A00072.Refs0
+open AuLaw
+
+/-- Cross-references read from the words of this title, each to a unit or subdivision in force. -/
+noncomputable def refs : List Ref := [
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:data standard", some 12⟩, ⟨AuLaw.Act.C2010A00072.«31AC», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:Defence Department/a", some 16⟩, ⟨AuLaw.Act.C1903A00020.«1», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:health administration", some 28⟩, ⟨AuLaw.Act.C2010A00072.«7A», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:health administration entity", some 29⟩, ⟨AuLaw.Act.C2010A00072.«7B», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:healthcare", some 30⟩, ⟨AuLaw.Act.C2004A03712.«6», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:healthcare identifier", some 31⟩, ⟨AuLaw.Act.C2010A00072.«9», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:Healthcare Provider Directory", some 36⟩, ⟨AuLaw.Act.C2010A00072.«31», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:Healthcare Provider Directory Operator", some 37⟩, ⟨AuLaw.Act.C2010A00072.«6A», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:healthcare support service provider/b", some 44⟩, ⟨AuLaw.Act.C2010A00072.«9», "2", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:healthcare support service provider/b", some 44⟩, ⟨AuLaw.Act.C2010A00072.«9A», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:health information", some 46⟩, ⟨AuLaw.Act.C2004A03712.«6», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:identified healthcare provider organisation", some 54⟩, ⟨AuLaw.Act.C2010A00072.«9», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:identified healthcare provider organisation", some 54⟩, ⟨AuLaw.Act.C2010A00072.«9A», "2", some 6⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:identified healthcare support service provider", some 55⟩, ⟨AuLaw.Act.C2010A00072.«9», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:identified healthcare support service provider", some 55⟩, ⟨AuLaw.Act.C2010A00072.«9BA», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:identified individual healthcare provider/a", some 57⟩, ⟨AuLaw.Act.C2010A00072.«9», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:identified individual healthcare provider/a", some 57⟩, ⟨AuLaw.Act.C2010A00072.«9A», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:identified individual healthcare provider/b", some 58⟩, ⟨AuLaw.Act.C2010A00072.«9», "2", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:identifying information", some 59⟩, ⟨AuLaw.Act.C2010A00072.«7», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:national registration authority", some 75⟩, ⟨AuLaw.Act.C2010A00072.«8», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:network", some 77⟩, ⟨AuLaw.Act.C2010A00072.«9A», "4", some 24⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:network organisation", some 78⟩, ⟨AuLaw.Act.C2010A00072.«9A», "6", some 30⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:organisation maintenance officer/a", some 81⟩, ⟨AuLaw.Act.C2010A00072.«9A», "8", some 38⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:organisation maintenance officer/b", some 82⟩, ⟨AuLaw.Act.C2010A00072.«9BA», "3", some 8⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:responsible officer/a", some 97⟩, ⟨AuLaw.Act.C2010A00072.«9A», "7", some 31⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:responsible officer/b", some 98⟩, ⟨AuLaw.Act.C2010A00072.«9BA», "2", some 4⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:seed organisation", some 101⟩, ⟨AuLaw.Act.C2010A00072.«9A», "5", some 27⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:service operator", some 102⟩, ⟨AuLaw.Act.C2010A00072.«6», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:Veterans’ Affairs Department/a/i", some 117⟩, ⟨AuLaw.Act.C2006A00135.«1», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:Veterans’ Affairs Department/a/ii", some 118⟩, ⟨AuLaw.Act.C2004A01285.«1», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:Veterans’ Affairs Department/a/iia", some 119⟩, ⟨AuLaw.Act.C2019A00041.«1», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«5», "1/def:Veterans’ Affairs Department/a/iii", some 120⟩, ⟨AuLaw.Act.C2004A03268.«1», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«7B», "2", some 1⟩, ⟨AuLaw.Act.C2010A00072.«7B», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«7B», "5", some 4⟩, ⟨AuLaw.Act.C2010A00072.«7B», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9», "1/a", some 1⟩, ⟨AuLaw.Act.C2010A00072.«9A», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9A», "1", some 0⟩, ⟨AuLaw.Act.C2010A00072.«9», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9A», "1/b/ii", some 4⟩, ⟨AuLaw.Act.C2010A00072.«9A», "11", some 55⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9A», "2", some 6⟩, ⟨AuLaw.Act.C2010A00072.«9», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9A», "3", some 14⟩, ⟨AuLaw.Act.C2010A00072.«9», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9A», "9", some 48⟩, ⟨AuLaw.Act.C2010A00072.«9», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9A», "9", some 48⟩, ⟨AuLaw.Act.C2010A00072.«9A», "2", some 6⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9A», "9/ab/i", some 51⟩, ⟨AuLaw.Act.C2010A00072.«9», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9A», "9/ab/i", some 51⟩, ⟨AuLaw.Act.C2010A00072.«9A», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9A», "9/ab/ii", some 52⟩, ⟨AuLaw.Act.C2010A00072.«9», "2", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9A», "11/d", some 59⟩, ⟨AuLaw.Act.C2010A00072.«9A», "11/a", some 56⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9BA», "1", some 0⟩, ⟨AuLaw.Act.C2010A00072.«9», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9BA», "1/a", some 1⟩, ⟨AuLaw.Act.C2010A00072.«9A», "2", some 6⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9BA», "3", some 8⟩, ⟨AuLaw.Act.C2010A00072.«9BA», "2/a", some 5⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9B», "1/b", some 2⟩, ⟨AuLaw.Act.C2010A00072.«9A», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9B», "2/b", some 5⟩, ⟨AuLaw.Act.C2010A00072.«9A», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9CA», "1/b", some 2⟩, ⟨AuLaw.Act.C2010A00072.«10», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9CA», "3", some 4⟩, ⟨AuLaw.Act.C2010A00072.«10», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9C», "1", some 0⟩, ⟨AuLaw.Act.C2010A00072.«9», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9C», "5", some 6⟩, ⟨AuLaw.Act.C2010A00072.«9C», "4", some 5⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«9C», "8", some 11⟩, ⟨AuLaw.Act.C2010A00072.«9C», "6", some 7⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«20», "4A", some 11⟩, ⟨AuLaw.Act.C2010A00072.«20», "4", some 10⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«25D», "4A", some 11⟩, ⟨AuLaw.Act.C2010A00072.«25D», "4", some 10⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«25E», "3A/a/iii", some 13⟩, ⟨AuLaw.Act.C2010A00072.«21», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«25E», "4/a", some 16⟩, ⟨AuLaw.Act.C2010A00072.«25E», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«26», "1/a", some 1⟩, ⟨AuLaw.Act.C2010A00072.«9B», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«26», "1/b", some 2⟩, ⟨AuLaw.Act.C2010A00072.«10», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«26», "2", some 5⟩, ⟨AuLaw.Act.C2010A00072.«26», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«26», "3/c/ii", some 11⟩, ⟨AuLaw.Act.C2004A03712.«16», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«26», "3/d", some 12⟩, ⟨AuLaw.Act.C2004A03712.«16A», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«26», "5", some 19⟩, ⟨AuLaw.Act.C2010A00072.«26», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«26», "6/a", some 21⟩, ⟨AuLaw.Act.C2010A00072.«26», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«29», "3", some 4⟩, ⟨AuLaw.Act.C2004A03712.«33C», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«31», "3", some 7⟩, ⟨AuLaw.Act.C2010A00072.«31», "8", some 30⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«31», "6", some 28⟩, ⟨AuLaw.Act.C2010A00072.«31», "5", some 27⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«31», "7", some 29⟩, ⟨AuLaw.Act.C2010A00072.«31», "5", some 27⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«31», "9", some 31⟩, ⟨AuLaw.Act.C2010A00072.«31», "8", some 30⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«31AC», "1", some 0⟩, ⟨AuLaw.Act.C2010A00072.«31AD», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«31AC», "2", some 7⟩, ⟨AuLaw.Act.C2010A00072.«31AE», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«31AC», "3", some 11⟩, ⟨AuLaw.Act.C2010A00072.«31AE», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«31AC», "3", some 11⟩, ⟨AuLaw.Act.C2010A00072.«31AC», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«31AC», "4", some 12⟩, ⟨AuLaw.Act.C2010A00072.«31AC», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«31AC», "5", some 13⟩, ⟨AuLaw.Act.C2010A00072.«31AE», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«31AC», "6", some 14⟩, ⟨AuLaw.Act.C2010A00072.«31AC», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«31AD», "", none⟩, ⟨AuLaw.Act.C2010A00072.«31AC», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«32», "2", some 1⟩, ⟨AuLaw.Act.C2010A00072.«32», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«34», "4", some 7⟩, ⟨AuLaw.Act.C2013A00123.«46», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«36», "c/i", some 17⟩, ⟨AuLaw.Act.C2010A00072.«36», "b", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«36», "c/i", some 17⟩, ⟨AuLaw.Act.C2010A00072.«36», "baa", some 6⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«36», "c/i", some 17⟩, ⟨AuLaw.Act.C2010A00072.«36», "ba", some 9⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«36», "c/i", some 17⟩, ⟨AuLaw.Act.C2010A00072.«36», "bb", some 12⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«36A», "c/i", some 8⟩, ⟨AuLaw.Act.C2010A00072.«36A», "b", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«36A», "c/i", some 8⟩, ⟨AuLaw.Act.C2010A00072.«36A», "ba", some 4⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«36AB», "c/i", some 5⟩, ⟨AuLaw.Act.C2010A00072.«36AB», "b", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«36E», "3/b", some 9⟩, ⟨AuLaw.Act.C2004A00100.«8AC», "3", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«38», "3", some 5⟩, ⟨AuLaw.Const.«51», "v", some 4⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«38», "4", some 6⟩, ⟨AuLaw.Const.«51», "xi", some 10⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«38», "5", some 7⟩, ⟨AuLaw.Const.«51», "xix", some 18⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«38», "6", some 8⟩, ⟨AuLaw.Const.«51», "xx", some 19⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«39», "2", some 3⟩, ⟨AuLaw.Act.C2010A00072.«39», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2010A00072.«39», "3", some 4⟩, ⟨AuLaw.Act.C2004A01224.«14», "2", some 8⟩⟩]
+theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
+
+end AuLaw.Act.C2010A00072.Refs0

@@ -1,0 +1,52 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Kernel.Index
+
+namespace AuLaw.Instr.F2018L01289
+open AuLaw
+
+noncomputable def «1» : Sec := ⟨"/au/li/F2018L01289/1", .inForce, []⟩
+noncomputable def «10» : Sec := ⟨"/au/li/F2018L01289/10", .inForce, [("1", .inForce), ("1/def:DF", .inForce), ("1/def:DF/a", .inForce), ("1/def:DF/b", .inForce), ("1/def:DF/b/i", .inForce), ("1/def:DF/b/ii", .inForce), ("1/def:DF/c", .inForce), ("1/def:FQE", .inForce), ("1/def:FQE/a", .inForce), ("1/def:FQE/b", .inForce), ("1/def:FQE/c", .inForce), ("1/def:FSAL", .inForce), ("1/def:FSAL/a", .inForce), ("1/def:FSAL/b", .inForce), ("1/def:FSAL/c", .inForce), ("1/def:MB", .inForce), ("1/def:MCR", .inForce), ("1/def:MRB", .inForce), ("1/def:NM", .inForce), ("1/def:NM/a", .inForce), ("1/def:NM/b", .inForce), ("1/def:NM/b/i", .inForce), ("1/def:NM/b/ii", .inForce), ("1/def:NM1", .inForce), ("1/def:NM1/a", .inForce), ("1/def:NM1/b", .inForce), ("1/def:NM1/b/i", .inForce), ("1/def:NM1/b/ii", .inForce), ("1/def:PAB1", .inForce), ("1/def:PAB2", .inForce), ("1/def:QE", .inForce), ("1/def:QE/a", .inForce), ("1/def:QE/b", .inForce), ("1/def:SAL", .inForce), ("1/def:SAL1", .inForce), ("1/def:TCR", .inForce), ("1/def:TR", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("2/f", .inForce), ("2/g", .inForce), ("2/h", .inForce), ("2/i", .inForce), ("2/i/i", .inForce), ("2/i/ii", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("6/def:A", .inForce), ("6/def:A/a", .inForce), ("6/def:A/b", .inForce), ("7", .inForce)]⟩
+noncomputable def «11» : Sec := ⟨"/au/li/F2018L01289/11", .inForce, [("a", .inForce), ("a/i", .inForce), ("a/ii", .inForce), ("b", .inForce), ("b/i", .inForce), ("b/ii", .inForce), ("b/iii", .inForce), ("b/iv", .inForce), ("c", .inForce), ("c/i", .inForce), ("c/ii", .inForce), ("d", .inForce), ("d/i", .inForce), ("d/ii", .inForce), ("d/iii", .inForce), ("d/iv", .inForce), ("d/v", .inForce), ("e", .inForce), ("e/i", .inForce), ("e/ii", .inForce), ("e/iii", .inForce), ("e/iv", .inForce), ("f", .inForce)]⟩
+noncomputable def «12» : Sec := ⟨"/au/li/F2018L01289/12", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/b/i", .inForce), ("1/b/ii", .inForce), ("1/c", .inForce), ("1/c/i", .inForce), ("1/c/ii", .inForce), ("1/c/iii", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/e/i", .inForce), ("1/e/ii", .inForce), ("1/f", .inForce), ("1/g", .inForce), ("1/g/i", .inForce), ("1/g/ii", .inForce), ("1/h", .inForce), ("1/i", .inForce), ("1/j", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce)]⟩
+noncomputable def «12A» : Sec := ⟨"/au/li/F2018L01289/12A", .repealed, []⟩
+noncomputable def «13» : Sec := ⟨"/au/li/F2018L01289/13", .inForce, [("a", .inForce), ("b", .inForce), ("b/i", .inForce), ("b/ii", .inForce)]⟩
+noncomputable def «13A» : Sec := ⟨"/au/li/F2018L01289/13A", .inForce, []⟩
+noncomputable def «13B» : Sec := ⟨"/au/li/F2018L01289/13B", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «13C» : Sec := ⟨"/au/li/F2018L01289/13C", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/b/i", .inForce), ("5/b/ii", .inForce)]⟩
+noncomputable def «13D» : Sec := ⟨"/au/li/F2018L01289/13D", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «14» : Sec := ⟨"/au/li/F2018L01289/14", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/c", .inForce), ("5/d", .inForce), ("5/e", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce), ("6/c", .inForce), ("6/d", .inForce), ("6/d/i", .inForce), ("6/d/ii", .inForce), ("6/d/iii", .inForce), ("6/e", .inForce), ("6/f", .inForce), ("6/f/i", .inForce), ("6/f/ii", .inForce), ("7", .inForce)]⟩
+noncomputable def «15» : Sec := ⟨"/au/li/F2018L01289/15", .inForce, [("a", .inForce), ("a/i", .inForce), ("a/ii", .inForce), ("a/iii", .inForce), ("a/iv", .inForce), ("a/v", .inForce), ("a/vi", .inForce), ("a/vii", .inForce), ("a/viii", .inForce), ("a/ix", .inForce), ("a/x", .inForce), ("a/xi", .inForce), ("a/xii", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce)]⟩
+noncomputable def «16» : Sec := ⟨"/au/li/F2018L01289/16", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce)]⟩
+noncomputable def «17» : Sec := ⟨"/au/li/F2018L01289/17", .inForce, []⟩
+noncomputable def «17A» : Sec := ⟨"/au/li/F2018L01289/17A", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/a/i", .inForce), ("2/a/ii", .inForce), ("2/b", .inForce), ("2/b/i", .inForce), ("2/b/ii", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/d/i", .inForce), ("2/d/ii", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("3/d/i", .inForce), ("3/d/ii", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce)]⟩
+noncomputable def «17B» : Sec := ⟨"/au/li/F2018L01289/17B", .inForce, []⟩
+noncomputable def «17C» : Sec := ⟨"/au/li/F2018L01289/17C", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «18» : Sec := ⟨"/au/li/F2018L01289/18", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("4", .inForce), ("5", .inForce)]⟩
+noncomputable def «19» : Sec := ⟨"/au/li/F2018L01289/19", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/c", .inForce)]⟩
+noncomputable def «2» : Sec := ⟨"/au/li/F2018L01289/2", .repealed, []⟩
+noncomputable def «20» : Sec := ⟨"/au/li/F2018L01289/20", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce), ("7", .inForce)]⟩
+noncomputable def «21» : Sec := ⟨"/au/li/F2018L01289/21", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «22» : Sec := ⟨"/au/li/F2018L01289/22", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «23» : Sec := ⟨"/au/li/F2018L01289/23", .inForce, []⟩
+noncomputable def «24» : Sec := ⟨"/au/li/F2018L01289/24", .repealed, []⟩
+noncomputable def «25» : Sec := ⟨"/au/li/F2018L01289/25", .inForce, []⟩
+noncomputable def «26» : Sec := ⟨"/au/li/F2018L01289/26", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce)]⟩
+noncomputable def «27» : Sec := ⟨"/au/li/F2018L01289/27", .inForce, []⟩
+noncomputable def «3» : Sec := ⟨"/au/li/F2018L01289/3", .inForce, []⟩
+noncomputable def «4» : Sec := ⟨"/au/li/F2018L01289/4", .repealed, []⟩
+noncomputable def «5» : Sec := ⟨"/au/li/F2018L01289/5", .inForce, [("def:Act", .inForce), ("def:capital guaranteed fund", .inForce), ("def:eligible community service activity", .inForce), ("def:employer contribution rate", .inForce), ("def:employer contribution rate/a", .inForce), ("def:employer contribution rate/b", .inForce), ("def:minimum requisite benefit", .inForce), ("def:parental leave", .inForce), ("def:parental leave/a", .inForce), ("def:parental leave/b", .inForce), ("def:parental leave/c", .inForce), ("def:parental leave/d", .inForce), ("def:parental leave/e", .inForce), ("def:relevant fund", .inForce), ("def:relevant fund/a", .inForce), ("def:relevant fund/b", .inForce), ("def:relevant fund/c", .inForce), ("def:responsible officers", .inForce), ("def:responsible officers/a", .inForce), ("def:responsible officers/b", .inForce), ("def:scheduled international social security agreement", .inForce), ("def:selection period", .inForce), ("def:shortfall component", .inForce), ("def:successor fund", .inForce)]⟩
+noncomputable def «5A» : Sec := ⟨"/au/li/F2018L01289/5A", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("3", .inForce)]⟩
+noncomputable def «6» : Sec := ⟨"/au/li/F2018L01289/6", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("2/e/i", .inForce), ("2/e/ii", .inForce), ("2/f", .inForce), ("2/g", .inForce), ("2/h", .inForce)]⟩
+noncomputable def «7» : Sec := ⟨"/au/li/F2018L01289/7", .inForce, [("1", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/c/i", .inForce), ("2/c/ii", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("2/f", .inForce), ("2/g", .inForce)]⟩
+noncomputable def «8» : Sec := ⟨"/au/li/F2018L01289/8", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce)]⟩
+noncomputable def «9» : Sec := ⟨"/au/li/F2018L01289/9", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce)]⟩
+
+namespace S0
+/-- The units of this file, in the order of the title's index. -/
+noncomputable def secs : List Sec := [«1», «10», «11», «12», «12A», «13», «13A», «13B», «13C», «13D», «14», «15», «16», «17», «17A», «17B», «17C», «18», «19», «2», «20», «21», «22», «23», «24», «25», «26», «27», «3», «4», «5», «5A», «6», «7», «8», «9»]
+/-- This file's part of the title's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/au/li/F2018L01289/", "", "", secs,
+  [⟨"1", ["1"]⟩, ⟨"10", ["10"]⟩, ⟨"11", ["11"]⟩, ⟨"12", ["12", "12A"]⟩, ⟨"13", ["13", "13A", "13B", "13C", "13D"]⟩, ⟨"14", ["14"]⟩, ⟨"15", ["15"]⟩, ⟨"16", ["16"]⟩, ⟨"17", ["17", "17A", "17B", "17C"]⟩, ⟨"18", ["18"]⟩, ⟨"19", ["19"]⟩, ⟨"2", ["2"]⟩, ⟨"20", ["20"]⟩, ⟨"21", ["21"]⟩, ⟨"22", ["22"]⟩, ⟨"23", ["23"]⟩, ⟨"24", ["24"]⟩, ⟨"25", ["25"]⟩, ⟨"26", ["26"]⟩, ⟨"27", ["27"]⟩, ⟨"3", ["3"]⟩, ⟨"4", ["4"]⟩, ⟨"5", ["5", "5A"]⟩, ⟨"6", ["6"]⟩, ⟨"7", ["7"]⟩, ⟨"8", ["8"]⟩, ⟨"9", ["9"]⟩], by decide +kernel⟩
+end S0
+
+end AuLaw.Instr.F2018L01289

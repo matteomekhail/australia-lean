@@ -1,0 +1,15 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Act.C1903A00020.S1
+import AuLaw.Act.C2011A00137.S0
+import AuLaw.Instr.F2022L01258.S0
+
+namespace AuLaw.Instr.F2022L01258.Refs0
+open AuLaw
+
+/-- Cross-references read from the words of this title, each to a unit or subdivision in force. -/
+noncomputable def refs : List Ref := [
+  ⟨⟨AuLaw.Instr.F2022L01258.«3», "", none⟩, ⟨AuLaw.Act.C2011A00137.«7», "2F", some 40⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L01258.«4», "def:Australian Defence Force Cadets", some 1⟩, ⟨AuLaw.Act.C1903A00020.«62», "1", some 0⟩⟩]
+theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
+
+end AuLaw.Instr.F2022L01258.Refs0

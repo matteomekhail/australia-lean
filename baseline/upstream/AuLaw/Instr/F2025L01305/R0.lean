@@ -1,0 +1,68 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Instr.F2025L01305.S0
+
+namespace AuLaw.Instr.F2025L01305.Refs0
+open AuLaw
+
+/-- Cross-references read from the words of this title, each to a unit or subdivision in force. -/
+noncomputable def refs : List Ref := [
+  ⟨⟨AuLaw.Instr.F2025L01305.«7», "3", some 2⟩, ⟨AuLaw.Instr.F2025L01305.«7», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«12», "2/d", some 13⟩, ⟨AuLaw.Instr.F2025L01305.«12», "1/a/ii", some 3⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«13», "2/d", some 13⟩, ⟨AuLaw.Instr.F2025L01305.«13», "1/a/ii", some 3⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«18», "1", some 0⟩, ⟨AuLaw.Instr.F2025L01305.«18», "2", some 11⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«23», "3", some 8⟩, ⟨AuLaw.Instr.F2025L01305.«23», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«24», "3/a/i", some 9⟩, ⟨AuLaw.Instr.F2025L01305.«24», "2/a", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«24», "3/b", some 11⟩, ⟨AuLaw.Instr.F2025L01305.«24», "3/c", some 16⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«37», "3", some 8⟩, ⟨AuLaw.Instr.F2025L01305.«37», "2/a", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«38», "3", some 9⟩, ⟨AuLaw.Instr.F2025L01305.«38», "2/a", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«51», "3", some 13⟩, ⟨AuLaw.Instr.F2025L01305.«51», "2/b", some 12⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«54», "2", some 10⟩, ⟨AuLaw.Instr.F2025L01305.«54», "1/d", some 9⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«55», "2", some 10⟩, ⟨AuLaw.Instr.F2025L01305.«55», "3", some 11⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«59», "5", some 14⟩, ⟨AuLaw.Instr.F2025L01305.«59», "1/d", some 8⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«59», "5", some 14⟩, ⟨AuLaw.Instr.F2025L01305.«59», "3", some 10⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«61», "3", some 13⟩, ⟨AuLaw.Instr.F2025L01305.«61», "2/b", some 12⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«63», "5", some 16⟩, ⟨AuLaw.Instr.F2025L01305.«63», "1/f", some 10⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«63», "5", some 16⟩, ⟨AuLaw.Instr.F2025L01305.«63», "3", some 12⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«64», "5", some 14⟩, ⟨AuLaw.Instr.F2025L01305.«64», "1/f", some 8⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«64», "5", some 14⟩, ⟨AuLaw.Instr.F2025L01305.«64», "3", some 10⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«65», "2", some 11⟩, ⟨AuLaw.Instr.F2025L01305.«65», "3", some 12⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«71», "1/b", some 2⟩, ⟨AuLaw.Instr.F2025L01305.«69», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«85», "3", some 19⟩, ⟨AuLaw.Instr.F2025L01305.«85», "2", some 6⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«85», "5", some 28⟩, ⟨AuLaw.Instr.F2025L01305.«85», "2", some 6⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«93», "", none⟩, ⟨AuLaw.Instr.F2025L01305.«91», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«94», "3/d/ii", some 11⟩, ⟨AuLaw.Instr.F2025L01305.«94», "3/c", some 8⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«94», "3/d/iii", some 12⟩, ⟨AuLaw.Instr.F2025L01305.«94», "3/c", some 8⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«104», "2", some 5⟩, ⟨AuLaw.Instr.F2025L01305.«104», "3", some 8⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«112», "5", some 11⟩, ⟨AuLaw.Instr.F2025L01305.«112», "4", some 8⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«114», "2", some 5⟩, ⟨AuLaw.Instr.F2025L01305.«114», "1/b", some 2⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«120», "1/b/ii", some 9⟩, ⟨AuLaw.Instr.F2025L01305.«108», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«120», "1/b/iv", some 11⟩, ⟨AuLaw.Instr.F2025L01305.«132», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«120», "1/b/v", some 12⟩, ⟨AuLaw.Instr.F2025L01305.«133», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«120», "3", some 16⟩, ⟨AuLaw.Instr.F2025L01305.«120», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«121», "1/b", some 2⟩, ⟨AuLaw.Instr.F2025L01305.«77», "3/b", some 9⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«125», "1", some 0⟩, ⟨AuLaw.Instr.F2025L01305.«125», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«128», "3", some 5⟩, ⟨AuLaw.Instr.F2025L01305.«128», "2", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«135», "5", some 14⟩, ⟨AuLaw.Instr.F2025L01305.«135», "4", some 11⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«141», "1/d", some 6⟩, ⟨AuLaw.Instr.F2025L01305.«141», "1/c", some 3⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«142», "1/d", some 6⟩, ⟨AuLaw.Instr.F2025L01305.«142», "1/c", some 3⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«142», "3", some 13⟩, ⟨AuLaw.Instr.F2025L01305.«139», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«142», "3", some 13⟩, ⟨AuLaw.Instr.F2025L01305.«139», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«142», "4", some 14⟩, ⟨AuLaw.Instr.F2025L01305.«140», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«142», "4", some 14⟩, ⟨AuLaw.Instr.F2025L01305.«140», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«142», "7", some 17⟩, ⟨AuLaw.Instr.F2025L01305.«142», "6", some 16⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«143», "3", some 10⟩, ⟨AuLaw.Instr.F2025L01305.«136», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«143», "3", some 10⟩, ⟨AuLaw.Instr.F2025L01305.«136», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«143», "4", some 11⟩, ⟨AuLaw.Instr.F2025L01305.«139», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«143», "4", some 11⟩, ⟨AuLaw.Instr.F2025L01305.«139», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«143», "7", some 16⟩, ⟨AuLaw.Instr.F2025L01305.«143», "6", some 13⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«144», "3", some 10⟩, ⟨AuLaw.Instr.F2025L01305.«137», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«144», "3", some 10⟩, ⟨AuLaw.Instr.F2025L01305.«137», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«144», "4", some 11⟩, ⟨AuLaw.Instr.F2025L01305.«140», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«144», "4", some 11⟩, ⟨AuLaw.Instr.F2025L01305.«140», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«144», "7", some 16⟩, ⟨AuLaw.Instr.F2025L01305.«144», "6", some 13⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«146», "5", some 10⟩, ⟨AuLaw.Instr.F2025L01305.«146», "6", some 11⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«158», "1/a", some 1⟩, ⟨AuLaw.Instr.F2025L01305.«157», "2", some 3⟩⟩,
+  ⟨⟨AuLaw.Instr.F2025L01305.«168», "1", some 0⟩, ⟨AuLaw.Instr.F2025L01305.«167», "2", some 4⟩⟩]
+theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
+
+end AuLaw.Instr.F2025L01305.Refs0

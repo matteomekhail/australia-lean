@@ -1,0 +1,86 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Act.C2004A00467.S0
+import AuLaw.Act.C2004A00818.S10
+import AuLaw.Act.C2004A00818.S7
+import AuLaw.Act.C2004A03330.S0
+import AuLaw.Instr.F2022L00356.S0
+
+namespace AuLaw.Instr.F2022L00356.Refs0
+open AuLaw
+
+/-- Cross-references read from the words of this title, each to a unit or subdivision in force. -/
+noncomputable def refs : List Ref := [
+  ⟨⟨AuLaw.Instr.F2022L00356.«1.05», "def:ABN", some 0⟩, ⟨AuLaw.Act.C2004A00467.«41», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«1.05», "def:ACN", some 1⟩, ⟨AuLaw.Act.C2004A00818.«9», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«1.05», "def:ARBN", some 3⟩, ⟨AuLaw.Act.C2004A00818.«9», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«1.05», "def:Australian core activities", some 4⟩, ⟨AuLaw.Act.C2004A03330.«28D», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«1.05», "def:government research organisation", some 7⟩, ⟨AuLaw.Instr.F2022L00356.«3.01», "9", some 34⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«1.05», "def:research service provider (levy collecting)", some 9⟩, ⟨AuLaw.Instr.F2022L00356.«3.01», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«1.06», "", none⟩, ⟨AuLaw.Act.C2004A03330.«4», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«2.01», "", none⟩, ⟨AuLaw.Act.C2004A03330.«27C», "2/d", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«2.02», "", none⟩, ⟨AuLaw.Act.C2004A03330.«28F», "3/e", some 7⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«2.02», "", none⟩, ⟨AuLaw.Act.C2004A03330.«28A», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«2.03», "", none⟩, ⟨AuLaw.Act.C2004A03330.«28F», "3/e", some 7⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«2.03», "", none⟩, ⟨AuLaw.Act.C2004A03330.«28C», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«2.03», "a", some 0⟩, ⟨AuLaw.Act.C2004A03330.«28D», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«2.03», "b", some 1⟩, ⟨AuLaw.Act.C2004A03330.«28D», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«2.04», "", none⟩, ⟨AuLaw.Act.C2004A03330.«28F», "3/e", some 7⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«2.04», "", none⟩, ⟨AuLaw.Act.C2004A03330.«28E», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«3.01», "1", some 0⟩, ⟨AuLaw.Act.C2004A03330.«29A», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«3.01», "2/c", some 6⟩, ⟨AuLaw.Act.C2004A00818.«50», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«3.01», "4", some 12⟩, ⟨AuLaw.Instr.F2022L00356.«3.01», "6", some 25⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«3.01», "4/b", some 16⟩, ⟨AuLaw.Instr.F2022L00356.«3.01», "5", some 17⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«3.01», "5", some 17⟩, ⟨AuLaw.Instr.F2022L00356.«3.01», "4/b", some 16⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«3.01», "5/a/ii", some 20⟩, ⟨AuLaw.Instr.F2022L00356.«3.01», "5/a/i", some 19⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«3.01», "5/b/ii", some 23⟩, ⟨AuLaw.Instr.F2022L00356.«3.01», "5/b/i", some 22⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«3.01», "8", some 33⟩, ⟨AuLaw.Instr.F2022L00356.«3.01», "7/b/ii", some 32⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«3.02», "1", some 0⟩, ⟨AuLaw.Act.C2004A03330.«29A», "3", some 2⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«3.02», "3/c", some 19⟩, ⟨AuLaw.Instr.F2022L00356.«3.02», "3/b", some 18⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.01», "", none⟩, ⟨AuLaw.Act.C2004A03330.«28B», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.01», "", none⟩, ⟨AuLaw.Act.C2004A03330.«28A», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.02», "1/a", some 1⟩, ⟨AuLaw.Act.C2004A03330.«27D», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.02», "1/a", some 1⟩, ⟨AuLaw.Act.C2004A03330.«27A», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.02», "1/b", some 2⟩, ⟨AuLaw.Act.C2004A03330.«27G», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.02», "1/b", some 2⟩, ⟨AuLaw.Act.C2004A03330.«27J», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.02», "1/c", some 3⟩, ⟨AuLaw.Act.C2004A03330.«28G», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.02», "1/c", some 3⟩, ⟨AuLaw.Act.C2004A03330.«28A», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.02», "1/d", some 4⟩, ⟨AuLaw.Act.C2004A03330.«28G», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.02», "1/d", some 4⟩, ⟨AuLaw.Act.C2004A03330.«28C», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.02», "1/e", some 5⟩, ⟨AuLaw.Act.C2004A03330.«28G», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.02», "1/e", some 5⟩, ⟨AuLaw.Act.C2004A03330.«28E», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.02», "2", some 6⟩, ⟨AuLaw.Act.C2004A03330.«32», "3", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.02», "3", some 11⟩, ⟨AuLaw.Act.C2004A03330.«32», "3", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.02», "4", some 14⟩, ⟨AuLaw.Instr.F2022L00356.«4.02», "3", some 11⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.03», "1", some 0⟩, ⟨AuLaw.Act.C2004A03330.«32», "3", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.03», "1", some 0⟩, ⟨AuLaw.Act.C2004A03330.«27D», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.03», "1", some 0⟩, ⟨AuLaw.Act.C2004A03330.«27A», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.03», "1/a", some 1⟩, ⟨AuLaw.Act.C2004A03330.«28A», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.03», "1/b", some 2⟩, ⟨AuLaw.Act.C2004A03330.«28C», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.03», "2", some 8⟩, ⟨AuLaw.Act.C2004A03330.«32», "3", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.03», "3", some 9⟩, ⟨AuLaw.Instr.F2022L00356.«4.03», "2", some 8⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.03», "3/b", some 11⟩, ⟨AuLaw.Instr.F2022L00356.«3.01», "7/b/ii", some 32⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.03», "4", some 12⟩, ⟨AuLaw.Act.C2004A03330.«32», "3", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.04», "", none⟩, ⟨AuLaw.Act.C2004A03330.«32», "3", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.04», "", none⟩, ⟨AuLaw.Act.C2004A03330.«28G», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.04», "", none⟩, ⟨AuLaw.Act.C2004A03330.«28A», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.04», "a", some 0⟩, ⟨AuLaw.Act.C2004A03330.«28G», "2", some 3⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.05», "", none⟩, ⟨AuLaw.Act.C2004A03330.«32», "3", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.05», "", none⟩, ⟨AuLaw.Act.C2004A03330.«28G», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.05», "", none⟩, ⟨AuLaw.Act.C2004A03330.«28C», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.05», "d/ii", some 11⟩, ⟨AuLaw.Act.C2004A03330.«27A», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.06», "", none⟩, ⟨AuLaw.Act.C2004A03330.«32», "3", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.06», "", none⟩, ⟨AuLaw.Act.C2004A03330.«27E», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.07», "1", some 0⟩, ⟨AuLaw.Act.C2004A03330.«32», "3", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.07», "1/a", some 1⟩, ⟨AuLaw.Act.C2004A03330.«27M», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.07», "1/b", some 2⟩, ⟨AuLaw.Act.C2004A03330.«27N», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.07», "1/c", some 3⟩, ⟨AuLaw.Act.C2004A03330.«29B», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.07», "1/d", some 4⟩, ⟨AuLaw.Act.C2004A03330.«29F», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.07», "1/e", some 5⟩, ⟨AuLaw.Act.C2004A03330.«29H», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.07», "1/f", some 6⟩, ⟨AuLaw.Act.C2004A03330.«30C», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.07», "2", some 7⟩, ⟨AuLaw.Act.C2004A03330.«32», "3", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«4.07», "2", some 7⟩, ⟨AuLaw.Act.C2004A03330.«29E», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«5.01», "", none⟩, ⟨AuLaw.Act.C2004A03330.«4», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2022L00356.«5.03», "", none⟩, ⟨AuLaw.Act.C2004A03330.«29A», "", none⟩⟩]
+theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
+
+end AuLaw.Instr.F2022L00356.Refs0

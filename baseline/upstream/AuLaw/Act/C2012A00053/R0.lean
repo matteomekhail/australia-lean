@@ -1,0 +1,72 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Act.C2012A00053.S0
+import AuLaw.Const.S0
+
+namespace AuLaw.Act.C2012A00053.Refs0
+open AuLaw
+
+/-- Cross-references read from the words of this title, each to a unit or subdivision in force. -/
+noncomputable def refs : List Ref := [
+  ⟨⟨AuLaw.Act.C2012A00053.«5», "1/def:approved form", some 5⟩, ⟨AuLaw.Act.C2012A00053.«26», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«5», "1/def:constitutional corporation", some 12⟩, ⟨AuLaw.Const.«51», "xx", some 19⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«5», "1/def:excluded vessel", some 13⟩, ⟨AuLaw.Act.C2012A00053.«10», "4", some 8⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«5», "1/def:management requirements", some 30⟩, ⟨AuLaw.Act.C2012A00053.«6», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«5», "1/def:shipping exempt income certificate", some 39⟩, ⟨AuLaw.Act.C2012A00053.«9», "2", some 6⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«8», "1/b", some 2⟩, ⟨AuLaw.Act.C2012A00053.«10», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«8», "2/c", some 7⟩, ⟨AuLaw.Act.C2012A00053.«8», "3", some 8⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«8», "3/a", some 9⟩, ⟨AuLaw.Act.C2012A00053.«8», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«8», "3/b", some 10⟩, ⟨AuLaw.Act.C2012A00053.«8», "2/a", some 5⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«8», "4", some 11⟩, ⟨AuLaw.Act.C2012A00053.«8», "3", some 8⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«8», "4/a/ii", some 14⟩, ⟨AuLaw.Act.C2012A00053.«14», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«8», "6", some 17⟩, ⟨AuLaw.Act.C2012A00053.«12», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«8», "6", some 17⟩, ⟨AuLaw.Act.C2012A00053.«8», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«9», "2", some 6⟩, ⟨AuLaw.Act.C2012A00053.«8», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«9», "2", some 6⟩, ⟨AuLaw.Act.C2012A00053.«8», "2/a", some 5⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«9», "3", some 7⟩, ⟨AuLaw.Act.C2012A00053.«9», "1/c", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«9», "4", some 8⟩, ⟨AuLaw.Act.C2012A00053.«9», "3", some 7⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«9», "5", some 11⟩, ⟨AuLaw.Act.C2012A00053.«9», "3", some 7⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«9», "7", some 13⟩, ⟨AuLaw.Act.C2012A00053.«8», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«10», "1/a", some 1⟩, ⟨AuLaw.Act.C2012A00053.«10», "2", some 4⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«10», "4/k", some 21⟩, ⟨AuLaw.Act.C2012A00053.«10», "5/a", some 23⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«11», "1", some 0⟩, ⟨AuLaw.Act.C2012A00053.«8», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«11», "2/a", some 5⟩, ⟨AuLaw.Act.C2012A00053.«8», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«12», "4", some 3⟩, ⟨AuLaw.Act.C2012A00053.«12», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«13», "1", some 0⟩, ⟨AuLaw.Act.C2012A00053.«8», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«13», "1/b", some 2⟩, ⟨AuLaw.Act.C2012A00053.«19», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«13», "3", some 6⟩, ⟨AuLaw.Act.C2012A00053.«13», "2", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«14», "1/b", some 2⟩, ⟨AuLaw.Act.C2012A00053.«10», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«14», "3", some 7⟩, ⟨AuLaw.Act.C2012A00053.«16», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«14», "3", some 7⟩, ⟨AuLaw.Act.C2012A00053.«14», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«15», "", none⟩, ⟨AuLaw.Act.C2012A00053.«14», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«16», "4", some 3⟩, ⟨AuLaw.Act.C2012A00053.«16», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«17», "1", some 0⟩, ⟨AuLaw.Act.C2012A00053.«14», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«17», "1/b", some 2⟩, ⟨AuLaw.Act.C2012A00053.«19», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«17», "2/b", some 5⟩, ⟨AuLaw.Act.C2012A00053.«17», "2/a", some 4⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«17», "3", some 6⟩, ⟨AuLaw.Act.C2012A00053.«17», "2", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«18», "1", some 0⟩, ⟨AuLaw.Act.C2012A00053.«8», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«18», "1/a", some 1⟩, ⟨AuLaw.Act.C2012A00053.«8», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«18», "1/b", some 2⟩, ⟨AuLaw.Act.C2012A00053.«8», "2/a", some 5⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«18», "2", some 3⟩, ⟨AuLaw.Act.C2012A00053.«14», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«18», "2/a", some 4⟩, ⟨AuLaw.Act.C2012A00053.«14», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«18», "2/b", some 5⟩, ⟨AuLaw.Act.C2012A00053.«14», "2/a", some 5⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«19», "2/b", some 6⟩, ⟨AuLaw.Act.C2012A00053.«20», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«19», "2/c", some 7⟩, ⟨AuLaw.Act.C2012A00053.«18», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«19», "2/c", some 7⟩, ⟨AuLaw.Act.C2012A00053.«13», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«20», "a", some 0⟩, ⟨AuLaw.Act.C2012A00053.«19», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«21», "", none⟩, ⟨AuLaw.Act.C2012A00053.«19», "1/c", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«22», "1/a", some 1⟩, ⟨AuLaw.Act.C2012A00053.«19», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«22», "2", some 3⟩, ⟨AuLaw.Act.C2012A00053.«19», "1/c", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«23», "1", some 0⟩, ⟨AuLaw.Act.C2012A00053.«19», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«24», "a", some 0⟩, ⟨AuLaw.Act.C2012A00053.«8», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«24», "b", some 1⟩, ⟨AuLaw.Act.C2012A00053.«8», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«24», "b", some 1⟩, ⟨AuLaw.Act.C2012A00053.«8», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«24», "c", some 2⟩, ⟨AuLaw.Act.C2012A00053.«9», "3", some 7⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«24», "d", some 3⟩, ⟨AuLaw.Act.C2012A00053.«13», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«24», "e", some 4⟩, ⟨AuLaw.Act.C2012A00053.«14», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«24», "f", some 5⟩, ⟨AuLaw.Act.C2012A00053.«17», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«25», "1", some 0⟩, ⟨AuLaw.Act.C2012A00053.«25», "3", some 7⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«25», "2", some 4⟩, ⟨AuLaw.Act.C2012A00053.«25», "3", some 7⟩⟩,
+  ⟨⟨AuLaw.Act.C2012A00053.«28», "2", some 3⟩, ⟨AuLaw.Act.C2012A00053.«28», "1", some 0⟩⟩]
+theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
+
+end AuLaw.Act.C2012A00053.Refs0

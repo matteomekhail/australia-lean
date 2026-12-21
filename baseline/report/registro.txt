@@ -1,0 +1,4 @@
+Serie 60823 Counter({('LegislativeInstrument', 'Repealed'): 31690, ('LegislativeInstrument', 'InForce'): 23601, ('Act', 'Repealed'): 3934, ('Act', 'InForce'): 1266, ('LegislativeInstrument', 'Ceased'): 329, ('Act', 'Ceased'): 2, ('Constitution', 'InForce'): 1})
+Riscontri esatti tra archivi 96 95
+Stati rinvii ad atti abrogati Counter({('InForce', 'Repealed', 'transitional'): 1578, ('InForce', 'Repealed', 'operative'): 618, ('Repealed', 'Repealed', 'transitional'): 1})
+Coppie 791 origini 511 destinazioni 391

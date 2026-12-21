@@ -1,0 +1,71 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Act.C2023A00024.S0
+import AuLaw.Const.S0
+
+namespace AuLaw.Act.C2023A00024.Refs0
+open AuLaw
+
+/-- Cross-references read from the words of this title, each to a unit or subdivision in force. -/
+noncomputable def refs : List Ref := [
+  ⟨⟨AuLaw.Act.C2023A00024.«4», "def:committee", some 14⟩, ⟨AuLaw.Act.C2023A00024.«61», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«4», "def:constitutional corporation", some 15⟩, ⟨AuLaw.Const.«51», "xx", some 19⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«4», "def:Creative Australia", some 16⟩, ⟨AuLaw.Act.C2023A00024.«9», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«4», "def:Creative Workplaces Council", some 17⟩, ⟨AuLaw.Act.C2023A00024.«49», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«4», "def:First Nations Board", some 22⟩, ⟨AuLaw.Act.C2023A00024.«35B», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«4», "def:Music Australia Council", some 24⟩, ⟨AuLaw.Act.C2023A00024.«37», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«4», "def:rules", some 28⟩, ⟨AuLaw.Act.C2023A00024.«86», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«4», "def:Writing Australia Council", some 30⟩, ⟨AuLaw.Act.C2023A00024.«47B», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«7», "2", some 1⟩, ⟨AuLaw.Act.C2023A00024.«7», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«7», "3", some 2⟩, ⟨AuLaw.Act.C2023A00024.«7», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«7», "5", some 6⟩, ⟨AuLaw.Act.C2023A00024.«7», "4", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«13», "b", some 1⟩, ⟨AuLaw.Act.C2023A00024.«14», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«14», "3", some 4⟩, ⟨AuLaw.Act.C2023A00024.«14», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«15A», "2/b", some 3⟩, ⟨AuLaw.Act.C2023A00024.«35C», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«15A», "4", some 6⟩, ⟨AuLaw.Act.C2023A00024.«15A», "3", some 5⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«16», "4", some 6⟩, ⟨AuLaw.Act.C2023A00024.«16», "3", some 5⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«16A», "4", some 6⟩, ⟨AuLaw.Act.C2023A00024.«16A», "3", some 5⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«17», "2/b", some 6⟩, ⟨AuLaw.Act.C2023A00024.«17», "2/a", some 2⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«17», "4", some 9⟩, ⟨AuLaw.Act.C2023A00024.«17», "3", some 8⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«23», "4", some 17⟩, ⟨AuLaw.Act.C2023A00024.«22», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«35», "1/b", some 2⟩, ⟨AuLaw.Act.C2023A00024.«35», "2", some 4⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«35C», "1/b", some 5⟩, ⟨AuLaw.Act.C2023A00024.«35C», "2", some 9⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«35D», "", none⟩, ⟨AuLaw.Act.C2023A00024.«78», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«35D», "", none⟩, ⟨AuLaw.Act.C2023A00024.«35C», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«35E», "3", some 2⟩, ⟨AuLaw.Act.C2023A00024.«35E», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«35H», "3", some 11⟩, ⟨AuLaw.Act.C2023A00024.«35G», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«35H», "4", some 12⟩, ⟨AuLaw.Act.C2023A00024.«35G», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«35P», "1", some 0⟩, ⟨AuLaw.Act.C2023A00024.«35P», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«35P», "3", some 2⟩, ⟨AuLaw.Act.C2023A00024.«35P», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«38», "1/b", some 2⟩, ⟨AuLaw.Act.C2023A00024.«38», "2", some 4⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«38», "4", some 6⟩, ⟨AuLaw.Act.C2023A00024.«38», "2", some 4⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«41», "3", some 11⟩, ⟨AuLaw.Act.C2023A00024.«40», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«47», "1", some 0⟩, ⟨AuLaw.Act.C2023A00024.«47», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«47», "3", some 2⟩, ⟨AuLaw.Act.C2023A00024.«47», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«47C», "1/b", some 2⟩, ⟨AuLaw.Act.C2023A00024.«47C», "2", some 4⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«47C», "4", some 6⟩, ⟨AuLaw.Act.C2023A00024.«47C», "2", some 4⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«47F», "3", some 11⟩, ⟨AuLaw.Act.C2023A00024.«47E», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«47M», "1", some 0⟩, ⟨AuLaw.Act.C2023A00024.«47M», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«47M», "3", some 2⟩, ⟨AuLaw.Act.C2023A00024.«47M», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«50», "1/b", some 2⟩, ⟨AuLaw.Act.C2023A00024.«50», "2", some 4⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«50», "4", some 6⟩, ⟨AuLaw.Act.C2023A00024.«50», "2", some 4⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«53», "3", some 11⟩, ⟨AuLaw.Act.C2023A00024.«52», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«59», "1", some 0⟩, ⟨AuLaw.Act.C2023A00024.«59», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«59», "3", some 2⟩, ⟨AuLaw.Act.C2023A00024.«59», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«61», "4/b", some 8⟩, ⟨AuLaw.Act.C2023A00024.«62», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«61», "6", some 11⟩, ⟨AuLaw.Act.C2023A00024.«61», "5", some 10⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«62», "1", some 0⟩, ⟨AuLaw.Act.C2023A00024.«61», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«65», "6", some 5⟩, ⟨AuLaw.Act.C2023A00024.«65», "3", some 2⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«68», "2", some 1⟩, ⟨AuLaw.Act.C2023A00024.«68», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«78», "2", some 1⟩, ⟨AuLaw.Act.C2023A00024.«78», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«78», "3", some 2⟩, ⟨AuLaw.Act.C2023A00024.«78», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«80», "1/a", some 1⟩, ⟨AuLaw.Act.C2023A00024.«80», "2", some 5⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«80», "1/b", some 2⟩, ⟨AuLaw.Act.C2023A00024.«80», "2", some 5⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«80», "1/c", some 3⟩, ⟨AuLaw.Act.C2023A00024.«80», "2", some 5⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«80», "2", some 5⟩, ⟨AuLaw.Act.C2023A00024.«80», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«80», "3", some 8⟩, ⟨AuLaw.Act.C2023A00024.«12», "2/g", some 8⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«80», "6", some 11⟩, ⟨AuLaw.Act.C2023A00024.«80», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«84», "1", some 0⟩, ⟨AuLaw.Act.C2023A00024.«80», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2023A00024.«85», "1", some 0⟩, ⟨AuLaw.Const.«51», "xxxi", some 31⟩⟩]
+theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
+
+end AuLaw.Act.C2023A00024.Refs0

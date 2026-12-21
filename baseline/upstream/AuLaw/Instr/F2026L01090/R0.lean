@@ -1,0 +1,14 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Act.C2004A00282.S0
+import AuLaw.Instr.F2026L01090.S0
+
+namespace AuLaw.Instr.F2026L01090.Refs0
+open AuLaw
+
+/-- Cross-references read from the words of this title, each to a unit or subdivision in force. -/
+noncomputable def refs : List Ref := [
+  ⟨⟨AuLaw.Instr.F2026L01090.«5», "def:prescribed premises", some 2⟩, ⟨AuLaw.Instr.F2026L01090.«14», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2026L01090.«7», "1", some 0⟩, ⟨AuLaw.Act.C2004A00282.«16», "1", some 0⟩⟩]
+theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
+
+end AuLaw.Instr.F2026L01090.Refs0

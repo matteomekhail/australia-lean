@@ -1,0 +1,29 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Kernel.Index
+
+namespace AuLaw.Instr.F2018L00170
+open AuLaw
+
+noncomputable def «1.1» : Sec := ⟨"/au/li/F2018L00170/1.1", .inForce, []⟩
+noncomputable def «1.3» : Sec := ⟨"/au/li/F2018L00170/1.3", .inForce, []⟩
+noncomputable def «1.4» : Sec := ⟨"/au/li/F2018L00170/1.4", .inForce, []⟩
+noncomputable def «1.5» : Sec := ⟨"/au/li/F2018L00170/1.5", .inForce, [("1", .inForce), ("1/def:Aboriginal person", .inForce), ("1/def:access terminal", .inForce), ("1/def:Act", .inForce), ("1/def:amplifier", .inForce), ("1/def:area of environmental significance", .inForce), ("1/def:certifiable facility", .inForce), ("1/def:co", .inForce), ("1/def:co/a", .inForce), ("1/def:co/b", .inForce), ("1/def:co", .inForce), ("1/def:co/a", .inForce), ("1/def:co/b", .inForce), ("1/def:co/c", .inForce), ("1/def:commercial area", .inForce), ("1/def:drop cable", .inForce), ("1/def:drop cable/a", .inForce), ("1/def:drop cable/b", .inForce), ("1/def:drop cable/c", .inForce), ("1/def:emergency", .inForce), ("1/def:emergency/a", .inForce), ("1/def:emergency/b", .inForce), ("1/def:emergency/c", .inForce), ("1/def:emergency/d", .inForce), ("1/def:emergency/e", .inForce), ("1/def:emergency services organisation", .inForce), ("1/def:emergency services organisation/a", .inForce), ("1/def:emergency services organisation/b", .inForce), ("1/def:emergency services organisation/c", .inForce), ("1/def:emergency services organisation/d", .inForce), ("1/def:emergency services organisation/e", .inForce), ("1/def:external building connection equipment", .inForce), ("1/def:external building connection equipment/a", .inForce), ("1/def:external building connection equipment/b", .inForce), ("1/def:external building connection equipment/b/i", .inForce), ("1/def:external building connection equipment/b/ii", .inForce), ("1/def:high", .inForce), ("1/def:in", .inForce), ("1/def:in", .inForce), ("1/def:in/a", .inForce), ("1/def:in/b", .inForce), ("1/def:industrial area", .inForce), ("1/def:installation", .inForce), ("1/def:internal building connection equipment", .inForce), ("1/def:internal building connection equipment/a", .inForce), ("1/def:internal building connection equipment/b", .inForce), ("1/def:internal building connection equipment/b/i", .inForce), ("1/def:internal building connection equipment/b/ii", .inForce), ("1/def:listed international agreement", .inForce), ("1/def:maintenance", .inForce), ("1/def:national network", .inForce), ("1/def:national network/a", .inForce), ("1/def:national network/b", .inForce), ("1/def:national network/c", .inForce), ("1/def:network termination device", .inForce), ("1/def:optical fibre access terminal", .inForce), ("1/def:optical node", .inForce), ("1/def:optical node/a", .inForce), ("1/def:optical node/b", .inForce), ("1/def:optical fibre splice enclosure", .inForce), ("1/def:original facility", .inForce), ("1/def:original facility/a", .inForce), ("1/def:original facility/b", .inForce), ("1/def:planning law", .inForce), ("1/def:power supply", .inForce), ("1/def:premises connection device", .inForce), ("1/def:principal designated use", .inForce), ("1/def:public land", .inForce), ("1/def:public utility", .inForce), ("1/def:public utility structure", .inForce), ("1/def:public utility structure/a", .inForce), ("1/def:public utility structure/b", .inForce), ("1/def:public utility structure/c", .inForce), ("1/def:public utility structure/d", .inForce), ("1/def:relevant local government authority", .inForce), ("1/def:residential area", .inForce), ("1/def:rural area", .inForce), ("1/def:significant environmental disturbance", .inForce), ("1/def:splice enclosure", .inForce), ("1/def:subscriber connection", .inForce), ("1/def:substantive volume", .inForce), ("1/def:Torres Strait Islander", .inForce), ("1/def:tower", .inForce), ("1/def:underground network equipment", .inForce), ("1/def:underground network equipment/a", .inForce), ("1/def:underground network equipment/b", .inForce), ("2", .inForce)]⟩
+noncomputable def «1.6» : Sec := ⟨"/au/li/F2018L00170/1.6", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("4", .inForce)]⟩
+noncomputable def «1.2» : Sec := ⟨"/au/li/F2018L00170/1.2", .repealed, []⟩
+noncomputable def «2.1» : Sec := ⟨"/au/li/F2018L00170/2.1", .inForce, []⟩
+noncomputable def «2.2» : Sec := ⟨"/au/li/F2018L00170/2.2", .inForce, []⟩
+noncomputable def «2.3» : Sec := ⟨"/au/li/F2018L00170/2.3", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «2.4» : Sec := ⟨"/au/li/F2018L00170/2.4", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «2.5» : Sec := ⟨"/au/li/F2018L00170/2.5", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce)]⟩
+noncomputable def «3.1» : Sec := ⟨"/au/li/F2018L00170/3.1", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("4/c/i", .inForce), ("4/c/ii", .inForce), ("4/c/iii", .inForce)]⟩
+noncomputable def «3.2» : Sec := ⟨"/au/li/F2018L00170/3.2", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce)]⟩
+
+namespace S0
+/-- The units of this file, in the order of the title's index. -/
+noncomputable def secs : List Sec := [«1.1», «1.3», «1.4», «1.5», «1.6», «1.2», «2.1», «2.2», «2.3», «2.4», «2.5», «3.1», «3.2»]
+/-- This file's part of the title's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/au/li/F2018L00170/", "", "", secs,
+  [⟨"1", ["1.1", "1.3", "1.4", "1.5", "1.6", "1.2"]⟩, ⟨"2", ["2.1", "2.2", "2.3", "2.4", "2.5"]⟩, ⟨"3", ["3.1", "3.2"]⟩], by decide +kernel⟩
+end S0
+
+end AuLaw.Instr.F2018L00170

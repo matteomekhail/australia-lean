@@ -1,0 +1,80 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Act.C1903A00020.S0
+import AuLaw.Act.C2004A00485.S1
+import AuLaw.Act.C2004A00485.S2
+import AuLaw.Instr.F2014L00443.S0
+
+namespace AuLaw.Instr.F2014L00443.Refs0
+open AuLaw
+
+/-- Cross-references read from the words of this title, each to a unit or subdivision in force. -/
+noncomputable def refs : List Ref := [
+  ⟨⟨AuLaw.Instr.F2014L00443.«6», "def:Defence Department", some 20⟩, ⟨AuLaw.Act.C1903A00020.«1», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«6», "def:Director of National Parks", some 22⟩, ⟨AuLaw.Act.C2004A00485.«514A», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«7», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00443.«98», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«7», "3", some 6⟩, ⟨AuLaw.Instr.F2014L00443.«7», "1/b", some 3⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«8», "3", some 4⟩, ⟨AuLaw.Instr.F2014L00443.«8», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«8», "4", some 9⟩, ⟨AuLaw.Instr.F2014L00443.«8», "3", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«8», "4/d", some 13⟩, ⟨AuLaw.Instr.F2014L00443.«8», "3", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«10», "8", some 15⟩, ⟨AuLaw.Instr.F2014L00443.«10», "7", some 12⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«10», "8/c", some 18⟩, ⟨AuLaw.Instr.F2014L00443.«10», "8/a", some 16⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«10», "10", some 24⟩, ⟨AuLaw.Instr.F2014L00443.«10», "9", some 19⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«10», "10/d", some 28⟩, ⟨AuLaw.Instr.F2014L00443.«10», "9", some 19⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«16», "4", some 7⟩, ⟨AuLaw.Instr.F2014L00443.«16», "3", some 2⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«16», "4/d", some 11⟩, ⟨AuLaw.Instr.F2014L00443.«16», "3", some 2⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«21», "1/e", some 5⟩, ⟨AuLaw.Instr.F2014L00443.«21», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«22», "1/c", some 3⟩, ⟨AuLaw.Instr.F2014L00443.«22», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«26», "1/a", some 1⟩, ⟨AuLaw.Instr.F2014L00443.«26», "2", some 3⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«30», "2", some 1⟩, ⟨AuLaw.Instr.F2014L00443.«31», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«30», "4/a", some 4⟩, ⟨AuLaw.Instr.F2014L00443.«31», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«39», "2/a", some 2⟩, ⟨AuLaw.Instr.F2014L00443.«39», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«40», "3", some 12⟩, ⟨AuLaw.Instr.F2014L00443.«40», "2/j", some 11⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«41», "3", some 2⟩, ⟨AuLaw.Act.C2004A00485.«3A», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«48», "4", some 8⟩, ⟨AuLaw.Instr.F2014L00443.«48», "3", some 2⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«49», "4", some 3⟩, ⟨AuLaw.Instr.F2014L00443.«49», "3", some 2⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«50», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00443.«43», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«53», "2", some 6⟩, ⟨AuLaw.Instr.F2014L00443.«53», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«55», "4", some 5⟩, ⟨AuLaw.Instr.F2014L00443.«55», "2", some 3⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«56», "9", some 17⟩, ⟨AuLaw.Instr.F2014L00443.«56», "8", some 12⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«56», "10", some 21⟩, ⟨AuLaw.Instr.F2014L00443.«57», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«57», "4/b", some 5⟩, ⟨AuLaw.Instr.F2014L00443.«56», "7", some 9⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«58», "1/a", some 1⟩, ⟨AuLaw.Instr.F2014L00443.«56», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«59», "4/def:relevant notice/b", some 8⟩, ⟨AuLaw.Instr.F2014L00443.«57», "6", some 11⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«60», "2", some 1⟩, ⟨AuLaw.Instr.F2014L00443.«59», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«60A», "3", some 2⟩, ⟨AuLaw.Instr.F2014L00443.«60A», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«61», "2", some 1⟩, ⟨AuLaw.Instr.F2014L00443.«52», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«65», "1/a", some 1⟩, ⟨AuLaw.Instr.F2014L00443.«56», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«65», "1/b", some 2⟩, ⟨AuLaw.Instr.F2014L00443.«58», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«65», "1/b", some 2⟩, ⟨AuLaw.Instr.F2014L00443.«59», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«65», "2", some 3⟩, ⟨AuLaw.Instr.F2014L00443.«52», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«69», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00443.«68», "5", some 9⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«74», "1/c", some 5⟩, ⟨AuLaw.Instr.F2014L00443.«74», "3", some 12⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«74», "3", some 12⟩, ⟨AuLaw.Instr.F2014L00443.«74», "1/c", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«74», "4", some 18⟩, ⟨AuLaw.Instr.F2014L00443.«74», "1/c", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«74», "5", some 23⟩, ⟨AuLaw.Instr.F2014L00443.«74», "1/c", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«78», "3", some 2⟩, ⟨AuLaw.Instr.F2014L00443.«85», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«84», "", none⟩, ⟨AuLaw.Instr.F2014L00443.«52», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«85», "5", some 10⟩, ⟨AuLaw.Instr.F2014L00443.«85», "4", some 9⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«85», "5/b", some 14⟩, ⟨AuLaw.Instr.F2014L00443.«85», "2/a", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«85», "5/b", some 14⟩, ⟨AuLaw.Instr.F2014L00443.«85», "2/b", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«85», "6/a", some 16⟩, ⟨AuLaw.Instr.F2014L00443.«85», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«85», "6/b", some 17⟩, ⟨AuLaw.Instr.F2014L00443.«85», "4", some 9⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«86», "1C", some 11⟩, ⟨AuLaw.Instr.F2014L00443.«86», "1B", some 6⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«86», "1C/b", some 13⟩, ⟨AuLaw.Instr.F2014L00443.«86», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«86», "3", some 18⟩, ⟨AuLaw.Instr.F2014L00443.«86», "2", some 15⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«86B», "2/b", some 9⟩, ⟨AuLaw.Instr.F2014L00443.«86B», "1/b/iii", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«86D», "3/b", some 15⟩, ⟨AuLaw.Instr.F2014L00443.«86D», "3/a", some 12⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«86H», "2/a", some 7⟩, ⟨AuLaw.Instr.F2014L00443.«86H», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«86K», "4", some 8⟩, ⟨AuLaw.Instr.F2014L00443.«86K», "2", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«86K», "10", some 23⟩, ⟨AuLaw.Instr.F2014L00443.«86K», "2", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«86K», "13", some 28⟩, ⟨AuLaw.Instr.F2014L00443.«86K», "9/b/i", some 21⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«86K», "13", some 28⟩, ⟨AuLaw.Instr.F2014L00443.«86K», "11/a", some 25⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«90», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00443.«27», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«90», "2/def:protected person or body/k", some 13⟩, ⟨AuLaw.Instr.F2014L00443.«37», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«95», "3", some 4⟩, ⟨AuLaw.Instr.F2014L00443.«95», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«100», "4", some 6⟩, ⟨AuLaw.Instr.F2014L00443.«6», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«100», "4/a", some 7⟩, ⟨AuLaw.Instr.F2014L00443.«55», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00443.«100», "4/b", some 8⟩, ⟨AuLaw.Instr.F2014L00443.«56», "", none⟩⟩]
+theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
+
+end AuLaw.Instr.F2014L00443.Refs0

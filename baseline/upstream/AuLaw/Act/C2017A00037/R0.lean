@@ -1,0 +1,103 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Act.C1901A00002.S0
+import AuLaw.Act.C1936A00027.S6
+import AuLaw.Act.C1965A00005.S0
+import AuLaw.Act.C2004A01224.S0
+import AuLaw.Act.C2004A04633.S1
+import AuLaw.Act.C2017A00002.S0
+import AuLaw.Act.C2017A00037.S0
+import AuLaw.Const.S0
+
+namespace AuLaw.Act.C2017A00037.Refs0
+open AuLaw
+
+/-- Cross-references read from the words of this title, each to a unit or subdivision in force. -/
+noncomputable def refs : List Ref := [
+  ⟨⟨AuLaw.Act.C2017A00037.«3», "2/aa", some 6⟩, ⟨AuLaw.Act.C2017A00037.«3», "2/a", some 5⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«5», "def:base salary", some 3⟩, ⟨AuLaw.Act.C2017A00037.«14», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«5», "def:complying superannuation fund", some 9⟩, ⟨AuLaw.Act.C2017A00037.«8», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«5», "def:electorate allowance", some 25⟩, ⟨AuLaw.Act.C2017A00037.«14», "3/a", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«5», "def:electorate duties", some 26⟩, ⟨AuLaw.Act.C2017A00037.«6», "1/b", some 4⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«5», "def:IPEA", some 28⟩, ⟨AuLaw.Act.C2017A00037.«37», "1A", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«5», "def:Ministerial salary", some 36⟩, ⟨AuLaw.Const.«66», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«5», "def:office holder/e", some 43⟩, ⟨AuLaw.Act.C2017A00037.«7», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«5», "def:office holder’s salary", some 44⟩, ⟨AuLaw.Act.C2017A00037.«14», "3/b", some 4⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«5», "def:official duties", some 45⟩, ⟨AuLaw.Act.C2017A00037.«6», "1/d", some 8⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«5», "def:parliamentary business", some 46⟩, ⟨AuLaw.Act.C2017A00037.«6», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«5», "def:parliamentary duties", some 47⟩, ⟨AuLaw.Act.C2017A00037.«6», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«5», "def:Parliamentary injury compensation scheme", some 48⟩, ⟨AuLaw.Act.C2017A00037.«41», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«5», "def:party political duties", some 49⟩, ⟨AuLaw.Act.C2017A00037.«6», "1/c", some 7⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«5», "def:remuneration", some 65⟩, ⟨AuLaw.Act.C2017A00037.«14», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«5», "def:ruling", some 73⟩, ⟨AuLaw.Act.C2017A00037.«37», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«5», "def:vehicle allowance", some 87⟩, ⟨AuLaw.Act.C2017A00037.«14», "4/b", some 7⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«6», "1/a/ii", some 3⟩, ⟨AuLaw.Act.C2017A00037.«6», "4/a", some 18⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«6», "1/b/ii", some 6⟩, ⟨AuLaw.Act.C2017A00037.«6», "4/b", some 19⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«6», "1/c", some 7⟩, ⟨AuLaw.Act.C2017A00037.«6», "4/c", some 20⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«6», "2/b", some 15⟩, ⟨AuLaw.Act.C2017A00037.«6», "3", some 16⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«6», "3", some 16⟩, ⟨AuLaw.Act.C2017A00037.«6», "2/b", some 15⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«6», "5", some 22⟩, ⟨AuLaw.Act.C1901A00002.«33», "3A", some 7⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«8», "1/b", some 2⟩, ⟨AuLaw.Act.C1936A00027.«6», "1", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«8», "2/a", some 4⟩, ⟨AuLaw.Act.C2004A04633.«40», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«8», "2/b", some 5⟩, ⟨AuLaw.Act.C2004A04633.«40», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«14», "1", some 0⟩, ⟨AuLaw.Act.C2017A00037.«45», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«14», "2", some 1⟩, ⟨AuLaw.Const.«48», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«15», "1", some 0⟩, ⟨AuLaw.Act.C2017A00037.«46», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«15», "2", some 1⟩, ⟨AuLaw.Act.C2017A00037.«46A», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«15», "2", some 1⟩, ⟨AuLaw.Act.C2017A00037.«15», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«16», "2", some 5⟩, ⟨AuLaw.Act.C1901A00002.«33», "3A", some 7⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«17», "", none⟩, ⟨AuLaw.Act.C2017A00037.«18», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«17», "b/ii", some 3⟩, ⟨AuLaw.Const.«15», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«19», "2/c/ii", some 6⟩, ⟨AuLaw.Act.C2017A00037.«17», "b", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«19», "3/a", some 9⟩, ⟨AuLaw.Act.C2017A00037.«52A», "2", some 5⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«20», "b", some 1⟩, ⟨AuLaw.Act.C2017A00037.«23», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«21», "1", some 0⟩, ⟨AuLaw.Act.C2017A00037.«17», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«21», "2", some 1⟩, ⟨AuLaw.Act.C2017A00037.«52A», "2", some 5⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«21», "4", some 8⟩, ⟨AuLaw.Act.C2017A00037.«21», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«22», "2/b", some 5⟩, ⟨AuLaw.Act.C2017A00037.«19», "3", some 8⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«22», "5", some 11⟩, ⟨AuLaw.Act.C2017A00037.«22», "4/b", some 10⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«26», "3", some 4⟩, ⟨AuLaw.Act.C2017A00037.«33», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«26», "4", some 5⟩, ⟨AuLaw.Act.C2017A00037.«33», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«31», "2", some 1⟩, ⟨AuLaw.Act.C2017A00037.«45», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«33», "3", some 2⟩, ⟨AuLaw.Act.C2017A00037.«33», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«33», "8", some 7⟩, ⟨AuLaw.Act.C2017A00037.«33», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«34», "g", some 9⟩, ⟨AuLaw.Act.C2017A00037.«33», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«35», "4", some 3⟩, ⟨AuLaw.Act.C2017A00037.«35», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«37», "1/b", some 2⟩, ⟨AuLaw.Act.C2017A00037.«26», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«37», "1A", some 3⟩, ⟨AuLaw.Act.C2017A00002.«12», "1A", some 36⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«37», "2", some 4⟩, ⟨AuLaw.Act.C2017A00037.«37», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«37», "2/e", some 8⟩, ⟨AuLaw.Act.C2017A00002.«12», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«37», "6", some 16⟩, ⟨AuLaw.Act.C1901A00002.«33», "3", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«37», "9/b", some 21⟩, ⟨AuLaw.Act.C2017A00037.«37», "3/b", some 11⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«38», "2", some 3⟩, ⟨AuLaw.Act.C2017A00037.«38», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«38», "2/a", some 4⟩, ⟨AuLaw.Act.C2017A00037.«37», "4", some 12⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«38», "2/b", some 5⟩, ⟨AuLaw.Act.C2017A00037.«37», "4", some 12⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«38», "4", some 7⟩, ⟨AuLaw.Act.C2017A00037.«26», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«39», "1/e", some 5⟩, ⟨AuLaw.Act.C2017A00037.«38», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«41», "3/k", some 23⟩, ⟨AuLaw.Act.C2017A00037.«41», "2/a", some 2⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«41», "5/a", some 30⟩, ⟨AuLaw.Act.C2017A00037.«41», "2/a/i", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«41», "5/c", some 32⟩, ⟨AuLaw.Act.C2017A00037.«41», "2/b/i", some 6⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«42», "2", some 1⟩, ⟨AuLaw.Act.C2017A00037.«42», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«45», "2", some 1⟩, ⟨AuLaw.Act.C2017A00037.«45», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«45», "2/a", some 2⟩, ⟨AuLaw.Const.«48», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«46A», "2", some 1⟩, ⟨AuLaw.Act.C2017A00037.«15», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«47», "3/b", some 10⟩, ⟨AuLaw.Act.C1901A00002.«33», "3A", some 7⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«49», "4A", some 11⟩, ⟨AuLaw.Act.C2017A00037.«49», "4B", some 12⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«50», "1/a", some 1⟩, ⟨AuLaw.Act.C1965A00005.«3», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«51», "", none⟩, ⟨AuLaw.Act.C2017A00037.«49», "1/b", some 2⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«52A», "3", some 6⟩, ⟨AuLaw.Act.C2017A00037.«45», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«52A», "3", some 6⟩, ⟨AuLaw.Act.C2017A00037.«52A», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«52A», "4", some 7⟩, ⟨AuLaw.Act.C2017A00037.«45», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«55», "1", some 0⟩, ⟨AuLaw.Const.«66», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«55», "2", some 3⟩, ⟨AuLaw.Act.C2004A01224.«14», "2", some 8⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«57», "2", some 6⟩, ⟨AuLaw.Act.C2017A00037.«57», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«57», "2/a", some 7⟩, ⟨AuLaw.Act.C2017A00037.«37», "4", some 12⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«57», "2/b", some 8⟩, ⟨AuLaw.Act.C2017A00037.«37», "4", some 12⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«57», "3/b", some 11⟩, ⟨AuLaw.Act.C2017A00037.«59», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«58», "1/c", some 3⟩, ⟨AuLaw.Act.C2017A00002.«12», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«58», "1/d", some 4⟩, ⟨AuLaw.Act.C2017A00037.«26», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«58», "2", some 6⟩, ⟨AuLaw.Act.C2017A00037.«37», "", none⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«59», "1", some 0⟩, ⟨AuLaw.Act.C2017A00037.«59», "2", some 3⟩⟩,
+  ⟨⟨AuLaw.Act.C2017A00037.«60», "1/f", some 6⟩, ⟨AuLaw.Act.C2017A00002.«49», "", none⟩⟩]
+theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
+
+end AuLaw.Act.C2017A00037.Refs0

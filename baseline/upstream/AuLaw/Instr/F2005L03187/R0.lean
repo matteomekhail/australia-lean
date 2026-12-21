@@ -1,0 +1,70 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Act.C2004A04236.S0
+import AuLaw.Instr.F2005L03187.S0
+
+namespace AuLaw.Instr.F2005L03187.Refs0
+open AuLaw
+
+/-- Cross-references read from the words of this title, each to a unit or subdivision in force. -/
+noncomputable def refs : List Ref := [
+  ⟨⟨AuLaw.Instr.F2005L03187.«3», "def:Act/b", some 2⟩, ⟨AuLaw.Act.C2004A04236.«56», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«3», "def:boat SFR", some 7⟩, ⟨AuLaw.Instr.F2005L03187.«24», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«3», "def:by", some 8⟩, ⟨AuLaw.Instr.F2005L03187.«9», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«6», "b", some 3⟩, ⟨AuLaw.Instr.F2005L03187.«6», "a", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«6», "d", some 8⟩, ⟨AuLaw.Instr.F2005L03187.«6», "c", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«6», "i/iv", some 15⟩, ⟨AuLaw.Instr.F2005L03187.«6», "i/iii", some 14⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«6», "n", some 29⟩, ⟨AuLaw.Instr.F2005L03187.«6», "m", some 28⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«7», "2/a", some 22⟩, ⟨AuLaw.Instr.F2005L03187.«7», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«11», "2", some 3⟩, ⟨AuLaw.Instr.F2005L03187.«11», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«11», "2/h", some 11⟩, ⟨AuLaw.Instr.F2005L03187.«18», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«15», "2", some 6⟩, ⟨AuLaw.Instr.F2005L03187.«15», "3", some 7⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«16», "", none⟩, ⟨AuLaw.Instr.F2005L03187.«15», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«18», "1/b", some 2⟩, ⟨AuLaw.Instr.F2005L03187.«18», "1/a", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«19», "2", some 5⟩, ⟨AuLaw.Instr.F2005L03187.«19», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«20», "def:best 2 years’ catches", some 1⟩, ⟨AuLaw.Instr.F2005L03187.«20B», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«20», "def:sequence", some 15⟩, ⟨AuLaw.Instr.F2005L03187.«20A», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«20A», "3", some 6⟩, ⟨AuLaw.Instr.F2005L03187.«20A», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«21», "4", some 5⟩, ⟨AuLaw.Instr.F2005L03187.«21», "3", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«21», "5/a", some 13⟩, ⟨AuLaw.Instr.F2005L03187.«21», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«21», "5/b", some 14⟩, ⟨AuLaw.Instr.F2005L03187.«21», "4", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«25», "1/a", some 1⟩, ⟨AuLaw.Instr.F2005L03187.«25», "2", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«25», "1/b", some 2⟩, ⟨AuLaw.Instr.F2005L03187.«25», "3", some 6⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«25», "1/c", some 3⟩, ⟨AuLaw.Instr.F2005L03187.«25», "4", some 11⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«25», "1/d", some 4⟩, ⟨AuLaw.Instr.F2005L03187.«25», "5", some 14⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«25», "2", some 5⟩, ⟨AuLaw.Instr.F2005L03187.«25», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«25», "3", some 6⟩, ⟨AuLaw.Instr.F2005L03187.«25», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«25», "4", some 11⟩, ⟨AuLaw.Instr.F2005L03187.«25», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«25», "4/def:M:F", some 12⟩, ⟨AuLaw.Instr.F2005L03187.«25», "3", some 6⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«25», "4/def:RPV", some 13⟩, ⟨AuLaw.Instr.F2005L03187.«25», "3", some 6⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«25», "5", some 14⟩, ⟨AuLaw.Instr.F2005L03187.«25», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«25», "5/def:M:F", some 15⟩, ⟨AuLaw.Instr.F2005L03187.«25», "3", some 6⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«25», "5/def:RPV", some 16⟩, ⟨AuLaw.Instr.F2005L03187.«25», "3", some 6⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«26», "1/a", some 1⟩, ⟨AuLaw.Instr.F2005L03187.«26», "2", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«26», "1/b", some 2⟩, ⟨AuLaw.Instr.F2005L03187.«26», "3", some 6⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«26», "1/c", some 3⟩, ⟨AuLaw.Instr.F2005L03187.«26», "4", some 13⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«26», "1/d", some 4⟩, ⟨AuLaw.Instr.F2005L03187.«26», "5", some 17⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«26», "2", some 5⟩, ⟨AuLaw.Instr.F2005L03187.«26», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«26», "3", some 6⟩, ⟨AuLaw.Instr.F2005L03187.«26», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«26», "4", some 13⟩, ⟨AuLaw.Instr.F2005L03187.«26», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«26», "4/def:L:F", some 14⟩, ⟨AuLaw.Instr.F2005L03187.«26», "3", some 6⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«26», "4/def:RPV", some 15⟩, ⟨AuLaw.Instr.F2005L03187.«26», "3", some 6⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«26», "4/def:SH", some 16⟩, ⟨AuLaw.Instr.F2005L03187.«26», "3", some 6⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«26», "5", some 17⟩, ⟨AuLaw.Instr.F2005L03187.«26», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«26», "5/def:L:F", some 18⟩, ⟨AuLaw.Instr.F2005L03187.«26», "3", some 6⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«26», "5/def:RPV", some 19⟩, ⟨AuLaw.Instr.F2005L03187.«26», "3", some 6⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«26», "5/def:SH", some 20⟩, ⟨AuLaw.Instr.F2005L03187.«26», "3", some 6⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«27», "1/b", some 2⟩, ⟨AuLaw.Instr.F2005L03187.«25», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«27», "1/c", some 3⟩, ⟨AuLaw.Instr.F2005L03187.«25», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«27», "1/d", some 4⟩, ⟨AuLaw.Instr.F2005L03187.«26», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«27», "2", some 5⟩, ⟨AuLaw.Instr.F2005L03187.«27», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«30», "2", some 1⟩, ⟨AuLaw.Instr.F2005L03187.«30», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«30», "3", some 2⟩, ⟨AuLaw.Instr.F2005L03187.«30», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«42», "", none⟩, ⟨AuLaw.Instr.F2005L03187.«11», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«43», "3", some 4⟩, ⟨AuLaw.Instr.F2005L03187.«43», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«44», "5/a", some 23⟩, ⟨AuLaw.Instr.F2005L03187.«44», "4", some 19⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«45», "1", some 0⟩, ⟨AuLaw.Instr.F2005L03187.«45», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«45», "3", some 2⟩, ⟨AuLaw.Instr.F2005L03187.«45», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2005L03187.«45», "4", some 3⟩, ⟨AuLaw.Instr.F2005L03187.«15», "", none⟩⟩]
+theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
+
+end AuLaw.Instr.F2005L03187.Refs0

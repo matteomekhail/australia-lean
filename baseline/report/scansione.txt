@@ -1,0 +1,8 @@
+dates 49
+inverse 0
+bounds 271
+repeats 2372
+comandi 635079
+righe_con_opposti 455
+doc, modali, date, righe 40755 714231 243443 15621729
+Counter({('commonwealth', 'secondary_legislation'): 27482, ('commonwealth', 'primary_legislation'): 4661, ('tasmania', 'secondary_legislation'): 1690, ('new_south_wales', 'primary_legislation'): 1418, ('tasmania', 'primary_legislation'): 862, ('western_australia', 'primary_legislation'): 816, ('new_south_wales', 'secondary_legislation'): 798, ('western_australia', 'secondary_legislation'): 748, ('queensland', 'primary_legislation'): 573, ('south_australia', 'primary_legislation'): 572, ('south_australia', 'secondary_legislation'): 495, ('queensland', 'secondary_legislation'): 427, ('norfolk_island', 'primary_legislation'): 157, ('norfolk_island', 'secondary_legislation'): 56})

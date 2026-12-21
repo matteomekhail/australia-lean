@@ -1,0 +1,21 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Kernel.Index
+
+namespace AuLaw.Instr.F2017L01255
+open AuLaw
+
+noncomputable def «15» : Sec := ⟨"/au/li/F2017L01255/15", .inForce, []⟩
+noncomputable def «18» : Sec := ⟨"/au/li/F2017L01255/18", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce)]⟩
+noncomputable def «2» : Sec := ⟨"/au/li/F2017L01255/2", .inForce, []⟩
+noncomputable def «3» : Sec := ⟨"/au/li/F2017L01255/3", .inForce, []⟩
+noncomputable def «4» : Sec := ⟨"/au/li/F2017L01255/4", .inForce, [("1", .inForce), ("1/def:1800 MHz allocation limits", .inForce), ("1/def:1800 MHz allocation limits direction", .inForce), ("1/def:1800 MHz band", .inForce), ("1/def:1800 MHz lot", .inForce), ("1/def:1800 MHz marketing plan", .inForce), ("1/def:1800 MHz re-allocation declaration", .inForce), ("1/def:2 GHz and 3.4 GHz designation notice", .inForce), ("1/def:2 GHz lot", .inForce), ("1/def:2 GHz marketing plan", .inForce), ("1/def:2.3 GHz designation notice", .inForce), ("1/def:2.3 GHz lot", .inForce), ("1/def:2.3 GHz marketing plan", .inForce), ("1/def:3.4 GHz lot", .inForce), ("1/def:3.4 GHz marketing plan", .inForce), ("1/def:ABN", .inForce), ("1/def:ACMA staff", .inForce), ("1/def:ACN", .inForce), ("1/def:Act", .inForce), ("1/def:a", .inForce), ("1/def:allocation", .inForce), ("1/def:applicant", .inForce), ("1/def:applicant", .inForce), ("1/def:application", .inForce), ("1/def:application", .inForce), ("1/def:application", .inForce), ("1/def:ARBN", .inForce), ("1/def:a", .inForce), ("1/def:auction", .inForce), ("1/def:auction", .inForce), ("1/def:auction", .inForce), ("1/def:auction", .inForce), ("1/def:balance", .inForce), ("1/def:balance", .inForce), ("1/def:bid", .inForce), ("1/def:bid", .inForce), ("1/def:bidder", .inForce), ("1/def:carrier", .inForce), ("1/def:confidential", .inForce), ("1/def:continue", .inForce), ("1/def:deed of acknowledgement", .inForce), ("1/def:deed of confidentiality", .inForce), ("1/def:deed of financial security", .inForce), ("1/def:d", .inForce), ("1/def:existing", .inForce), ("1/def:exit", .inForce), ("1/def:exit/a", .inForce), ("1/def:exit/b", .inForce), ("1/def:exit/b/i", .inForce), ("1/def:exit/b/ii", .inForce), ("1/def:final", .inForce), ("1/def:final", .inForce), ("1/def:final", .inForce), ("1/def:final", .inForce), ("1/def:final", .inForce), ("1/def:first", .inForce), ("1/def:lot", .inForce), ("1/def:lot", .inForce), ("1/def:pre-determined", .inForce), ("1/def:preference", .inForce), ("1/def:preferred", .inForce), ("1/def:pseudorandom", .inForce), ("1/def:public", .inForce), ("1/def:recess", .inForce), ("1/def:r", .inForce), ("1/def:related", .inForce), ("1/def:related", .inForce), ("1/def:related/a", .inForce), ("1/def:related/b", .inForce), ("1/def:related/c", .inForce), ("1/def:r", .inForce), ("1/def:second", .inForce), ("1/def:specified", .inForce), ("1/def:specified/a", .inForce), ("1/def:specified/b", .inForce), ("1/def:specified", .inForce), ("1/def:stage", .inForce), ("1/def:stage/a", .inForce), ("1/def:stage/b", .inForce), ("1/def:stage", .inForce), ("1/def:stage/a", .inForce), ("1/def:stage/b", .inForce), ("1/def:stage", .inForce), ("1/def:stage/a", .inForce), ("1/def:stage/b", .inForce), ("1/def:starting", .inForce), ("1/def:third", .inForce), ("1/def:winning", .inForce), ("1/def:winning", .inForce), ("1/def:winning", .inForce), ("1/def:working", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("3/e", .inForce), ("3/f", .inForce), ("3/g", .inForce), ("3/h", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("4/d", .inForce), ("4/e", .inForce), ("4/f", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+
+namespace S0
+/-- The units of this file, in the order of the title's index. -/
+noncomputable def secs : List Sec := [«15», «18», «2», «3», «4»]
+/-- This file's part of the title's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/au/li/F2017L01255/", "", "", secs,
+  [⟨"15", ["15"]⟩, ⟨"18", ["18"]⟩, ⟨"2", ["2"]⟩, ⟨"3", ["3"]⟩, ⟨"4", ["4"]⟩], by decide +kernel⟩
+end S0
+
+end AuLaw.Instr.F2017L01255

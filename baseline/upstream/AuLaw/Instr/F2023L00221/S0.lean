@@ -1,0 +1,25 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Kernel.Index
+
+namespace AuLaw.Instr.F2023L00221
+open AuLaw
+
+noncomputable def «1» : Sec := ⟨"/au/li/F2023L00221/1", .inForce, []⟩
+noncomputable def «2» : Sec := ⟨"/au/li/F2023L00221/2", .repealed, []⟩
+noncomputable def «3» : Sec := ⟨"/au/li/F2023L00221/3", .inForce, []⟩
+noncomputable def «4» : Sec := ⟨"/au/li/F2023L00221/4", .inForce, [("1", .inForce), ("1/def:Act", .inForce), ("1/def:carriage service provider", .inForce), ("1/def:CSG Standard", .inForce), ("1/def:national broadband network", .inForce), ("1/def:NBN Co", .inForce), ("1/def:NBN Co fixed line network", .inForce), ("1/def:NBN Co fixed line network/a", .inForce), ("1/def:NBN Co fixed line network/b", .inForce), ("1/def:NBN Co fixed line network/c", .inForce), ("1/def:NBN corporation", .inForce), ("1/def:principal place of residence", .inForce), ("1/def:Priority Assistance", .inForce), ("1/def:public mobile telecommunications service", .inForce), ("1/def:request", .inForce), ("1/def:request/a", .inForce), ("1/def:request/b", .inForce), ("1/def:specified service", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("2/f", .inForce), ("2/g", .inForce), ("2/h", .inForce), ("2/h/i", .inForce), ("2/h/ii", .inForce), ("2/h/iii", .inForce), ("2/h/iv", .inForce), ("2/h/v", .inForce), ("2/h/vi", .inForce), ("2/h/vii", .inForce), ("2/h/viii", .inForce), ("2/h/ix", .inForce), ("2/h/x", .inForce), ("2/h/xi", .inForce), ("2/h/xii", .inForce), ("2/h/xiii", .inForce), ("2/h/xiv", .inForce), ("2/h/xv", .inForce), ("2/h/xvi", .inForce), ("2/i", .inForce), ("2/j", .inForce), ("2/k", .inForce), ("2/l", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("3/e", .inForce), ("3/f", .inForce), ("3/g", .inForce), ("3/h", .inForce), ("4", .inForce)]⟩
+noncomputable def «5» : Sec := ⟨"/au/li/F2023L00221/5", .repealed, []⟩
+noncomputable def «6» : Sec := ⟨"/au/li/F2023L00221/6", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce)]⟩
+noncomputable def «7» : Sec := ⟨"/au/li/F2023L00221/7", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/a/i", .inForce), ("1/a/ii", .inForce), ("1/a/iii", .inForce), ("1/a/iv", .inForce), ("1/a/iv/A", .inForce), ("1/a/iv/B", .inForce), ("1/a/v", .inForce), ("1/a/vi", .inForce), ("1/a/vii", .inForce), ("1/a/viii", .inForce), ("1/a/ix", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/a/i", .inForce), ("4/a/ii", .inForce), ("4/a/ii/A", .inForce), ("4/a/ii/B", .inForce), ("4/a/iii", .inForce), ("4/a/iii/A", .inForce), ("4/a/iii/B", .inForce), ("4/b", .inForce), ("4/b/i", .inForce), ("4/b/ii", .inForce), ("4/c", .inForce), ("4/d", .inForce), ("4/e", .inForce), ("4/f", .inForce), ("4/g", .inForce), ("4/h", .inForce), ("4/h/i", .inForce), ("4/h/ii", .inForce), ("4/h/iii", .inForce), ("4/i", .inForce), ("4/j", .inForce), ("4/j/i", .inForce), ("4/j/i/A", .inForce), ("4/j/i/B", .inForce), ("4/j/ii", .inForce), ("4/j/iii", .inForce), ("4/k", .inForce), ("4/l", .inForce), ("4/l/i", .inForce), ("4/l/i/A", .inForce), ("4/l/i/B", .inForce), ("4/l/ii", .inForce), ("4/m", .inForce), ("4/m/i", .inForce), ("4/m/i/A", .inForce), ("4/m/i/B", .inForce), ("4/m/ii", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/b/i", .inForce), ("5/b/ii", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce), ("7", .inForce), ("7/a", .inForce), ("7/b", .inForce)]⟩
+noncomputable def «8» : Sec := ⟨"/au/li/F2023L00221/8", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/c/i", .inForce), ("3/c/ii", .inForce), ("3/d", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/a/i", .inForce), ("4/a/ii", .inForce), ("4/b", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/b/i", .inForce), ("5/b/ii", .inForce), ("5/c", .inForce), ("5/c/i", .inForce), ("5/c/ii", .inForce), ("5/d", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce), ("6/c", .inForce), ("6/c/i", .inForce), ("6/c/ii", .inForce), ("6/d", .inForce), ("7", .inForce), ("7/a", .inForce), ("7/b", .inForce), ("7/c", .inForce), ("7/d", .inForce), ("7/d/i", .inForce), ("7/d/ii", .inForce), ("7/e", .inForce), ("8", .inForce), ("8/a", .inForce), ("8/b", .inForce), ("8/b/i", .inForce), ("8/b/ii", .inForce)]⟩
+noncomputable def «9» : Sec := ⟨"/au/li/F2023L00221/9", .inForce, []⟩
+
+namespace S0
+/-- The units of this file, in the order of the title's index. -/
+noncomputable def secs : List Sec := [«1», «2», «3», «4», «5», «6», «7», «8», «9»]
+/-- This file's part of the title's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/au/li/F2023L00221/", "", "", secs,
+  [⟨"1", ["1"]⟩, ⟨"2", ["2"]⟩, ⟨"3", ["3"]⟩, ⟨"4", ["4"]⟩, ⟨"5", ["5"]⟩, ⟨"6", ["6"]⟩, ⟨"7", ["7"]⟩, ⟨"8", ["8"]⟩, ⟨"9", ["9"]⟩], by decide +kernel⟩
+end S0
+
+end AuLaw.Instr.F2023L00221

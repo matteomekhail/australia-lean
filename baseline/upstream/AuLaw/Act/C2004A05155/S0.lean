@@ -1,0 +1,150 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Kernel.Index
+
+namespace AuLaw.Act.C2004A05155
+open AuLaw
+
+noncomputable def «1» : Sec := ⟨"/au/act/C2004A05155/1", .inForce, []⟩
+noncomputable def «10» : Sec := ⟨"/au/act/C2004A05155/10", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/b/i", .inForce), ("2/b/ii", .inForce), ("3", .inForce)]⟩
+noncomputable def «100» : Sec := ⟨"/au/act/C2004A05155/100", .inForce, []⟩
+noncomputable def «101» : Sec := ⟨"/au/act/C2004A05155/101", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «102» : Sec := ⟨"/au/act/C2004A05155/102", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce), ("7", .inForce), ("7/a", .inForce), ("7/b", .inForce), ("7/c", .inForce)]⟩
+noncomputable def «103» : Sec := ⟨"/au/act/C2004A05155/103", .inForce, []⟩
+noncomputable def «104» : Sec := ⟨"/au/act/C2004A05155/104", .inForce, []⟩
+noncomputable def «105» : Sec := ⟨"/au/act/C2004A05155/105", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce)]⟩
+noncomputable def «105A» : Sec := ⟨"/au/act/C2004A05155/105A", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("4", .inForce), ("5", .inForce)]⟩
+noncomputable def «105B» : Sec := ⟨"/au/act/C2004A05155/105B", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/b/i", .inForce), ("3/b/ii", .inForce), ("3/b/iii", .inForce), ("4", .inForce)]⟩
+noncomputable def «106» : Sec := ⟨"/au/act/C2004A05155/106", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/b/i", .inForce), ("3/b/ii", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("3/e", .inForce)]⟩
+noncomputable def «106A» : Sec := ⟨"/au/act/C2004A05155/106A", .inForce, [("1", .inForce), ("1A", .inForce), ("1B", .inForce), ("2", .inForce), ("4", .inForce)]⟩
+noncomputable def «107» : Sec := ⟨"/au/act/C2004A05155/107", .repealed, []⟩
+noncomputable def «108» : Sec := ⟨"/au/act/C2004A05155/108", .repealed, []⟩
+noncomputable def «109» : Sec := ⟨"/au/act/C2004A05155/109", .repealed, []⟩
+noncomputable def «11» : Sec := ⟨"/au/act/C2004A05155/11", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/b/i", .inForce), ("1/b/ii", .inForce), ("1/c", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «110» : Sec := ⟨"/au/act/C2004A05155/110", .repealed, []⟩
+noncomputable def «111» : Sec := ⟨"/au/act/C2004A05155/111", .repealed, []⟩
+noncomputable def «112» : Sec := ⟨"/au/act/C2004A05155/112", .repealed, []⟩
+noncomputable def «113» : Sec := ⟨"/au/act/C2004A05155/113", .repealed, []⟩
+noncomputable def «114» : Sec := ⟨"/au/act/C2004A05155/114", .repealed, []⟩
+noncomputable def «12» : Sec := ⟨"/au/act/C2004A05155/12", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce)]⟩
+noncomputable def «13» : Sec := ⟨"/au/act/C2004A05155/13", .inForce, []⟩
+noncomputable def «14» : Sec := ⟨"/au/act/C2004A05155/14", .inForce, []⟩
+noncomputable def «15» : Sec := ⟨"/au/act/C2004A05155/15", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce)]⟩
+noncomputable def «16» : Sec := ⟨"/au/act/C2004A05155/16", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/b/i", .inForce), ("2/b/ii", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce)]⟩
+noncomputable def «17» : Sec := ⟨"/au/act/C2004A05155/17", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «18» : Sec := ⟨"/au/act/C2004A05155/18", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce)]⟩
+noncomputable def «19» : Sec := ⟨"/au/act/C2004A05155/19", .inForce, []⟩
+noncomputable def «2» : Sec := ⟨"/au/act/C2004A05155/2", .inForce, []⟩
+noncomputable def «20» : Sec := ⟨"/au/act/C2004A05155/20", .inForce, []⟩
+noncomputable def «21» : Sec := ⟨"/au/act/C2004A05155/21", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «22» : Sec := ⟨"/au/act/C2004A05155/22", .repealed, []⟩
+noncomputable def «23» : Sec := ⟨"/au/act/C2004A05155/23", .repealed, []⟩
+noncomputable def «24» : Sec := ⟨"/au/act/C2004A05155/24", .repealed, []⟩
+noncomputable def «25» : Sec := ⟨"/au/act/C2004A05155/25", .repealed, []⟩
+noncomputable def «25A» : Sec := ⟨"/au/act/C2004A05155/25A", .repealed, []⟩
+noncomputable def «26» : Sec := ⟨"/au/act/C2004A05155/26", .repealed, []⟩
+noncomputable def «27» : Sec := ⟨"/au/act/C2004A05155/27", .repealed, []⟩
+noncomputable def «28» : Sec := ⟨"/au/act/C2004A05155/28", .repealed, []⟩
+noncomputable def «29» : Sec := ⟨"/au/act/C2004A05155/29", .repealed, []⟩
+noncomputable def «3» : Sec := ⟨"/au/act/C2004A05155/3", .inForce, []⟩
+noncomputable def «30» : Sec := ⟨"/au/act/C2004A05155/30", .repealed, []⟩
+noncomputable def «31» : Sec := ⟨"/au/act/C2004A05155/31", .repealed, []⟩
+noncomputable def «32» : Sec := ⟨"/au/act/C2004A05155/32", .repealed, []⟩
+noncomputable def «33» : Sec := ⟨"/au/act/C2004A05155/33", .repealed, []⟩
+noncomputable def «34» : Sec := ⟨"/au/act/C2004A05155/34", .repealed, []⟩
+noncomputable def «34A» : Sec := ⟨"/au/act/C2004A05155/34A", .repealed, []⟩
+noncomputable def «35» : Sec := ⟨"/au/act/C2004A05155/35", .repealed, []⟩
+noncomputable def «36» : Sec := ⟨"/au/act/C2004A05155/36", .repealed, []⟩
+noncomputable def «37» : Sec := ⟨"/au/act/C2004A05155/37", .repealed, []⟩
+noncomputable def «38» : Sec := ⟨"/au/act/C2004A05155/38", .repealed, []⟩
+noncomputable def «39» : Sec := ⟨"/au/act/C2004A05155/39", .repealed, []⟩
+noncomputable def «4» : Sec := ⟨"/au/act/C2004A05155/4", .inForce, []⟩
+noncomputable def «40» : Sec := ⟨"/au/act/C2004A05155/40", .repealed, []⟩
+noncomputable def «41» : Sec := ⟨"/au/act/C2004A05155/41", .repealed, []⟩
+noncomputable def «42» : Sec := ⟨"/au/act/C2004A05155/42", .repealed, []⟩
+noncomputable def «43» : Sec := ⟨"/au/act/C2004A05155/43", .repealed, []⟩
+noncomputable def «44» : Sec := ⟨"/au/act/C2004A05155/44", .repealed, []⟩
+noncomputable def «45» : Sec := ⟨"/au/act/C2004A05155/45", .repealed, []⟩
+noncomputable def «46» : Sec := ⟨"/au/act/C2004A05155/46", .repealed, []⟩
+noncomputable def «47» : Sec := ⟨"/au/act/C2004A05155/47", .repealed, []⟩
+noncomputable def «48» : Sec := ⟨"/au/act/C2004A05155/48", .repealed, []⟩
+noncomputable def «49» : Sec := ⟨"/au/act/C2004A05155/49", .repealed, []⟩
+noncomputable def «5» : Sec := ⟨"/au/act/C2004A05155/5", .inForce, [("def:applicable percentage", .inForce), ("def:Austrade", .inForce), ("def:Australian law", .inForce), ("def:CEO of Austrade", .inForce), ("def:eligible", .inForce), ("def:eligible expense", .inForce), ("def:eligible product", .inForce), ("def:export", .inForce), ("def:grant", .inForce), ("def:grant agreement", .inForce), ("def:grantee", .inForce), ("def:ready to export", .inForce), ("def:relevant matter", .inForce), ("def:reviewable decision", .inForce), ("def:rules", .inForce)]⟩
+noncomputable def «50» : Sec := ⟨"/au/act/C2004A05155/50", .repealed, []⟩
+noncomputable def «51» : Sec := ⟨"/au/act/C2004A05155/51", .repealed, []⟩
+noncomputable def «52» : Sec := ⟨"/au/act/C2004A05155/52", .repealed, []⟩
+noncomputable def «53» : Sec := ⟨"/au/act/C2004A05155/53", .repealed, []⟩
+noncomputable def «54» : Sec := ⟨"/au/act/C2004A05155/54", .repealed, []⟩
+noncomputable def «55» : Sec := ⟨"/au/act/C2004A05155/55", .repealed, []⟩
+noncomputable def «56» : Sec := ⟨"/au/act/C2004A05155/56", .repealed, []⟩
+noncomputable def «56A» : Sec := ⟨"/au/act/C2004A05155/56A", .repealed, []⟩
+noncomputable def «57» : Sec := ⟨"/au/act/C2004A05155/57", .repealed, []⟩
+noncomputable def «57A» : Sec := ⟨"/au/act/C2004A05155/57A", .repealed, []⟩
+noncomputable def «57B» : Sec := ⟨"/au/act/C2004A05155/57B", .repealed, []⟩
+noncomputable def «57C» : Sec := ⟨"/au/act/C2004A05155/57C", .repealed, []⟩
+noncomputable def «58» : Sec := ⟨"/au/act/C2004A05155/58", .repealed, []⟩
+noncomputable def «59» : Sec := ⟨"/au/act/C2004A05155/59", .repealed, []⟩
+noncomputable def «6» : Sec := ⟨"/au/act/C2004A05155/6", .inForce, []⟩
+noncomputable def «60» : Sec := ⟨"/au/act/C2004A05155/60", .repealed, []⟩
+noncomputable def «61» : Sec := ⟨"/au/act/C2004A05155/61", .repealed, []⟩
+noncomputable def «62» : Sec := ⟨"/au/act/C2004A05155/62", .repealed, []⟩
+noncomputable def «63» : Sec := ⟨"/au/act/C2004A05155/63", .repealed, []⟩
+noncomputable def «64» : Sec := ⟨"/au/act/C2004A05155/64", .repealed, []⟩
+noncomputable def «65» : Sec := ⟨"/au/act/C2004A05155/65", .repealed, []⟩
+noncomputable def «66» : Sec := ⟨"/au/act/C2004A05155/66", .repealed, []⟩
+noncomputable def «67» : Sec := ⟨"/au/act/C2004A05155/67", .repealed, []⟩
+noncomputable def «68» : Sec := ⟨"/au/act/C2004A05155/68", .repealed, []⟩
+noncomputable def «69» : Sec := ⟨"/au/act/C2004A05155/69", .repealed, []⟩
+noncomputable def «7» : Sec := ⟨"/au/act/C2004A05155/7", .inForce, []⟩
+noncomputable def «70» : Sec := ⟨"/au/act/C2004A05155/70", .repealed, []⟩
+noncomputable def «71» : Sec := ⟨"/au/act/C2004A05155/71", .repealed, []⟩
+noncomputable def «72» : Sec := ⟨"/au/act/C2004A05155/72", .repealed, []⟩
+noncomputable def «73» : Sec := ⟨"/au/act/C2004A05155/73", .repealed, []⟩
+noncomputable def «73A» : Sec := ⟨"/au/act/C2004A05155/73A", .repealed, []⟩
+noncomputable def «74» : Sec := ⟨"/au/act/C2004A05155/74", .repealed, []⟩
+noncomputable def «75» : Sec := ⟨"/au/act/C2004A05155/75", .repealed, []⟩
+noncomputable def «76» : Sec := ⟨"/au/act/C2004A05155/76", .repealed, []⟩
+noncomputable def «77» : Sec := ⟨"/au/act/C2004A05155/77", .repealed, []⟩
+noncomputable def «78» : Sec := ⟨"/au/act/C2004A05155/78", .repealed, []⟩
+noncomputable def «79» : Sec := ⟨"/au/act/C2004A05155/79", .repealed, []⟩
+noncomputable def «79A» : Sec := ⟨"/au/act/C2004A05155/79A", .repealed, []⟩
+noncomputable def «79B» : Sec := ⟨"/au/act/C2004A05155/79B", .repealed, []⟩
+noncomputable def «79C» : Sec := ⟨"/au/act/C2004A05155/79C", .repealed, []⟩
+noncomputable def «79D» : Sec := ⟨"/au/act/C2004A05155/79D", .repealed, []⟩
+noncomputable def «79E» : Sec := ⟨"/au/act/C2004A05155/79E", .repealed, []⟩
+noncomputable def «8» : Sec := ⟨"/au/act/C2004A05155/8", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «80» : Sec := ⟨"/au/act/C2004A05155/80", .repealed, []⟩
+noncomputable def «81» : Sec := ⟨"/au/act/C2004A05155/81", .repealed, []⟩
+noncomputable def «82» : Sec := ⟨"/au/act/C2004A05155/82", .repealed, []⟩
+noncomputable def «83» : Sec := ⟨"/au/act/C2004A05155/83", .repealed, []⟩
+noncomputable def «84» : Sec := ⟨"/au/act/C2004A05155/84", .repealed, []⟩
+noncomputable def «85» : Sec := ⟨"/au/act/C2004A05155/85", .repealed, []⟩
+noncomputable def «85A» : Sec := ⟨"/au/act/C2004A05155/85A", .repealed, []⟩
+noncomputable def «86» : Sec := ⟨"/au/act/C2004A05155/86", .repealed, []⟩
+noncomputable def «87» : Sec := ⟨"/au/act/C2004A05155/87", .repealed, []⟩
+noncomputable def «87A» : Sec := ⟨"/au/act/C2004A05155/87A", .repealed, []⟩
+noncomputable def «87AA» : Sec := ⟨"/au/act/C2004A05155/87AA", .repealed, []⟩
+noncomputable def «87B» : Sec := ⟨"/au/act/C2004A05155/87B", .repealed, []⟩
+noncomputable def «87C» : Sec := ⟨"/au/act/C2004A05155/87C", .repealed, []⟩
+noncomputable def «88» : Sec := ⟨"/au/act/C2004A05155/88", .repealed, []⟩
+noncomputable def «89» : Sec := ⟨"/au/act/C2004A05155/89", .repealed, []⟩
+noncomputable def «9» : Sec := ⟨"/au/act/C2004A05155/9", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/b/i", .inForce), ("1/b/ii", .inForce), ("1/b/iii", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce)]⟩
+noncomputable def «90» : Sec := ⟨"/au/act/C2004A05155/90", .repealed, []⟩
+noncomputable def «91» : Sec := ⟨"/au/act/C2004A05155/91", .repealed, []⟩
+noncomputable def «92» : Sec := ⟨"/au/act/C2004A05155/92", .repealed, []⟩
+noncomputable def «93» : Sec := ⟨"/au/act/C2004A05155/93", .repealed, []⟩
+noncomputable def «94» : Sec := ⟨"/au/act/C2004A05155/94", .repealed, []⟩
+noncomputable def «95» : Sec := ⟨"/au/act/C2004A05155/95", .repealed, []⟩
+noncomputable def «96» : Sec := ⟨"/au/act/C2004A05155/96", .repealed, []⟩
+noncomputable def «97» : Sec := ⟨"/au/act/C2004A05155/97", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce)]⟩
+noncomputable def «98» : Sec := ⟨"/au/act/C2004A05155/98", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «99» : Sec := ⟨"/au/act/C2004A05155/99", .inForce, []⟩
+
+namespace S0
+/-- The units of this file, in the order of the title's index. -/
+noncomputable def secs : List Sec := [«1», «10», «100», «101», «102», «103», «104», «105», «105A», «105B», «106», «106A», «107», «108», «109», «11», «110», «111», «112», «113», «114», «12», «13», «14», «15», «16», «17», «18», «19», «2», «20», «21», «22», «23», «24», «25», «25A», «26», «27», «28», «29», «3», «30», «31», «32», «33», «34», «34A», «35», «36», «37», «38», «39», «4», «40», «41», «42», «43», «44», «45», «46», «47», «48», «49», «5», «50», «51», «52», «53», «54», «55», «56», «56A», «57», «57A», «57B», «57C», «58», «59», «6», «60», «61», «62», «63», «64», «65», «66», «67», «68», «69», «7», «70», «71», «72», «73», «73A», «74», «75», «76», «77», «78», «79», «79A», «79B», «79C», «79D», «79E», «8», «80», «81», «82», «83», «84», «85», «85A», «86», «87», «87A», «87AA», «87B», «87C», «88», «89», «9», «90», «91», «92», «93», «94», «95», «96», «97», «98», «99»]
+/-- This file's part of the title's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/au/act/C2004A05155/", "", "", secs,
+  [⟨"1", ["1"]⟩, ⟨"10", ["10"]⟩, ⟨"100", ["100"]⟩, ⟨"101", ["101"]⟩, ⟨"102", ["102"]⟩, ⟨"103", ["103"]⟩, ⟨"104", ["104"]⟩, ⟨"105", ["105", "105A", "105B"]⟩, ⟨"106", ["106", "106A"]⟩, ⟨"107", ["107"]⟩, ⟨"108", ["108"]⟩, ⟨"109", ["109"]⟩, ⟨"11", ["11"]⟩, ⟨"110", ["110"]⟩, ⟨"111", ["111"]⟩, ⟨"112", ["112"]⟩, ⟨"113", ["113"]⟩, ⟨"114", ["114"]⟩, ⟨"12", ["12"]⟩, ⟨"13", ["13"]⟩, ⟨"14", ["14"]⟩, ⟨"15", ["15"]⟩, ⟨"16", ["16"]⟩, ⟨"17", ["17"]⟩, ⟨"18", ["18"]⟩, ⟨"19", ["19"]⟩, ⟨"2", ["2"]⟩, ⟨"20", ["20"]⟩, ⟨"21", ["21"]⟩, ⟨"22", ["22"]⟩, ⟨"23", ["23"]⟩, ⟨"24", ["24"]⟩, ⟨"25", ["25", "25A"]⟩, ⟨"26", ["26"]⟩, ⟨"27", ["27"]⟩, ⟨"28", ["28"]⟩, ⟨"29", ["29"]⟩, ⟨"3", ["3"]⟩, ⟨"30", ["30"]⟩, ⟨"31", ["31"]⟩, ⟨"32", ["32"]⟩, ⟨"33", ["33"]⟩, ⟨"34", ["34", "34A"]⟩, ⟨"35", ["35"]⟩, ⟨"36", ["36"]⟩, ⟨"37", ["37"]⟩, ⟨"38", ["38"]⟩, ⟨"39", ["39"]⟩, ⟨"4", ["4"]⟩, ⟨"40", ["40"]⟩, ⟨"41", ["41"]⟩, ⟨"42", ["42"]⟩, ⟨"43", ["43"]⟩, ⟨"44", ["44"]⟩, ⟨"45", ["45"]⟩, ⟨"46", ["46"]⟩, ⟨"47", ["47"]⟩, ⟨"48", ["48"]⟩, ⟨"49", ["49"]⟩, ⟨"5", ["5"]⟩, ⟨"50", ["50"]⟩, ⟨"51", ["51"]⟩, ⟨"52", ["52"]⟩, ⟨"53", ["53"]⟩, ⟨"54", ["54"]⟩, ⟨"55", ["55"]⟩, ⟨"56", ["56", "56A"]⟩, ⟨"57", ["57", "57A", "57B", "57C"]⟩, ⟨"58", ["58"]⟩, ⟨"59", ["59"]⟩, ⟨"6", ["6"]⟩, ⟨"60", ["60"]⟩, ⟨"61", ["61"]⟩, ⟨"62", ["62"]⟩, ⟨"63", ["63"]⟩, ⟨"64", ["64"]⟩, ⟨"65", ["65"]⟩, ⟨"66", ["66"]⟩, ⟨"67", ["67"]⟩, ⟨"68", ["68"]⟩, ⟨"69", ["69"]⟩, ⟨"7", ["7"]⟩, ⟨"70", ["70"]⟩, ⟨"71", ["71"]⟩, ⟨"72", ["72"]⟩, ⟨"73", ["73", "73A"]⟩, ⟨"74", ["74"]⟩, ⟨"75", ["75"]⟩, ⟨"76", ["76"]⟩, ⟨"77", ["77"]⟩, ⟨"78", ["78"]⟩, ⟨"79", ["79", "79A", "79B", "79C", "79D", "79E"]⟩, ⟨"8", ["8"]⟩, ⟨"80", ["80"]⟩, ⟨"81", ["81"]⟩, ⟨"82", ["82"]⟩, ⟨"83", ["83"]⟩, ⟨"84", ["84"]⟩, ⟨"85", ["85", "85A"]⟩, ⟨"86", ["86"]⟩, ⟨"87", ["87", "87A", "87AA", "87B", "87C"]⟩, ⟨"88", ["88"]⟩, ⟨"89", ["89"]⟩, ⟨"9", ["9"]⟩, ⟨"90", ["90"]⟩, ⟨"91", ["91"]⟩, ⟨"92", ["92"]⟩, ⟨"93", ["93"]⟩, ⟨"94", ["94"]⟩, ⟨"95", ["95"]⟩, ⟨"96", ["96"]⟩, ⟨"97", ["97"]⟩, ⟨"98", ["98"]⟩, ⟨"99", ["99"]⟩], by decide +kernel⟩
+end S0
+
+end AuLaw.Act.C2004A05155

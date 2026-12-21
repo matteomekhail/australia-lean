@@ -1,0 +1,120 @@
+import AuLaw.Kernel.Basic
+import AuLaw.Act.C1903A00020.S0
+import AuLaw.Act.C1953A00001.S3
+import AuLaw.Act.C2004A00538.S0
+import AuLaw.Act.C2004A00818.S10
+import AuLaw.Act.C2004A01620.S0
+import AuLaw.Act.C2004A03668.S0
+import AuLaw.Act.C2004A04525.S0
+import AuLaw.Act.C2004A04686.S0
+import AuLaw.Act.C2009A00013.S0
+import AuLaw.Act.C2011A00059.S0
+import AuLaw.Act.C2012A00168.S0
+import AuLaw.Instr.F2014L00911.S0
+
+namespace AuLaw.Instr.F2014L00911.Refs0
+open AuLaw
+
+/-- Cross-references read from the words of this title, each to a unit or subdivision in force. -/
+noncomputable def refs : List Ref := [
+  ⟨⟨AuLaw.Instr.F2014L00911.«4», "def:banking day", some 2⟩, ⟨AuLaw.Instr.F2014L00911.«19», "2", some 3⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«4», "def:CSC", some 18⟩, ⟨AuLaw.Act.C2011A00059.«4», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«4», "def:dematerialised security", some 19⟩, ⟨AuLaw.Instr.F2014L00911.«22», "2", some 6⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«4», "def:Department of Defence", some 20⟩, ⟨AuLaw.Act.C1903A00020.«1», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«4», "def:proper", some 33⟩, ⟨AuLaw.Instr.F2014L00911.«29», "3", some 11⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«4», "def:reporting entity", some 44⟩, ⟨AuLaw.Instr.F2014L00911.«17J», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«4», "def:senior executives/b", some 47⟩, ⟨AuLaw.Instr.F2014L00911.«4», "def:senior executives/a", some 46⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«4», "def:senior executives/c", some 48⟩, ⟨AuLaw.Instr.F2014L00911.«4», "def:senior executives/a", some 46⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«4», "def:superannuation scheme administered by CSC", some 49⟩, ⟨AuLaw.Act.C2011A00059.«4», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«4», "def:threshold remuneration amount", some 50⟩, ⟨AuLaw.Instr.F2014L00911.«4A», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«4», "def:total remuneration band/a", some 62⟩, ⟨AuLaw.Instr.F2014L00911.«17CB», "3", some 13⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«4», "def:total remuneration band/b", some 63⟩, ⟨AuLaw.Instr.F2014L00911.«17CC», "3", some 13⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«10», "b", some 1⟩, ⟨AuLaw.Instr.F2014L00911.«10», "a", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«12», "2", some 1⟩, ⟨AuLaw.Act.C2004A01620.«21», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«13», "1/b", some 2⟩, ⟨AuLaw.Instr.F2014L00911.«12», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«14», "1/b", some 2⟩, ⟨AuLaw.Instr.F2014L00911.«12», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«16A», "1/c", some 5⟩, ⟨AuLaw.Instr.F2014L00911.«12», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«16B», "3", some 10⟩, ⟨AuLaw.Instr.F2014L00911.«16B», "2", some 7⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«16C», "1/b", some 2⟩, ⟨AuLaw.Instr.F2014L00911.«16A», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«16C», "2", some 4⟩, ⟨AuLaw.Instr.F2014L00911.«13», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«16DA», "3", some 2⟩, ⟨AuLaw.Instr.F2014L00911.«16DA», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«16E», "5/b", some 8⟩, ⟨AuLaw.Instr.F2014L00911.«16E», "3", some 2⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17AD», "b", some 1⟩, ⟨AuLaw.Instr.F2014L00911.«17AE», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17AD», "c/ii", some 4⟩, ⟨AuLaw.Instr.F2014L00911.«17AF», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17AD», "d", some 5⟩, ⟨AuLaw.Instr.F2014L00911.«17AG», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17AD», "daa", some 6⟩, ⟨AuLaw.Instr.F2014L00911.«17AGA», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17AD», "f", some 9⟩, ⟨AuLaw.Instr.F2014L00911.«17AH», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17AD», "g", some 10⟩, ⟨AuLaw.Instr.F2014L00911.«17AI», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17AD», "h", some 11⟩, ⟨AuLaw.Instr.F2014L00911.«17AJ», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17AE», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00911.«17AD», "b", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17AF», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00911.«17AD», "c/ii", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17AG», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00911.«17AD», "d", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17AG», "2/a", some 2⟩, ⟨AuLaw.Instr.F2014L00911.«10», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17AG», "4/c", some 37⟩, ⟨AuLaw.Act.C2004A00538.«24», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17AGA», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00911.«17AD», "daa", some 6⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17AH», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00911.«17AD», "f", some 9⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17AI», "", none⟩, ⟨AuLaw.Instr.F2014L00911.«17AD», "g", some 10⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17AJ», "", none⟩, ⟨AuLaw.Instr.F2014L00911.«17AD», "h", some 11⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17BE», "o", some 29⟩, ⟨AuLaw.Instr.F2014L00911.«17BE», "n", some 25⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17BG», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00911.«30», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17CA», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00911.«17AD», "da", some 7⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17CA», "2/j", some 11⟩, ⟨AuLaw.Instr.F2014L00911.«17CA», "2/c", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17CB», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00911.«17AD», "da", some 7⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17CB», "2/b/ix", some 12⟩, ⟨AuLaw.Instr.F2014L00911.«17CB», "2/b/ii", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17CC», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00911.«17AD», "da", some 7⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17CC», "2/b/ix", some 12⟩, ⟨AuLaw.Instr.F2014L00911.«17CC», "2/b/ii", some 5⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17CD», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00911.«17AD», "da", some 7⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17CE», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00911.«17CA», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17CE», "2", some 1⟩, ⟨AuLaw.Instr.F2014L00911.«17CA», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17C», "2/c/i", some 9⟩, ⟨AuLaw.Instr.F2014L00911.«17C», "2/c/ii", some 10⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17F», "3/a/i", some 7⟩, ⟨AuLaw.Instr.F2014L00911.«17F», "2", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17F», "3/b", some 9⟩, ⟨AuLaw.Instr.F2014L00911.«17F», "2", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17F», "3/c/i", some 11⟩, ⟨AuLaw.Instr.F2014L00911.«17F», "2", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17J», "2/a", some 2⟩, ⟨AuLaw.Instr.F2014L00911.«17J», "3", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17J», "2/b", some 3⟩, ⟨AuLaw.Instr.F2014L00911.«17J», "3", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«17K», "3", some 4⟩, ⟨AuLaw.Instr.F2014L00911.«17K», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«18A», "1/a", some 2⟩, ⟨AuLaw.Act.C2011A00059.«29A», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«18A», "2", some 6⟩, ⟨AuLaw.Instr.F2014L00911.«18A», "1", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«20», "", none⟩, ⟨AuLaw.Instr.F2014L00911.«19», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«22B», "2/a", some 8⟩, ⟨AuLaw.Instr.F2014L00911.«22B», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«25B», "6/a", some 14⟩, ⟨AuLaw.Instr.F2014L00911.«25B», "5", some 12⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«25D», "2", some 5⟩, ⟨AuLaw.Instr.F2014L00911.«25D», "4", some 13⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«25D», "5/b", some 18⟩, ⟨AuLaw.Instr.F2014L00911.«25D», "4", some 13⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«25E», "2", some 3⟩, ⟨AuLaw.Instr.F2014L00911.«25E», "4", some 12⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«25E», "5/b", some 17⟩, ⟨AuLaw.Instr.F2014L00911.«25E», "4", some 12⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«25EA», "2/b", some 5⟩, ⟨AuLaw.Instr.F2014L00911.«25D», "4", some 13⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«25G», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00911.«25D», "4", some 13⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«25G», "2", some 1⟩, ⟨AuLaw.Instr.F2014L00911.«25F», "3", some 11⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«27A», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00911.«16E», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«27A», "2", some 1⟩, ⟨AuLaw.Instr.F2014L00911.«16E», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«28», "2", some 1⟩, ⟨AuLaw.Instr.F2014L00911.«17», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«28E», "k", some 24⟩, ⟨AuLaw.Instr.F2014L00911.«28E», "j", some 20⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«28E», "oa", some 36⟩, ⟨AuLaw.Instr.F2014L00911.«28EA», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«28EA», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00911.«28E», "oa", some 36⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«28EA», "2/j", some 11⟩, ⟨AuLaw.Instr.F2014L00911.«28EA», "2/c", some 4⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«28EB», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00911.«28E», "oa", some 36⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«28EC», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00911.«28EA», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«28EC», "2", some 1⟩, ⟨AuLaw.Instr.F2014L00911.«28EA», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«29», "1", some 0⟩, ⟨AuLaw.Instr.F2014L00911.«29», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«29A», "", none⟩, ⟨AuLaw.Act.C2004A00818.«883D», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«36», "2", some 1⟩, ⟨AuLaw.Instr.F2014L00911.«16E», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«36», "2", some 1⟩, ⟨AuLaw.Instr.F2014L00911.«16EA», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«36», "3", some 2⟩, ⟨AuLaw.Instr.F2014L00911.«17», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«36», "6", some 5⟩, ⟨AuLaw.Instr.F2014L00911.«27A», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«36», "6", some 5⟩, ⟨AuLaw.Instr.F2014L00911.«16E», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«40», "3", some 4⟩, ⟨AuLaw.Instr.F2014L00911.«16E», "6", some 9⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«sch1/5», "a/ii", some 2⟩, ⟨AuLaw.Act.C2004A00538.«40», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«sch1/7», "d/iii", some 10⟩, ⟨AuLaw.Act.C1953A00001.«4A», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«sch1/7», "d/v", some 12⟩, ⟨AuLaw.Act.C2009A00013.«60-80», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«sch1/7», "d/vii", some 14⟩, ⟨AuLaw.Act.C2012A00168.«120-5», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«sch1/7», "e/ii", some 19⟩, ⟨AuLaw.Act.C2009A00013.«60-15», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«sch1/21», "c/ii", some 4⟩, ⟨AuLaw.Act.C2004A03668.«72A», "2", some 1⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«sch1/21», "c/iii", some 5⟩, ⟨AuLaw.Act.C2004A04525.«125», "1", some 0⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«sch1/21», "d/i", some 7⟩, ⟨AuLaw.Act.C2004A04525.«104», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«sch1/21», "d/ii", some 8⟩, ⟨AuLaw.Act.C2004A04686.«9», "", none⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«sch3/1», "", none⟩, ⟨AuLaw.Instr.F2014L00911.«17CA», "3", some 12⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«sch3/2», "", none⟩, ⟨AuLaw.Instr.F2014L00911.«17CB», "4", some 16⟩⟩,
+  ⟨⟨AuLaw.Instr.F2014L00911.«sch3/3», "", none⟩, ⟨AuLaw.Instr.F2014L00911.«17CC», "4", some 14⟩⟩]
+theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
+
+end AuLaw.Instr.F2014L00911.Refs0
