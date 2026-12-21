@@ -2,7 +2,7 @@
 
 The [readings](data/readings.tsv) give a reason and a classification for each group examined in this pass. The [pair register](results/followup_pairs.tsv) assigns each new ordered pair of source lines to a single group. Look up the part before `@` in [editions.csv](data/editions.csv) for the text, version and hash. The number after it is the extracted line. Use `python3 src/followup.py --write` to regenerate this table. The original screening and its priorities remain unchanged for comparison.
 
-A **conditional** result requires a fact pattern and interpretation that leave no compliant choice. An **open** result still needs facts or interpretation. A **reference** issue is a mismatch in the cited provision. Other entries describe why the match alone is insufficient. A consistent alternative is a test of sensitivity, not a legal determination.
+A **conditional** result requires a fact pattern and interpretation that leave no compliant choice. A **reference** issue is a mismatch in the cited provision. Other entries describe why the match alone is insufficient. A consistent alternative is a test of sensitivity, not a legal determination.
 
 ## Northern Territory
 
@@ -32,7 +32,7 @@ The [Planning Act 1999](https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12
 
 ## Within-document review
 
-The first 211 groups have additional pairs within a file. A group can also include other pairs. The notes are a reading of the shared issue, with detailed provision checks for the cases below. A flag for further work is preserved when the match leaves important facts unresolved.
+The first 211 groups have additional pairs within a file. A group can also include other pairs. The notes are a reading of the shared issue, with detailed provision checks for the cases below. A distinction describes what the text match omits. Actual legal applicability remains a separate question.
 
 [Lean models](proofs/Within.lean) · These six further candidates vary in strength.
 
@@ -72,7 +72,7 @@ ACT [Confiscation of Criminal Assets Act 2003](https://www.legislation.act.gov.a
 
 ## Cross-document review
 
-[Lean models](proofs/CrossDocuments.lean) · 175 groups have only cross-document pairs left after deduplication. Identical subjects such as “the court” often conceal a change of jurisdiction, procedural power or order. G458 alone accounts for 492 combinations. Its general phrase is insufficient to clear those remedies individually. It remains open.
+[Lean models](proofs/CrossDocuments.lean) · 175 groups have only cross-document pairs left after deduplication. Identical subjects such as “the court” often conceal a change of jurisdiction, procedural power or order. G458 alone accounts for 492 combinations. The second check below distinguishes the orders behind these matches.
 
 ### G556 · A permit decision falls due without council consent
 
@@ -120,3 +120,23 @@ The matched clauses in s 78(3)–(4) separate a timely ministerial certificate f
 - **G790** · [NT Residential Tenancies Regulations 2000](https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12174), Schedule 2 clause 19. No timely Tribunal application and expiry of the waiting period activate the ordinary permission. A timely application has its own route.
 - **G792** · [Victorian application of the Legal Profession Uniform Law](https://www.legislation.vic.gov.au/in-force/acts/legal-profession-uniform-law-application-act-2014/018), ss 43 and 211. Section 43(2) incorporates other requirements, including insurance where applicable.
 - **G870** · [Victorian Fundraising Act 1998](https://www.legislation.vic.gov.au/in-force/acts/fundraising-act-1998/042), s 19A. The exception in (3) addresses particular categories under (1). It does not erase the separate suspicion or recent offence limits in (2) and (4).
+
+## Checking broad matches against the operative provisions
+
+We revisited 31 groups where the initial words concealed the actual remedy, factor or stage of the proceeding. The [order index](data/order_references.tsv) assigns a subject to each of 105 distinct duty or prohibition references across 556 new pairs. The integrity check verifies the mapping to the original coordinates. The subject descriptions are editorial judgments.
+
+| Group | Pairs | Why the words are insufficient |
+|---|---:|---|
+| G382 | 17 | Breach of a suspended sentence is a different power from the matched civil, costs, release and procedural orders. |
+| G458 | 492 | Fourteen duty lines and 37 restrictions yield 492 new combinations after earlier comparisons. Six notes in the [Drugs, Poisons and Controlled Substances Act](https://www.legislation.vic.gov.au/in-force/acts/drugs-poisons-and-controlled-substances-act-1981/147) refer to declarations under [Sentencing Act s 89DI](https://www.legislation.vic.gov.au/in-force/acts/sentencing-act-1991/234). The hearing safeguards at lines 3143 and 3162 concern recovery of assistance under ss 87A and 87AB. They do not govern that declaration. |
+| G666 | 16 | A penalty payment under ACT confiscation legislation is distinct from seizure, remand, civil procedure or enforcement. |
+| G745 | 31 | Norfolk Island bores enforcement and a sentencing breach are distinct. Within-file sentencing combinations already examined elsewhere are excluded from this group. |
+
+[Additional Lean tests](proofs/Procedure.lean) explore four other potentially misleading comparisons.
+
+- **G119** · Under [Building Act 1993](https://www.legislation.vic.gov.au/in-force/acts/building-act-1993/153) ss 178A, 179(1)(db) and 182, the last day for a show cause notice need not be the first permissible day. An earlier opportunity may satisfy both limits. `VicNotice.feasible` also identifies when the window is empty. The model separately tests the express limitation on applying the Division to suspended practitioners. The employee licensing route is distinct.
+- **G254** · In [ACT Elected Body Act Schedule 1](https://www.legislation.act.gov.au/a/2008-12/), s 133B(3) borrows the s 135(4) voting procedure. That alone need not import the separate residence evidence bar in s 135A. `ACTBallot` shows exactly which extra assumption creates a clash with a favourable panel decision. The two postal procedures are separate. No dual-route ballot is assumed to exist.
+- **G485** · [Accident Compensation Act 1985 s 80](https://www.legislation.vic.gov.au/in-force/acts/accident-compensation-act-1985/237) and [Workplace Injury Rehabilitation and Compensation Act 2013 s 37](https://www.legislation.vic.gov.au/in-force/acts/workplace-injury-rehabilitation-and-compensation-act-2013/054) each qualify the period test for usual work. `VicWork` checks the six-month exclusion and a seven-month example within each scheme separately. It does not assign a worker to a scheme.
+- **G808** · The [Equal Opportunity Act 2010](https://www.legislation.vic.gov.au/in-force/acts/equal-opportunity-act-2010/032) has five matched fields in ss 44, 50, 52, 53 and 71 and three possible grounds under ss 79, 82B and 85. Section 13 recognises applicable exceptions and assigns the burden to the person relying on them. `VicEquality` tests each field and ground assuming proof of applicability. It does not establish that a particular exception succeeds.
+
+For comparison, G174 concerns temporary council administration under [Local Government Act 2020 s 232](https://www.legislation.vic.gov.au/in-force/acts/local-government-act-2020/027). The restriction in s 238 targets specified s 235 restructuring actions. G283's caveat, planning and sublease entries are distinct from a memorial of surrender of a mortgaged lease.

@@ -95,3 +95,19 @@ if __name__ == "__main__":
     print(
         f"Follow-up review covers {len(set(r[0] for r in rows))}/599 groups and {len(rows)}/2458 additional pairs."
     )
+
+    # The four largest generic "order under" families have a second index.
+    # Check every distinct reference in both directions, not just the totals.
+    topics = read("data/order_references.tsv", "\t")
+    lookup = {(t["id"], t["side"], t["reference"]): t["topic"] for t in topics}
+    expected = set()
+    examined = 0
+    for key, _, _, _, pos, neg in rows:
+        if key in {"G382", "G458", "G666", "G745"}:
+            expected.update([(key, "duty", pos), (key, "prohibition", neg)])
+            examined += 1
+    assert len(lookup) == len(topics) == 105 and lookup.keys() == expected
+    assert all(lookup.values()) and examined == 556
+    print(
+        f"Order review covers {len(lookup)} distinct source roles in {examined} pairs."
+    )
