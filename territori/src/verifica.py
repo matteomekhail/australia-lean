@@ -43,3 +43,6 @@ require(len(cases)==len({x['gruppo'] for x in cases})==6,'casi principali')
 for x in cases:
  require('namespace '+x['modello'] in Path('prove/Conflitti.lean').read_text() or 'namespace Audit.'+x['modello'] in Path('prove/Conflitti.lean').read_text(),x['modello'])
  require(x['riferimento'] in c[int(x['gruppo'][1:])]['riferimenti_positivi'],x['gruppo'])
+e=rows('risultati/esame.csv')
+require(len(e)==599 and sum(int(x['coppie']) for x in e)==2458,'secondo filtro')
+require(sum(int(x['senza_marcatore']) for x in e)==86 and sum(bool(x['nota_solo_coppie_senza_marcatore']) for x in e)==39,'coppie senza marcatore')

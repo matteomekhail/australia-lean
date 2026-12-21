@@ -63,6 +63,12 @@ La selezione di 196 testi federali usa il primo nome territoriale trovato nel ti
 - I 49, 270, 62, 380 e 221 gruppi dei cinque test si sovrappongono. `G000` identifica la prima riga dati di [candidati.csv](risultati/candidati.csv). I sei casi principali derivano dal test 0 e, per G066 e G306, dal test 1. I gruppi di area comprendono anche risultati interni a un solo file.
 - Le 100 note comprendono i 49 gruppi del test 0, i 23 gruppi del test 2 che coinvolgono più file e 28 altri gruppi. Le note sono un vaglio del contesto, di profondità variabile. Il confronto di coppie ordinate di coordinate segnala 283 gruppi interamente ripetuti. Dei rimanenti 599, 211 contengono nuove coppie interne, 175 coppie tra testi e 213 riguardano facoltà e divieto. La deduplicazione per riga non dimostra equivalenza tra norme. I frammenti per file possono ripetersi sulla stessa riga.
 
+## Seconda lettura delle coppie aggiuntive
+
+[Esame delle 2.458 coppie in 599 gruppi](risultati/esame.csv). Il programma ricerca indicatori di deroga, eccezione, tempo o condizione in una finestra di una riga prima e una dopo il riferimento. Nei PDF considera due righe prima e tre dopo. Le categorie possono sovrapporsi. Le 86 coppie prive di tali indicatori ricadono in 39 gruppi, commentati separatamente. Queste note brevi riguardano soltanto quelle coppie. Lo stato dei 599 gruppi rimane aperto per una valutazione completa. Il filtro non decide la compatibilità.
+
+Tra gli esempi significativi, in G276 la [sezione 33 dell’ACT](https://www.legislation.act.gov.au/a/2001-28/) distingue la presidenza dalla vicepresidenza. In G084 la [sezione 79 del NT](https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12282#page=69) tutela i dati personali e medici anche quando un’informazione è rilevante per il comitato di sicurezza. In Victoria i motivi di cancellazione dell’accreditamento sono sottoposti a eccezioni dopo intervento del tribunale amministrativo VCAT, nei limiti delle [sezioni 55ZB](https://www.legislation.vic.gov.au/in-force/acts/bus-safety-act-2009) e [219](https://www.legislation.vic.gov.au/in-force/acts/commercial-passenger-vehicle-industry-act-2017/). Questi controlli aggiuntivi sono formalizzati in Controlli.lean.
+
 ## Riproduzione dai testi
 
 Le origini non vengono ridistribuite. Per una ricostruzione facoltativa, usare una directory di lavoro vuota e copiarvi questa cartella con il nome `ext`. Eseguire dalla directory che contiene `ext`, con Python 3.12, requests, lxml e pdftotext di Poppler. L’opzione di scaricamento usa i collegamenti salvati e non accetta file con impronta diversa. Se un’origine è cambiata occorre disporre di una copia legittima di quella versione. Verificare nell’ambiente isolato la disponibilità di tutti i file prima di estrarre.
@@ -76,6 +82,7 @@ python3 ext/src/sospensioni.py
 python3 ext/src/schede.py
 python3 ext/src/vaglio.py
 python3 ext/src/priorita.py
+python3 ext/src/esame.py
 python3 ext/src/rapporto.py
 sh ext/verifica.sh
 ```

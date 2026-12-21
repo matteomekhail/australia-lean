@@ -200,3 +200,32 @@ theorem rispettoAvviso (p s r : Bool) :
     (viaAperta p s r && (protetto p r || ostacoloTemporale s r)) = false := by
   cases p <;> cases s <;> cases r <;> decide
 end RegoleUlteriori
+
+namespace Ruoli
+-- Government Procurement Act 2001 ACT s 33(2)–(4).
+inductive Posto where | presidente | vicepresidente | interno | esterno
+def richiedeDipendente : Posto → Bool
+  | .vicepresidente | .interno => true
+  | _ => false
+def escludeDipendente : Posto → Bool
+  | .presidente | .esterno => true
+  | _ => false
+theorem incarico (p : Posto) : richiedeDipendente p = !escludeDipendente p := by
+  cases p <;> decide
+-- Work Health and Safety (National Uniform Legislation) Act 2011 NT s 79.
+def riservata (personaleOMedica consenso identificabile rischioRagionevole : Bool) :=
+  personaleOMedica && !consenso && (identificabile || rischioRagionevole)
+def accesso (pertinente personaleOMedica consenso identificabile rischio : Bool) :=
+  pertinente && !riservata personaleOMedica consenso identificabile rischio
+theorem divietoPrevale (p m c i r : Bool) (h : riservata m c i r = true) :
+    accesso p m c i r = false := by simp [accesso,h]
+theorem anonimato : accesso true true false false false = true ∧
+    accesso true true false false true = false := by decide
+-- Victoria Bus Safety Act 2009 s 55ZB, Commercial Passenger Vehicle
+-- Industry Act 2017 s 219. Singolo motivo di revoca, elementi (1) accertati.
+def eccezioneVCAT (stessoMotivo annullato rinviato : Bool) :=
+  stessoMotivo && annullato && !rinviato
+def revoca (presupposti stessoMotivo annullato rinviato : Bool) :=
+  presupposti && !eccezioneVCAT stessoMotivo annullato rinviato
+theorem rinvio : revoca true true true false = false ∧ revoca true true true true = true := by decide
+end Ruoli
