@@ -147,3 +147,39 @@ theorem compatibile (f : Fatto) : urto (differita f) = false := by
   cases protetto f <;> simp
 end ACT65
 end Audit
+
+/- Fines and Penalties (Recovery) Act 2001 (NT) ss 49, 51, 100–102.
+   Un solo debito pecuniario. La domanda completa non equivale alla registrazione.
+   Il parametro estensione51 distingue la lettura inclusiva della definizione
+   di s 49 dalla tesi di un campo più ristretto della Parte 5. -/
+namespace Audit.NT102
+inductive Ricorso where | nessuno | prima | dopo
+  deriving DecidableEq
+structure Fatto where
+  tribunaleReciproco : Bool
+  societaConBeniApparenti : Bool
+  dovuta : Bool
+  richiestaECertificati : Bool
+  registrata : Bool
+  impugnazionePendente : Ricorso
+  giaEmesso : Bool
+def pratica (f : Fatto) := f.tribunaleReciproco && f.societaConBeniApparenti &&
+  f.dovuta && f.richiestaECertificati
+def obbligo (f : Fatto) := pratica f && f.registrata && !f.giaEmesso
+def blocco (f : Fatto) := !f.giaEmesso && f.impugnazionePendente == .prima
+def sospendiEsecuzione (f : Fatto) := f.giaEmesso && f.impugnazionePendente == .dopo
+def lettera (f : Fatto) (estensione51 : Bool) : Decisione :=
+  ⟨obbligo f, estensione51 && blocco f⟩
+def esempio : Fatto := ⟨true,true,true,true,true,.prima,false⟩
+theorem impossibile : ¬ ∃ a, conforme (lettera esempio true) a = true :=
+  (criterio _).mp (by decide)
+theorem durante : urto (lettera esempio false) = false := by decide
+theorem nonEsigibile : urto (lettera { esempio with dovuta := false } true) = false := by decide
+def post : Fatto := { esempio with giaEmesso := true, impugnazionePendente := .dopo }
+theorem successivo : lettera post true = ⟨false,false⟩ ∧ sospendiEsecuzione post = true := by decide
+-- Ipotesi di coordinamento: al momento dell'emissione il divieto differisce l'ordine.
+def differita (f : Fatto) : Decisione := ⟨obbligo f && !blocco f, blocco f⟩
+theorem compatibile (f : Fatto) : urto (differita f) = false := by
+  unfold urto differita
+  cases blocco f <;> simp
+end Audit.NT102
