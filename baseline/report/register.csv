@@ -1,4 +1,4 @@
-﻿id,titolo,classe,stato,vigente,modifiche_non_integrate,fonte
+﻿id,title,category,status,in_force,pending_amendments,source
 C1901A00001,Consolidated Revenue,Act,Repealed,False,False,https://www.legislation.gov.au/C1901A00001
 C1901A00002,Acts Interpretation Act 1901,Act,InForce,True,False,https://www.legislation.gov.au/C1901A00002
 C1901A00003,Consolidated Revenue,Act,Repealed,False,False,https://www.legislation.gov.au/C1901A00003

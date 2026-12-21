@@ -1,1 +1,0 @@
-{ righe := 635079, gruppi := 448376, opposti := 24, coppie := 6991, coinvolti := 455 }

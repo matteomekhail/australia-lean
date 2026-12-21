@@ -1,4 +1,4 @@
-﻿id,tabella,tipo,contesto,origine,stato_origine,citazione,frammento,destinatario,stato_destinatario,percorso,id_A,fonte
+﻿id,table,kind,context,origin,origin_status,citation,fragment,target_id,target_status,path,id_A,source
 auslaw-proved-61a8f9aa0465,proved,repealed_target_act,operative,C1901A00006,InForce,Customs Act 1901 (Cth) s 154(1) (def trade_mark),under the Trade Marks Act 1955,C1955A00020,Repealed,,,https://www.legislation.gov.au/C2026C00484
 auslaw-proved-188f9ed381fb,proved,dangling_internal_ref,operative,C1901A00006,InForce,Customs Act 1901 (Cth) s 269TM(7) (def relevant_notification_provision),"subsection 269TG(2), 269TH(2), 269TJ(2), (4), (5) or (6) or 269TK(2)",C1901A00006,InForce,/s/269TJ/ss/4,,https://www.legislation.gov.au/C2026C00484
 auslaw-proved-95851e050aad,proved,dangling_internal_ref,operative,C1901A00006,InForce,Customs Act 1901 (Cth) s 269TM(7) (def relevant_notification_provision),"subsection 269TG(2), 269TH(2), 269TJ(2), (4), (5) or (6) or 269TK(2)",C1901A00006,InForce,/s/269TJ/ss/5,,https://www.legislation.gov.au/C2026C00484

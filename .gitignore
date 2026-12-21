@@ -5,4 +5,4 @@
 **/.DS_Store
 **/.venv/
 **/cache/
-baseline/input/comandi.tsv
+baseline/input/commands.tsv

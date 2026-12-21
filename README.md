@@ -13,10 +13,10 @@ The studies overlap. Adding the two file counts would double-count some sources.
 
 ## Reproduce the checks
 
-Install Lean 4.35.0 with Lake, Python 3 and gzip. From a checkout of the repository, run both commands.
+Install Lean 4.35.0, Python 3.10 or later and gzip. From a checkout of the repository, run both commands.
 
 ```sh
-sh baseline/verifica.sh
+sh baseline/verify.sh
 sh territori/verifica.sh
 ```
 

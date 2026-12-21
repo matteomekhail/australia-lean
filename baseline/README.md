@@ -1,83 +1,63 @@
-# Australia in Lean 4
+# National legislation study
 
-Ricerca sperimentale del 19 dicembre 2026. Aprire **Rapporto.html** nel browser per leggere le schede, consultare gli archivi e provare le nove combinazioni del modello sugli assegni. Il file funziona senza rete. Le fonti esterne richiedono internet.
+**19 December 2026** · [Interactive report](Report.html) · [Case studies](report/cases.csv) · [Group reviews](report/groups.csv) · [Sources and licences](../NOTICE.md)
 
-## Cosa è stato verificato
+Download the HTML file and open it locally. The tables, filters and all nine cheque scenarios work offline. External source links require internet access.
 
-Ho cercato formulazioni opposte nei 40.755 documenti legislativi dell’Open Australian Legal Corpus di Isaacus. Li ho rappresentati in Lean tramite edizioni identificabili, riferimenti a righe e frammenti modali. La struttura delle disposizioni federali proviene inoltre dal progetto A. Solo alcune disposizioni sono state tradotte in regole sul comportamento. Il lavoro non equivale a una formalizzazione integrale del diritto australiano, a una ricerca esaustiva di antinomie né a un parere legale.
+## Two conditional conflicts
 
-La lettura dei 24 gruppi di possibili opposizioni ha portato a due ipotesi federali. Le versioni sono state controllate anche sul Federal Register. Gli stati delle serie C2004A03386 e C2004A01285 risultano InForce al prelievo.
+1. **Cheques Act 1986, s 89.** An ordinary cheque appears to be more than 15 months old. The agreement requires dishonour while the drawer instructs the bank to pay, or vice versa. If both instructions are effective, two of nine combinations leave no compliant response. [Cheques.lean](proofs/Cheques.lean) proves the exact condition in `Australia.Cheques.exact_cases`. Check contractual variation under s 6, countermand under s 90, timing, common law and other grounds for dishonour before applying the model.
+2. **Military Rehabilitation and Compensation Act 2004, ss 23, 29 and 32.** Assume one claimed injury is linked to the specified Commonwealth treatment and to conduct triggering an exclusion. Assume the serious permanent impairment exception is absent. Section 23(2) lacks the express Part 4 qualification seen in (1) and (3). [The model](proofs/Cheques.lean) tests both a literal reading and a reading giving the exclusion priority. Legal and factual overlap remains unproven. Section 31 bears on this interpretation.
 
-1. Nel **Cheques Act 1986**, § 89, se il contratto e l’ordine del traente impongono scelte opposte per un assegno soggetto alla norma e restano simultaneamente efficaci, nessuna decisione di rifiuto soddisfa entrambi i commi. Il teorema casi_esatti caratterizza tutte le combinazioni di questo modello. La sezione 6 ammette variazioni pattizie e non elenca la 89 nelle eccezioni. Occorre anche tenere conto della revoca, delle regole di common law, del momento delle istruzioni e del contratto effettivo.
-2. Nel **Military Rehabilitation and Compensation Act 2004**, §§ 23(2), 29(1)(a) e 32(1)(a), si ipotizzano per una stessa lesione sia una causa legata al trattamento sia una causa di esclusione riferita alla condotta durante il servizio. Si assume presentata la domanda e assente la menomazione grave e permanente che farebbe eccezione. Il comma 23(2) non contiene l’espresso filtro della Parte 4 presente nei commi 1 e 3. Il § 31 descrive la funzione generale delle esclusioni. Se quelle esclusioni prevalgono, il conflitto sparisce. La possibilità fattuale e giuridica della doppia imputazione non è provata.
+The four historical judgments are controls. Their legal effects are assumptions for the examples. Section 109 of the Constitution concerns state laws. The ACT marriage example applies s 28(1) of the ACT (Self-Government) Act 1988 to the historical 2013 position.
 
-I casi giudiziari del rapporto sono precedenti storici. Le loro proiezioni in Lean assumono gli effetti ricavati dalla decisione. Le sentenze non sono scoperte del programma. Per gli Stati vale il § 109 della Costituzione. Per il caso ACT del 2013 si applica il § 28(1) dell’ACT (Self-Government) Act 1988. La regola storica sul matrimonio non descrive il diritto attuale.
+## Verification
 
-## Ripetere la verifica locale
+With Python 3.10 or later, Lean 4.35.0 and gzip available, run `sh verify.sh` from this directory. The command expands the compressed input, checks the proofs, validates the document and row references, and builds only the selected federal import graph. The final step can take several minutes. [The build helper](src/check_upstream.py) uses at most two single-threaded Lean processes and a temporary directory. No Mathlib installation or external dataset is needed.
 
-Servono Lean e Lake 4.35.0, indicati nei file lean-toolchain. Non occorre Mathlib. Dalla directory del progetto eseguire su macOS o Linux quanto segue.
-
-```sh
-sh verifica.sh
-```
-
-Il comando controlla Modelli.lean, Assegni.lean, Date.lean, Registro.lean, legge i due TSV con Corpus.lean e compila i moduli federali Faults, Loopholes, Rules e le relative dipendenze. Controlla infine Riscontri.lean. La verifica originale è documentata in report/verifica.txt e report/build.txt. Le prove aggiunte non usano sorry, assiomi dichiarati ad hoc o native_decide. Corpus.lean effettua un calcolo eseguibile, distinto dalle prove sui singoli casi. I moduli upstream non richiesti da questi bersagli non sono stati ricompilati. Per compilare anche l’intero archivio A, nella cartella upstream si può eseguire lake build AuLaw.
-
-| Percorso | Contenuto |
+| Location | Contents |
 |---|---|
-| prove/Modelli.lean | Calendario, soglie e regole fiscali selezionate, controlli e modelli storici |
-| prove/Assegni.lean | Modello della sezione 89, credito, brevetti, fibbie e indennizzi militari |
-| prove/Corpus.lean | Importazione tipizzata di 40.755 edizioni e confronto di 635.079 frammenti con controllo dell’ID e del numero di riga |
-| prove/Date.lean | 49 prove di invalidità delle terne anno, mese, giorno estratte, comprese terne spurie |
-| prove/Registro.lean | Stati di origine e destinazione e conteggi per 791 coppie di serie |
-| upstream/Riscontri.lean | Sette prove strutturali su fonti ricontrollate, basate sui valori di A |
-| report/casi.csv | 19 schede con motivazione, prova e URL |
-| report/gruppi.csv, opposti.csv | Tutte le 24 famiglie e le 455 righe dei gruppi con entrambe le polarità |
-| report/edizioni.csv | Fonte, tipo, data di prelievo, versione, numero di righe e SHA-256 del testo UTF-8 |
-| report/dates.csv, confronto_date.csv | Date intercettate e riscontro delle stringhe su HTML federale |
-| report/repeats.csv, bounds.csv, inverse.csv | Ripetizioni, possibili estremi numerici invertiti e periodi invertiti. Segnali grezzi non vagliati, spesso dovuti a unità diverse o negazioni. Nessun intervallo invertito nel formato ricercato |
-| report/registro.csv, rinvii.csv | Stati di 60.823 serie federali e 791 coppie con conteggio delle segnalazioni |
-| report/segnalazioni.csv, convergenze.csv | Archivio B arricchito e intersezione ristretta fra i due archivi |
-| report/indici_locali.csv | Solo indici di Victoria e Northern Territory, inclusi titoli storici. Nessun confronto semantico su queste schede |
-| input/fonti.json | URL e hash dei file ufficiali consultati. Le righe del corpus si riferiscono alla trascrizione, non all’impaginazione del sito |
-| input/comandi.tsv | Senza intestazione. Frammento sinistro, destro, negazione 0/1, ID di edizione e riga da 1 |
-| input/documenti.tsv | Senza intestazione. ID, giurisdizione, tipo, numero di righe, hash, titolo e URL |
-| input/*.csv | Tabelle originali A e B con citazioni, note e identificativi di prova |
+| [Models.lean](proofs/Models.lean) | Calendar, water simulation dates, selected tax rules, thresholds and historical models |
+| [Cheques.lean](proofs/Cheques.lean) | Cheque instructions, military compensation, credit, patents and buckle tests |
+| [Corpus.lean](proofs/Corpus.lean) | Typed input checks and independent executable counts on 635,079 fragments |
+| [Dates.lean](proofs/Dates.lean) | Proofs that 49 extracted year, month and day triples are invalid Gregorian dates |
+| [Register.lean](proofs/Register.lean) | Source and target status tests over 791 series pairs |
+| [CrossChecks.lean](upstream/CrossChecks.lean) | Selected checks against upstream federal structures |
+| [Editions](report/editions.csv) | Version ID, source, retrieval date, counts and SHA-256 of the UTF-8 text |
+| [Groups](report/groups.csv) and [opposing fragments](report/opposites.csv) | Thematic reviews and source rows |
+| [Dates](report/dates.csv) and [federal comparisons](report/date_checks.csv) | Calendar candidates and textual matches |
+| [Register](report/register.csv), [references](report/references.csv) and [matches](report/matches.csv) | Status by series, reference counts and matches between archives |
+| [Findings](report/findings.csv) and [local indexes](report/local_indexes.csv) | Enriched archive B data and metadata for Victoria and the NT |
+| [Source manifest](input/sources.json) | Official URLs and hashes of consulted files |
 
-## Limiti e provenienza dei conteggi
+The original build log records a Lake run. The current script checks the same selected Lean entry points directly. The full upstream library contains additional modules outside this verification run.
 
-L’estrazione cerca must e shall con negazione esplicita nella stessa riga. Il confronto elimina il numero iniziale, la punteggiatura e la distinzione tra maiuscole e minuscole. Scarta il lato sinistro privo di lettere e le sequenze destre inferiori a quattro parole. A parità dei due frammenti ogni occorrenza positiva è confrontata con ciascuna negativa. Sono possibili ritagli errati di articoli numerati, citazioni di norme altrui, modifiche, titoli, frasi ipotetiche e duplicazioni. Il conteggio include confronti tra atti diversi. Una relazione lessicale non risolve condizioni, ambito di applicazione o precedenza. Le spiegazioni delle famiglie si basano su esempi e contesto. Non costituiscono una revisione individuale di tutte le coppie.
+## Interpretation and coverage
 
-Le 243.443 occorrenze di date sono del tipo giorno, mese inglese per esteso e anno. La funzione di validità usa il calendario gregoriano. Le 49 anomalie numeriche includono date in tabelle, numeri di versione e letture OCR. Delle 29 occorrenze federali, 18 hanno una corrispondenza testuale nella versione del Register. Quelle ripetute in uno stesso atto sono ricercate per stringa, senza certificare la molteplicità su HTML. Le altre 20 occorrenze sono statali. Per il Queensland il 39 giugno è stato riscontrato nel testo ufficiale. Le date non sono un conteggio di errori giuridici.
+The [Open Australian Legal Corpus](licenses/Isaacus.md) snapshot covers Commonwealth, Norfolk Island, NSW, Queensland, South Australia, Tasmania and Western Australia. It contains 9,059 primary and 31,696 secondary legislative documents collected from September 2024 to March 2025, including amending instruments. Victoria and the NT appear only in the baseline metadata. See the second study for their texts and for the ACT.
 
-Le versioni del corpus sono raccolte fra settembre 2024 e marzo 2025. Sono inclusi testi emendativi e più livelli di normazione. Le fonti hanno date differenti. Non sommare i documenti del corpus, i titoli censiti dal registro e le segnalazioni. Gli elenchi pubblici di Victoria e NT contengono metadati di 3.582 e 685 titoli. Il registro dell’ACT non ha restituito l’elenco al prelievo. Australian Capital Territory, Victoria e Northern Territory non rientrano nella scansione dei testi integrali. Restano fuori, fra l’altro, molte fonti locali e la giurisprudenza sistematica.
+The scan identified 714,231 occurrences in 23,335 documents. It grouped normalised subjects and actions containing at least four words on the right side of a modal. Of 448,376 groups, 24 contain both polarities. The resulting 455 occurrences generate 6,991 candidate pairs. The reviews cover groups, not every pair. Single-line matching can miss conditions, exceptions, synonyms, tables and indirect conflicts. The unreviewed bounds, repeated words and inverted dates tables are exploratory.
 
-Per il Federal Register sono state selezionate le serie principali delle categorie Act, Constitution e LegislativeInstrument. Al 19 dicembre 2026, tra le 60.823 serie vi sono 1.266 Acts, una Costituzione e 23.601 strumenti in stato InForce. Le 2.197 citazioni di atti abrogati provengono da B. Tutti i destinatari risultano abrogati e una fonte è ormai a sua volta abrogata. Restano 2.196 segnalazioni in 511 serie di origine verso 391 destinatari. B classifica 618 segnalazioni come operative e 1.578 come transitorie. Il riscontro riguarda lo stato delle serie e non garantisce la permanenza delle parole in una versione successiva. Le clausole di salvaguardia, le disposizioni transitorie e il § 10 dell’Acts Interpretation Act 1901 sono rilevanti. Per confrontare A e B sono stati richiesti identici ID e percorsi di origine e destinazione in sezioni semplici. Le 96 righe B corrispondono a 95 percorsi doppi distinti. La mancata corrispondenza non equivale a una smentita.
+The Gregorian check covered 243,443 date occurrences. OCR and table formatting can produce spurious digits. Of the 49 flagged occurrences, 29 were federal and 18 had a text match in the register version. The search checks the string, not the number of occurrences. The official Queensland text contained 39 June 2015. The NSW date still needs official confirmation.
 
-## Fonti e licenze
+The register snapshot contains 60,823 principal series. The in-force subset includes 1,266 Acts, one Constitution and 23,601 instruments. Of archive B’s 2,197 references to repealed Acts, one source was itself repealed. The remaining 2,196 flags link 511 sources to 391 targets. Archive B labels 618 operative and 1,578 transitional. A reference can remain meaningful through a saving or replacement provision, including s 10 of the Acts Interpretation Act 1901. Matching source and destination series and simple provision paths across archives A and B gave 96 rows representing 95 distinct path pairs.
 
-- Metodo ispirato a [DVNS Law](https://github.com/dg996/dvns-law). Il post X non era leggibile direttamente.
-- [Open Australian Legal Corpus di Isaacus](https://huggingface.co/datasets/isaacus/open-australian-legal-corpus/tree/ef45e3fec41a960919a31149eee6dab9aa39f725). Versione 7.1.0. Estratti, normalizzazione, conteggi e modelli aggiunti. Si applicano le attribuzioni CC BY 4.0 in licenses/Isaacus.md. Il file integrale di 9,4 GB non è incluso.
-- [A, australia-lean di chaitanyarahalkar](https://github.com/chaitanyarahalkar/australia-lean/tree/82e5af1d5fd1c55c742222e23c77df9c91d45eeb). CC0, licenza in upstream/LICENSE. Inclusi i sorgenti Lean con struttura federale e i modelli costituzionali e fiscali, il README originale e due tabelle. Per gli altri materiali citati dal README originale si consulti il repository. A dichiara 5.302 titoli con struttura numerata e 170.985 unità. Ho ricompilato i moduli indicati sopra. Le 530 segnalazioni e le 28 ipotesi fiscali appartengono all’autore.
-- [B, lean-aus-law di Daniel Alkurdi](https://github.com/l0cka/lean-aus-law/tree/28355e52fb6e2a987d6fce2eed01f57a48353b20). Licenza MIT in licenses/l0cka.txt. 12.654 segnalazioni con prova dichiarata, 1.004 rilievi meccanici, 737 avvisi sulle definizioni, fotografia del 9 dicembre 2026. Qui sono state incrociate le tabelle. Le prove originali di B non sono state rieseguite.
-- [Federal Register of Legislation](https://www.legislation.gov.au/), [High Court of Australia](https://www.hcourt.gov.au/), [Queensland](https://www.legislation.qld.gov.au/), [Tasmania](https://www.legislation.tas.gov.au/), [Victoria](https://www.legislation.vic.gov.au/), [Northern Territory](https://legislation.nt.gov.au/). I singoli URL sono nelle schede. Sourced from the Federal Register of Legislation at 19 December 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au.
+## Optional source rebuild
 
-## Riproduzione dei dati
-
-La verifica Lean non richiede Python o il download del corpus. Per rigenerare le tabelle in una copia separata servono Python 3.12, pyarrow, lxml e requests. I comandi seguenti usano il corpus.jsonl completo alla versione indicata. Il programma rileggi.py conserva i soli documenti legislativi nella nuova directory estratti/corpus e controlla gli hash. Serve spazio aggiuntivo. La prima esecuzione è stata effettuata combinando le partizioni Parquet disponibili e la parte residua del JSONL, deduplicando per version_id.
+Use a separate copy and the pinned Isaacus 7.1.0 corpus JSONL identified in [the notices](../NOTICE.md). The complete 9.4 GB corpus is excluded. Allow additional storage for extracted texts. Use Python 3.12 with pyarrow, lxml and requests. The two official source checks need network access.
 
 ```sh
-python3 src/rileggi.py corpus.jsonl estratti
-python3 src/assemble.py estratti
-python3 src/edizioni.py
-python3 src/gruppi.py
+python3 src/extract_corpus.py corpus.jsonl extracts
+python3 src/assemble.py extracts
+python3 src/editions.py
+python3 src/groups.py
 python3 src/dateproof.py
-python3 src/federal.py input/serie.json
+python3 src/federal.py input/series.json
 python3 src/build_proofs.py
-python3 src/controlla_fonti.py
+python3 src/check_sources.py
 python3 src/checkdate.py cache_html
-python3 src/rapporto.py Rapporto.html
-sh verifica.sh
+python3 src/report.py
+sh verify.sh
 ```
 
-I due controlli delle pagine ufficiali richiedono rete. Per ottenere un registro più recente usare src/aggiorna_registro.py con un nuovo nome di file. Rivedere le note e i totali storici prima di applicarli a dati diversi. Le note di lettura sono legate ai 24 gruppi e al loro ordine in questa versione.
+The published case notes in report/cases.csv are curated inputs. The 24 group reviews depend on this snapshot and its ordering. Use a fresh filename with src/refresh_register.py and revisit the notes before interpreting newer data. Rows refer to the source transcription. The headerless documents.tsv contains ID, jurisdiction, type, line count, hash, title and URL. The compressed commands.tsv contains left fragment, right fragment, polarity (0 positive or 1 negative), edition ID and one-based line number.

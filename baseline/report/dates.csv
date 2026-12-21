@@ -1,4 +1,4 @@
-﻿id,riga,giurisdizione,titolo,fonte,anno,mese,giorno,forma,contesto
+﻿id,row,jurisdiction,title,source,year,month,day,expression,context
 42b42142370dee8e,13,new_south_wales,Sydney Rescue Work Society Act 1974 (NSW),https://legislation.nsw.gov.au/view/whole/html/inforce/1974-09-27/act-1974-056,1890,2,29,29 February 1890,"association means the unincorporated association formed in Sydney on 29 February 1890 and known as the ""Sydney Rescue Work Society""."
 1bd3b77ff60762dd,7,new_south_wales,Ophir Copper Mining Company Act 1853 17 Vic (NSW),https://legislation.nsw.gov.au/view/whole/html/inforce/asmade/act-1853-ocm,1858,10,87,"87rd October, 1858","herein named. [87rd October, 1858.]"
 f6d514b4a0710d59,5,new_south_wales,Carangara Copper Mining Company Act 1854 18 Vic (NSW),https://legislation.nsw.gov.au/view/whole/html/inforce/asmade/act-1854-ccm,1854,9,80,"80th September, 1854","Mining Company."" [80th September, 1854. ]"

@@ -1,0 +1,4 @@
+Series 60823 Counter({('LegislativeInstrument', 'Repealed'): 31690, ('LegislativeInstrument', 'InForce'): 23601, ('Act', 'Repealed'): 3934, ('Act', 'InForce'): 1266, ('LegislativeInstrument', 'Ceased'): 329, ('Act', 'Ceased'): 2, ('Constitution', 'InForce'): 1})
+Exact matches between archives 96 95
+References to repealed Acts by status Counter({('InForce', 'Repealed', 'transitional'): 1578, ('InForce', 'Repealed', 'operative'): 618, ('Repealed', 'Repealed', 'transitional'): 1})
+Pairs 791 origins 511 targets 391
