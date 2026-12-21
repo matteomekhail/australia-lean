@@ -55,9 +55,9 @@ G112	distinction		Positive and negative provisions regulate the method of dispos
 G113	exception		The grant is barred in other circumstances. That wording excludes the very circumstances that trigger the grant.
 G115	scope		Application to a court sale and exceptions to particular subsections need to be tested at the subsection level.
 G116	distinction		Recording a dissolution and registering a firm name are separate entries.
-G117	open		Compare the permit class, the start of the prescribed period and suspensions of time pending referral before alleging an impossible deadline.
+G117	control	VicPermit	The underlying permit and reporting clauses connect to regulations 35 and 190 in G556. This is the same conditional deadline case, counted once under G556.
 G118	distinction		An owners corporation's claim is different from a claim by a building assessor or another office holder.
-G119	open		Test a specific suspension and the disciplinary ground against both deadlines. A duty to notify by a date may be satisfied earlier.
+G119	control	VicNotice	The practitioner route in s 178A is limited by the three-year cut-off. Section 182(1A) prescribes a latest date, not a mandatory wait. The licensed employee route is separate.
 G120	exception		The provisional licence rules turn on opposite findings about the same listed matters.
 G121	exception		The issue duty expressly incorporates both restrictions in subsections (2C) and (2CA).
 G122	exception		The certificate prohibition expressly overrides contrary instructions in the section.
@@ -105,7 +105,7 @@ G170	exception		The chair's reporting duty is expressly subject to the following
 G171	distinction		Transfer of a licence and transfer of an individual abalone quota unit have distinct objects.
 G172	exception		The particular accreditation ground and intervening review decision qualify mandatory refusal or cancellation. A different ground remains possible.
 G173	exception		The particular accreditation ground and intervening review decision qualify mandatory refusal or cancellation. A different ground remains possible.
-G174	open		Match the particular Order in Council and ministerial recommendation to the section 235 categories and their prerequisites.
+G174	distinction		Section 232 concerns temporary administration after extraordinary vacancies. Section 238 limits specified restructuring matters under s 235, not this appointment.
 G176	exception		The assurance review prohibition expressly excludes estimated financial statements, the subject of the duty.
 G177	conditional	VicAudit	The only agreed ways to include timely comments might all disclose protected content. A lawful agreed summary would remove the impasse.
 G178	distinction		Sections 139 and 140 apply separately from the restriction involving section 138.
@@ -164,7 +164,7 @@ G250	distinction		The listed considerations and the factors excluded in risk ass
 G251	distinction		Giving a question, report or statement to parties differs from disclosing the particular order covered by the prohibition.
 G252	distinction		The filing provisions refer to different classes of documents and filing methods.
 G253	scope		The duty to fill the office allows selection of an eligible appointee. A restriction on a particular candidate does not bar every appointment.
-G254	open		Compare the declaration-voting and review routes. A favourable finding on identity alone does not establish timely proof of residence.
+G254	control	ACTBallot	The s 133B challenge route borrows s 135(4) procedure. Section 135A covers votes under s 135. A dual-route vote needs separate proof. The two postal reviews have their own pathways.
 G256	exception		The chair's reporting duty is expressly subject to the following restriction on what the committee receives.
 G257	exception		Section 22F expressly qualifies registration under section 20 for applicants requiring additional approval.
 G259	timing		The decision duty can await the requested information. Check the particular casino application and time limits.
@@ -185,7 +185,7 @@ G279	distinction		Providing a copy of an agency agreement and including false in
 G280	scope		The duty to fill the office allows selection of an eligible appointee. A restriction on a particular candidate does not bar every appointment.
 G281	distinction		Annuity and writ entries are not notices or declarations of trust.
 G282	scope		Registration on sale requires registrable form. Determine whether that incorporates the land sublease requirements and excludes a building sublease.
-G283	open		The mortgaged lease replacement rule is specific. A common register entry has not been demonstrated across the listed events.
+G283	distinction		The restricted memorial is of a surrender of a mortgaged lease. A caveat, planning entry or declared land sublease memorial is not that surrender.
 G288	scope		A reference to a requirement and an explanatory note are not independent commands to take the same planning action.
 G289	exception		Section 124(1) is expressly subject to (4). The ministerial direction concerns an investigation under that already limited power.
 G291	distinction		The prohibition targets the combination of two notices. A suspension notice by itself does not offend it.
@@ -211,12 +211,12 @@ G316	scope		The order references point to different powers or local subsection n
 G317	distinction		The provision describes alternative forms of wrongdoing by reference to external duties. It does not itself require and forbid one act.
 G318	exception		The provision about advances carves out a particular event from the general termination rule.
 G381	distinction		The defence is specific to a charge. The matching words do not establish an identical offence or accused.
-G382	open		Orders under local provisions span distinct causes and remedies. The common court formula cannot rule out a narrower overlap. Check the enabling section and relief for each pair.
+G382	distinction		The mandatory order follows breach of a suspended sentence under s 43. The 17 other coordinates concern different powers, including property, costs, court procedure and release.
 G383	scope		Different enabling laws allocate appointments to statutory offices. Match the exact vacancy, appointing authority and candidate before testing disqualification.
 G386	distinction		Directions to the Registrar and to the Board have different recipients.
 G388	distinction		Local declaration powers differ. A reference to subsection (1) resolves within each enabling provision.
-G389	open		Lists of judicial considerations span several decision types. The broad key omits the decisive factor. Check concurrent proceedings and identical factors before concluding.
-G391	open		Lists of judicial considerations span several decision types. The broad key omits the decisive factor. Check concurrent proceedings and identical factors before concluding.
+G389	scope		Business tenancy foreseeability is distinct from trauma during questioning or changes relevant to relationship proceedings.
+G391	distinction		Damages awards and existing confiscation orders differ from a customary-law justification or the double jeopardy effect of an appeal.
 G393	distinction		Complaint referrals depend on the receiving body and its statutory complaint jurisdiction.
 G394	distinction		Distinct notices concern different statutory events, even where both concern land.
 G395	distinction		The commercial and marine licence schemes require separate applications.
@@ -233,7 +233,7 @@ G410	distinction		Environmental, petroleum, planning and other ministerial decis
 G411	distinction		Environmental, petroleum, planning and other ministerial decisions operate on separate statutory applications and stages.
 G412	distinction		Environmental, petroleum, planning and other ministerial decisions operate on separate statutory applications and stages.
 G414	distinction		Environmental approval transfers and transfers of petroleum or pipeline titles concern distinct instruments.
-G417	open		The key omits the listed factor and often the decision. Matching the full list and statutory task is necessary before treating a consideration as both mandatory and excluded.
+G417	distinction		The excluded enhancement to land value is distinct from fisheries guidelines or the time a worker works in a jurisdiction.
 G418	scope		A designated review officer and a prohibition on the original decision maker concern different review regimes.
 G419	distinction		Bearing the expense of compliance and possession at a permanent residence are unrelated.
 G420	distinction		Environmental, petroleum, planning and other ministerial decisions operate on separate statutory applications and stages.
@@ -246,35 +246,35 @@ G438	scope		The historical murder sentencing cohort and an indefinite sentence a
 G439	permission		The historic lawfulness formula grants a power or permission. It does not direct the actor to exercise it.
 G445	distinction		The two clauses govern different vehicle classes during hire. The shared time phrase omits the conduct.
 G457	distinction		The defence is specific to a charge. The matching words do not establish an identical offence or accused.
-G458	open		Orders under local provisions span distinct causes and remedies. The common court formula cannot rule out a narrower overlap. Check the enabling section and relief for each pair.
+G458	distinction		The 14 duty references and 37 restrictions concern different order types. In particular s 89DI declarations differ from the recovery orders under ss 87A and 87AB.
 G459	distinction		Registering a corresponding order differs from making an adoption order.
 G460	permission		The historic lawfulness formula grants a power or permission. It does not direct the actor to exercise it.
 G461	scope		Compare the type of hearing, the applicable youth justice transition and any interpreter requirement before combining procedures.
 G462	scope		Different enabling laws allocate appointments to statutory offices. Match the exact vacancy, appointing authority and candidate before testing disqualification.
-G463	open		The key omits the listed factor and often the decision. Matching the full list and statutory task is necessary before treating a consideration as both mandatory and excluded.
+G463	distinction		Section 58(3) excludes the number affected when testing a public health nuisance. The other duties concern tasks such as capacity, safety, valuation and jury directions. None identifies the same nuisance decision.
 G464	scope		The power to apply and restrictions on applications under other enactments have different statutory objects.
 G465	scope		Different enabling laws allocate appointments to statutory offices. Match the exact vacancy, appointing authority and candidate before testing disqualification.
 G466	distinction		Local declaration powers differ. A reference to subsection (1) resolves within each enabling provision.
-G467	open		Lists of judicial considerations span several decision types. The broad key omits the decisive factor. Check concurrent proceedings and identical factors before concluding.
-G468	open		Lists of judicial considerations span several decision types. The broad key omits the decisive factor. Check concurrent proceedings and identical factors before concluding.
+G467	scope		The confiscation exclusion targets specified wealth. A terrorism risk, change in circumstances or relationship adjustment does not identify that wealth.
+G468	scope		Section 5AA restricts reliance on good character in sentencing for child sexual offences. Reviewing antecedents for supervision, eligibility or another order does not establish reliance for that sentencing purpose.
 G469	distinction		A one-day child placement hearing is different from the application under the Bail Act.
-G470	open		Lists of judicial considerations span several decision types. The broad key omits the decisive factor. Check concurrent proceedings and identical factors before concluding.
-G471	open		Lists of judicial considerations span several decision types. The broad key omits the decisive factor. Check concurrent proceedings and identical factors before concluding.
+G470	distinction		Discharged-contract insurance and jurisdiction over indictable charges are the excluded factors. Compensation orders, interest, financial means, submissions and changed circumstances concern other questions.
+G471	scope		Partial compliance with diversion or a cancelled sentence differs from failure of an individual support plan. The appeal, hardship and youth order duration exclusions address distinct determinations.
 G473	distinction		Health complaints and disability disclosures concern different records and recipients.
 G475	scope		Different enabling laws allocate appointments to statutory offices. Match the exact vacancy, appointing authority and candidate before testing disqualification.
 G480	distinction		Filling an association vacancy and appointing a statutory authorised officer are different functions.
 G481	scope		Review or renewal under serious offender provisions and custodial terms for mental impairment are distinct supervision regimes.
-G482	open		Lists of judicial considerations span several decision types. The broad key omits the decisive factor. Check concurrent proceedings and identical factors before concluding.
+G482	distinction		A cost-of-living adjustment under relationship law differs from convictions or a certificate of available resources in sentencing or supervision.
 G483	distinction		An order under road safety legislation has not been identified with a youth justice order concerning the same person.
 G484	scope		Ministerial direction powers for particular transport projects do not necessarily address the same authority or the same subject.
-G485	open		Lists of judicial considerations span several decision types. The broad key omits the decisive factor. Check concurrent proceedings and identical factors before concluding.
+G485	control	VicWork	Both usual-work rules make subsection (7) subject to (6), excluding temporary arrangements of at most six months. Other comparisons involve separate injury, credit, property or compensation assessments.
 G486	scope		Local references to a section or subsection take their meaning from the host instrument. The truncation drops that identifier.
 G487	scope		Local references to a section or subsection take their meaning from the host instrument. The truncation drops that identifier.
 G489	distinction		The planning notice and offshore petroleum precertificate notice follow different applications.
-G490	open		Lists of judicial considerations span several decision types. The broad key omits the decisive factor. Check concurrent proceedings and identical factors before concluding.
+G490	distinction		Unforeseeable injustice in owner-driver proceedings differs from public interest in a discrimination exemption or the Director's tenancy guidelines.
 G494	distinction		The words introducing required contents or recipients do not identify the same document or disclosure across statutes.
 G495	distinction		A minimum period related to an order or appointment under one law differs from a Legal Aid duration cap.
-G496	open		The key omits the listed factor and often the decision. Matching the full list and statutory task is necessary before treating a consideration as both mandatory and excluded.
+G496	scope		The exclusions are particular death-related payments or awards. The other duties concern employment periods or acquisition compensation.
 G498	permission		The historic lawfulness formula grants a power or permission. It does not direct the actor to exercise it.
 G499	distinction		A declaration about a serious drug offender differs from a declaration concerning the date of conviction.
 G502	distinction		The registers and entry types differ. An entry required in one register need not be made in another.
@@ -299,9 +299,9 @@ G529	scope		A recommendation or advice to government is specific to the enabling
 G537	distinction		Contribution between liable parties differs from recovering both forms of compensation.
 G538	distinction		Directions in victims compensation and residential proceedings address separate claims.
 G541	distinction		A home schooling registration and registration of a training organisation are different records.
-G542	open		The key omits the listed factor and often the decision. Matching the full list and statutory task is necessary before treating a consideration as both mandatory and excluded.
+G542	scope		Building Act s 137ZH concerns consequences for insurance in registration or licensing action. The matched guidelines and review factors govern different decisions under construction payment, environmental or water regimes.
 G543	distinction		A landowner agreement under water legislation has not been identified with the regulated Great Ocean Road arrangement.
-G544	open		The key omits the listed factor and often the decision. Matching the full list and statutory task is necessary before treating a consideration as both mandatory and excluded.
+G544	scope		Possible duration of a youth order does not identify the prescribed conservation criteria or administrative review factors in the other instruments.
 G546	permission		The historic lawfulness formula grants a power or permission. It does not direct the actor to exercise it.
 G547	distinction		Each retention lease is for its own petroleum, geothermal or greenhouse gas resource. Each residual ban is local to its grant conditions.
 G548	distinction		Both clauses impose lower bounds on distinct processes. A period of at least 28 days would also satisfy a seven-day minimum.
@@ -313,14 +313,14 @@ G554	distinction		The registers and entry types differ. An entry required in one
 G555	distinction		The words introducing required contents or recipients do not identify the same document or disclosure across statutes.
 G556	conditional	VicPermit	The decision clock can run from the council response deadline even when consent remains outstanding. A deemed refusal and actual decision have different effects.
 G557	scope		Different enabling laws allocate appointments to statutory offices. Match the exact vacancy, appointing authority and candidate before testing disqualification.
-G559	open		The key omits the listed factor and often the decision. Matching the full list and statutory task is necessary before treating a consideration as both mandatory and excluded.
+G559	distinction		Education provider compliance and applicability of a building warranty are different statutory inquiries.
 G563	distinction		The registers and entry types differ. An entry required in one register need not be made in another.
 G564	distinction		Keeping taxation records differs from keeping diseased livestock.
 G567	distinction		Compensation for damage and a duty to cover a deficiency concern different beneficiaries and sources of liability.
 G576	distinction		The tribunal powers concern different remedies and applications. An order of the same tribunal need not be the same order.
 G578	scope		A recommendation or advice to government is specific to the enabling Act, subject and proposed order.
 G580	distinction		Water and biological control notices have different statutory triggers.
-G585	open		Lists of judicial considerations span several decision types. The broad key omits the decisive factor. Check concurrent proceedings and identical factors before concluding.
+G585	distinction		Assessing how a direction affects a child's ability to participate is different from relying on disputed material in a family violence report.
 G586	distinction		Parliamentary electoral ballots and agricultural industry ballots are governed by distinct voting procedures.
 G587	distinction		Electoral payments and transport compensation payments concern different claims.
 G590	distinction		Copies under petroleum or pipeline legislation are distinct from controlled drug records.
@@ -342,18 +342,18 @@ G640	distinction		Compulsory acquisition proceedings and water applications use 
 G642	distinction		The voluntary assisted dying permit and the drug-checking permit involve different applications.
 G643	distinction		A family violence board report and assisted dying board report are prepared under separate reporting mandates.
 G665	distinction		The residence contract lists concern different terms or regimes. Match the actual term and operative dates.
-G666	open		Orders under local provisions span distinct causes and remedies. The common court formula cannot rule out a narrower overlap. Check the enabling section and relief for each pair.
+G666	distinction		A confiscation penalty payment order under s 85 differs from the matched seizure, enforcement, evidence, bail, relationship and procedural remedies.
 G667	distinction		A forfeiture order in favour of the Territory and an order for costs have different objects.
 G668	scope		Different enabling laws allocate appointments to statutory offices. Match the exact vacancy, appointing authority and candidate before testing disqualification.
 G669	scope		A registrar can distribute one procedural document while withholding a different order. The recipient, court and document need to coincide.
 G671	distinction		The Supreme Court exercises several statutory powers. A local section number cannot connect the remedies.
-G672	open		Lists of judicial considerations span several decision types. The broad key omits the decisive factor. Check concurrent proceedings and identical factors before concluding.
+G672	scope		A restriction on considering the availability of photographs concerns a particular evidence decision. No matched factor establishes that same issue.
 G673	distinction		Substituting a party in civil procedure differs from sentencing a person following a mental impairment finding.
-G674	open		The key omits the listed factor and often the decision. Matching the full list and statutory task is necessary before treating a consideration as both mandatory and excluded.
-G675	open		The key omits the listed factor and often the decision. Matching the full list and statutory task is necessary before treating a consideration as both mandatory and excluded.
+G674	distinction		Custodial disclosure public interest considerations differ from interpretation principles and assessment of planning impacts.
+G675	distinction		Decision-making capacity under assisted dying legislation is unrelated to deducting a payment on death from civil damages.
 G676	scope		Deeming provisions assign status for local purposes. Their truncated predicates do not identify one shared legal consequence.
 G677	distinction		Evidence directions and particular criminal sentencing directions occur at different stages.
-G679	open		Lists of judicial considerations span several decision types. The broad key omits the decisive factor. Check concurrent proceedings and identical factors before concluding.
+G679	distinction		A lease concession and a worker's temporary interstate arrangement are distinct considerations.
 G681	distinction		Inspection concerns separately maintained registers, including the firearms register. A right to inspect one does not extend to the others.
 G683	scope		Different enabling laws allocate appointments to statutory offices. Match the exact vacancy, appointing authority and candidate before testing disqualification.
 G684	scope		Different enabling laws allocate appointments to statutory offices. Match the exact vacancy, appointing authority and candidate before testing disqualification.
@@ -362,7 +362,7 @@ G686	distinction		Approval of a fidelity fund scheme differs from approval of a 
 G689	distinction		Planning and conservation draft instruments are dealt with under separate action provisions.
 G692	scope		Deeming provisions assign status for local purposes. Their truncated predicates do not identify one shared legal consequence.
 G693	distinction		Interactive gambling or gaming machine applications differ from casino employment applications.
-G694	open		The two search regimes regulate who may be present. Verify that both powers govern the search and identify any suitable alternative observer.
+G694	scope		Section 266 concerns a young detainee's body search. The other conditions govern a strip search under a terrorism power. Establish one search under both regimes before comparing observers.
 G698	distinction		An adoption order memorandum and a land transfer memorandum are different instruments.
 G702	distinction		The ban concerns a combination of ineligibility and suspension notices. Suspension or cancellation on its own does not establish that combination.
 G703	distinction		An association proceeding and the court procedure order need a common remedy before they can be compared.
@@ -377,7 +377,7 @@ G717	scope		Casino machine and FATG certificates follow separate casino applicat
 G720	scope		The transferred articles and restraint for the purpose of satisfying an order engage different disposal powers.
 G725	distinction		Bookmaking and gaming machine issue decisions concern separate authorisations.
 G729	distinction		Disallowance of a tenancy termination notice is different from disallowance of an accounting item.
-G745	open		Orders under local provisions span distinct causes and remedies. The common court formula cannot rule out a narrower overlap. Check the enabling section and relief for each pair.
+G745	distinction		The two positive routes concern bores enforcement and sentencing breach. The sentencing restrictions in other pairs relate to the bores application, not a second sentencing order.
 G746	distinction		Liquor records and company records have different statutory distribution requirements.
 G747	distinction		De facto and land valuation considerations differ from the fair trading assessment.
 G749	scope		Deeming provisions assign status for local purposes. Their truncated predicates do not identify one shared legal consequence.
@@ -431,7 +431,7 @@ G804	exception		The restriction on increasing a sentence for new evidence expres
 G805	exception		The false-document prohibition expressly preserves the disclosure route in subsection (3).
 G806	timing		A dispute can prevent disposal of uncollected goods while the general disposal power remains available for eligible goods.
 G807	permission		Special drilling approval is conditional on the restrictions within each resource scheme.
-G808	open		The 15 pairs concern discrimination in different fields and specific exceptions. Test the protected attribute, conduct and scope of each exception before treating it as a complete defence.
+G808	control	VicEquality	Section 13 recognises a proven Part 5 exception to a Part 4 prohibition. Superannuation, religious services and legal incapacity each require their own facts and proof.
 G809	exception		The information request exception depends on a reasonable need for the information. The general bar cannot be applied in isolation.
 G810	permission		Parental notification is discretionary and can be withheld in the specified circumstances assessed by the police officer.
 G811	permission		Conditions for a youth caution include the child's consent. Police satisfaction alone is insufficient.

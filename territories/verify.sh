@@ -14,4 +14,5 @@ lean proofs/NorthernTerritory.lean
 lean proofs/Within.lean
 lean proofs/CrossDocuments.lean
 lean proofs/Permissions.lean
+lean proofs/Procedure.lean
 lean --run proofs/Scan.lean
