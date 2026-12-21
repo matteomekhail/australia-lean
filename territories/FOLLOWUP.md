@@ -50,7 +50,7 @@ Victoria’s [Audit Act 1994](https://www.legislation.vic.gov.au/in-force/acts/a
 
 Victoria’s [Family Violence Protection Act 2008, version 071](https://www.legislation.vic.gov.au/in-force/acts/family-violence-protection-act-2008/071), ss 74, 74A, 77. The scanner matched an explanatory note. The model uses the operative s 77 instead. Fix an order for a different family member, a finding of violence against the child, different protection needs, and no finding under s 77(4) dispensing with protection. Assume an existing personal safety order still covers the child and respondent in either orientation and that the child is the relevant affected person under s 74A.
 
-The specific bar in s 74A expressly includes s 77. Treating that bar as controlling resolves the literal collision. Check the actual parties, whether the existing order remains in force, and the conversion and revocation provisions in Part 10A before relying on either reading. This is a sensitivity test, with a strong textual reason to apply the bar.
+The specific bar in s 74A expressly includes s 77. Treating that bar as controlling resolves the literal collision. Check the actual parties, whether the existing order remains in force, and the conversion and revocation provisions in Part 9A before relying on either reading. This is a sensitivity test, with a strong textual reason to apply the bar.
 
 ### G205 · An owner elects before the custodian obtains the writing
 
