@@ -1,5 +1,21 @@
 Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
 Editions 40755, primary 9059, secondary 31696
-{ rows := 635079, groups := 448376, opposites := 24, pairs := 6991, involved := 455 }
-Build completed successfully (384 jobs).
+{ rows := 635079, groups := 448376, opposing := 24, pairs := 6991, involved := 455 }
+Checking 384 federal modules including CrossChecks
+25 modules checked
+50 modules checked
+75 modules checked
+100 modules checked
+125 modules checked
+150 modules checked
+175 modules checked
+200 modules checked
+225 modules checked
+250 modules checked
+275 modules checked
+300 modules checked
+325 modules checked
+350 modules checked
+375 modules checked
+All selected federal modules checked.
 Verification complete.

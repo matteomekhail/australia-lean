@@ -16,13 +16,13 @@ structure Edition where
   deriving Repr
 
 def parseEdition (line : String) : Option Edition := do
-  let [id,g,t,n,sha,tit,url] := line.trimAscii.toString.splitOn "\t" | none
+  let [id,g,t,n,sha,title,url] := line.trimAscii.toString.splitOn "\t" | none
   let kind ← match t with
     | "primary_legislation" => some Level.primary
     | "secondary_legislation" => some Level.secondary
     | _ => none
-  if sha.length != 64 || id.length != 16 || g.isEmpty || tit.isEmpty then none
-  else return ⟨id,g,kind,← n.toNat?,sha,tit,url⟩
+  if sha.length != 64 || id.length != 16 || g.isEmpty || title.isEmpty then none
+  else return ⟨id,g,kind,← n.toNat?,sha,title,url⟩
 
 def loadEditions (file : String) : IO (Std.HashMap String Edition) := do
   let f ← IO.FS.Handle.mk file .read

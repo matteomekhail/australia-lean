@@ -1,1 +1,1 @@
-{ rows := 635079, groups := 448376, opposites := 24, pairs := 6991, involved := 455 }
+{ rows := 635079, groups := 448376, opposing := 24, pairs := 6991, involved := 455 }

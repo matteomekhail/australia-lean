@@ -6,3 +6,4 @@
 **/.venv/
 **/cache/
 baseline/input/commands.tsv
+**/.ruff_cache/
