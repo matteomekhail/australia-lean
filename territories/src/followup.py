@@ -43,7 +43,7 @@ def followup():
     assert set(queue) == set(additions) and sum(map(len, additions.values())) == 2458
     readings = read("data/readings.tsv", "\t")
     notes = {row["id"]: row for row in readings}
-    assert len(notes) == len(readings) and notes.keys() <= queue.keys()
+    assert len(notes) == len(readings) and notes.keys() == queue.keys()
     sources = index("data/editions.csv")
     for key in sorted(notes):
         reading = notes[key]
@@ -59,6 +59,10 @@ def followup():
             "control",
         ), key
         assert len(reading["reason"]) > 25, key
+        if reading["finding"] in ("conditional", "control", "reference"):
+            assert reading["model"], key
+        if groups[key]["test"] == "4":
+            assert reading["finding"] != "conditional", key
         if reading["model"]:
             assert any(
                 "namespace Audit." + reading["model"] + "\n" in file.read_text()

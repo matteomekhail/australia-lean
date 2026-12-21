@@ -98,3 +98,25 @@ Section 5A(1) allows refusal. Treating (3) as the mechanics of recording a lawfu
 ### G437 · A court-specific control
 
 The [NT Youth Justice Act 2005](https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12286), ss 83(1)(m) and 85, and the [NT Sentencing Act 1995](https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11888), ss 4 and 45(4), address different courts. The latter Act excludes the Youth Justice Court. The general youth sentencing option also excludes an intensive community correction order. `NTCourt.distinctCourts` proves that the two cited routes alone cannot impose opposite non-parole decisions in one forum.
+
+## Permission and prohibition
+
+[Lean models](proofs/Permissions.lean) · The remaining 213 groups contain 325 additional pairs. The action may be authorised under one rule and barred under another. Those results matter for the scope of a power. Neither alone creates a duty to exercise the power. `Power.abstain` proves that refraining is compliant when there is only a permission and a prohibition in the model. An independent duty can change the result.
+
+### G894 · Can the authority decide an insurance claim early?
+
+In Victoria’s [Building (Statutory Insurance Scheme) Regulations 2026, version 002](https://content.legislation.vic.gov.au/sites/default/files/2026-10/26-42sr002.docx), regs 35–38 and 42, assume a complaint notice served on the builder, no response, a qualifying insurable event on day 10 and no belief in imminent risk. The response period is 28 days, excluding 22 December to 10 January inclusive. The model takes the already adjusted day number as input.
+
+Regulation 38 appears to allow a decision following the event. Regulation 36(1) still appears to prohibit a decision in the response period. The imminent-risk exception in (2) expressly displaces (1). Regulation 38 does not use the same express override. If it supplies another exception, an early decision becomes available in this scenario. If both apply cumulatively, the authority can wait. An outstanding rectification order has its own clock and event exception in regulation 42. `VicClaim.boundary` analyses that separate bar too. This is a question about the availability of a power, outside the conditional duty count.
+
+### G969 · A historical publication question outside the two matched clauses
+
+The Commonwealth [Australian Capital Territory (Planning and Land Management) Act 1988](https://www.legislation.gov.au/C2004A03701/2018-07-01/2018-07-01/text/original/pdf#page=48), Part X, governs a historical transition. Under ss 56–57 and 73, the variation route is limited in time. No current application is assumed.
+
+The matched clauses in s 78(3)–(4) separate a timely ministerial certificate from its absence after 14 days. They are mutually exclusive. The adjacent s 79(1) adds a publication duty. If Executive approval alone triggers that duty, a timely certificate both blocks proceeding and leaves publication due. If the duty arises only after clearing s 78, the tension disappears. `ACTCertificate.historicalOnly` and `noClash` prove both statements. The historical scenario is separate from the ten additional duty cases.
+
+### Three controls
+
+- **G790** · [NT Residential Tenancies Regulations 2000](https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12174), Schedule 2 clause 19. No timely Tribunal application and expiry of the waiting period activate the ordinary permission. A timely application has its own route.
+- **G792** · [Victorian application of the Legal Profession Uniform Law](https://www.legislation.vic.gov.au/in-force/acts/legal-profession-uniform-law-application-act-2014/018), ss 43 and 211. Section 43(2) incorporates other requirements, including insurance where applicable.
+- **G870** · [Victorian Fundraising Act 1998](https://www.legislation.vic.gov.au/in-force/acts/fundraising-act-1998/042), s 19A. The exception in (3) addresses particular categories under (1). It does not erase the separate suspicion or recent offence limits in (2) and (4).
