@@ -1,5 +1,7 @@
 # Victoria and ten Australian territories
 
+
+**Follow-up** · [Additional cases, controls and proof details](FOLLOWUP.md) from the original 599-group queue. The counts below describe the first pass.
 **21 December 2026** · [Interactive report](Report.html) · [Six scenarios](results/cases.csv) · [100 review notes](results/review.csv) · [Reading priorities](results/priorities.csv)
 
 Download the HTML file to explore the evidence offline. Select a jurisdiction, open a case or search by group ID. The links to external sources need internet access.

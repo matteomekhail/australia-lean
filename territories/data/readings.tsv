@@ -1,0 +1,6 @@
+id	finding	model	reason
+G065	conditional	NTNotice	An approved application awaits issue when the underlying environmental approval expires. Section 101(4) bars issue and s 102(1) requires it if the duty survives.
+G069	reference	NTReferral	Sections 111 and 113 point to s 112A(4), a filing deadline. The actual referral duty is in (5), as recognised by s 112B.
+G074	conditional	NTCommunity	The two assessment routes require an interim order on clinical and plan criteria. Agency agreement and, for prisoners, corrections agreement may still be missing.
+G077	timing	NTPlanning	Treating legal permission as part of practicability postpones the preliminary decision until the environmental referral gate in s 30P(2A) clears.
+G078	timing	NTPlanning	A practicability reading of s 30R(1) permits waiting for the environmental precondition in s 30S(2) before the Minister decides.

@@ -3,7 +3,12 @@ set -eu
 cd "$(dirname "$0")"
 lean --version
 python3 src/verify.py
+python3 src/followup.py
 lean proofs/Scope.lean
 lean proofs/Controls.lean
-lean proofs/Conflicts.lean
+build=$(mktemp -d)
+trap 'rm -rf "$build"' EXIT
+export LEAN_PATH="$build"
+lean -o "$build/Conflicts.olean" proofs/Conflicts.lean
+lean proofs/NorthernTerritory.lean
 lean --run proofs/Scan.lean
