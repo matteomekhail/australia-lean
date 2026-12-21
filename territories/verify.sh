@@ -12,4 +12,5 @@ export LEAN_PATH="$build"
 lean -o "$build/Conflicts.olean" proofs/Conflicts.lean
 lean proofs/NorthernTerritory.lean
 lean proofs/Within.lean
+lean proofs/CrossDocuments.lean
 lean --run proofs/Scan.lean

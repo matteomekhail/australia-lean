@@ -69,3 +69,32 @@ ACT [Confiscation of Criminal Assets Act 2003](https://www.legislation.act.gov.a
 ### G226 and G247 · Control for opposing signs
 
 [Victoria](https://www.legislation.vic.gov.au/in-force/statutory-rules/road-safety-road-rules-2017/027) and the [ACT](https://www.legislation.act.gov.au/sl/2017-43/) have left-turn provisions in rules 88 and 91. `TurnSigns` tests a fixed approach with two simultaneously effective directions. There is no evidence that such a pair actually applies together. This is a configuration control, excluded from the conditional case count.
+
+## Cross-document review
+
+[Lean models](proofs/CrossDocuments.lean) · 175 groups have only cross-document pairs left after deduplication. Identical subjects such as “the court” often conceal a change of jurisdiction, procedural power or order. G458 alone accounts for 492 combinations. Its general phrase is insufficient to clear those remedies individually. It remains open.
+
+### G556 · A permit decision falls due without council consent
+
+Compare the Victorian [Building Act 1993, version 153](https://www.legislation.vic.gov.au/in-force/acts/building-act-1993/153), ss 19, 43, 56 and Schedule 2 clauses 2, 4, 6 and 6A, with the [Building Regulations 2018, version 032](https://www.legislation.vic.gov.au/in-force/statutory-rules/building-regulations-2018/032), regs 34–35, 154, 187 and 189–190. This also develops G117.
+
+Assume a single required council consent, no requested further information stopping time, no applicable deeming of consent, no effective appeal relief and no special planning-authority route. The clock starts on the earlier of actual receipt and the response deadline. Clause 6 allows proceeding without a late **report**. Its ordinary deemed **consent** rule excludes a council or council officer. The applicant's right to appeal against silence need not produce relief in time.
+
+| Model example | Council response period | Further decision period | Last day after referral |
+|---|---:|---:|---:|
+| Class 1 building on designated land under reg 154, ordinary timetable | 10 business days | 10 | 20 |
+| Class 1 occupancy permit with a septic installation under reg 187(2), no certificate exception | 5 business days | 2 | 7 |
+
+On the reading that the surveyor must actually decide and cannot even refuse while consent is missing, council silence leaves no compliant action at the deadline. `VicPermit.lateConsent` also proves the boundary for late affirmative consent. An effective consent received on day 20 in the first example is sufficient in this model, one received on day 21 is too late.
+
+The Act treats failure to decide within time as refusal. That supplies a legal outcome. Whether it also satisfies the personal decision duty is a separate question. `defaultOutcome` shows why counting that fallback as performance eliminates the practical impasse. The examples do not establish any actual council delay or the legal consequences of noncompliance.
+
+### G758 · An application or a grant?
+
+The Norfolk Island [Dogs Registration Act 1936](https://www.legislation.gov.au/C2015Q00120/2019-08-13/2019-08-13/text/original/pdf), ss 5, 5A and 18, and [Dogs Registration Regulations 1994](https://www.legislation.gov.au/C2015Q00278/2019-08-13/2019-08-13/text/original/epub/OEBPS/document_1/document_1.html), reg 5, are compared as compiled on 13 August 2019. Assume a paid application in the approved form, a restricted or prohibited dog and no authorisation under another enactment. Reading s 5A(3) as triggered by the application alone mandates registration even where reg 5 bars it.
+
+Section 5A(1) allows refusal. Treating (3) as the mechanics of recording a lawful grant is a strong alternative. Section 18 also limits the power to make inconsistent regulations. `NIDogs` tests both triggers and the authorisation exception. It does not determine validity of subordinate legislation, registration conditions, current continued-law status or a particular dog's classification.
+
+### G437 · A court-specific control
+
+The [NT Youth Justice Act 2005](https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12286), ss 83(1)(m) and 85, and the [NT Sentencing Act 1995](https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11888), ss 4 and 45(4), address different courts. The latter Act excludes the Youth Justice Court. The general youth sentencing option also excludes an intensive community correction order. `NTCourt.distinctCourts` proves that the two cited routes alone cannot impose opposite non-parole decisions in one forum.
