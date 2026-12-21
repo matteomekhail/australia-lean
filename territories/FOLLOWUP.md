@@ -1,5 +1,24 @@
 # Second review of the 599 groups
 
+The review identified **ten additional conditional conflicts** across Victoria (six), the Northern Territory (two), the Australian Capital Territory (one) and Norfolk Island (one). Together with the [original six](README.md#six-initial-questions-for-legal-review), the [interactive report](Report.html) now presents 16 scenarios. Five new modules add 74 Lean theorems, including controls and alternative readings.
+
+| Group | Area | Question | Lean namespace under `Audit` |
+|---|---|---|---|
+| [G065](#g065--an-approval-expires-between-decision-and-issue) | NT | What if the underlying approval expires before notice issues? | [NTNotice](proofs/NorthernTerritory.lean) |
+| [G074](#g074--an-implementable-plan-without-agreement) | NT | What if the plan is ready but agreement is missing? | [NTCommunity](proofs/NorthernTerritory.lean) |
+| [G143](#g143--can-a-coastal-strategy-be-made-on-time) | VIC | What if a minister withholds endorsement? | [VicStrategy](proofs/Within.lean) |
+| [G177](#g177--required-comments-containing-prejudicial-material) | VIC | Can the auditor publish any agreed version? | [VicAudit](proofs/Within.lean) |
+| [G203](#g203--a-separate-order-for-a-child) | VIC | Can a separate child order coexist with a personal safety order? | [VicChild](proofs/Within.lean) |
+| [G205](#g205--an-owner-elects-before-the-custodian-obtains-the-writing) | VIC | Does an election count before the custodian receives it in writing? | [VicRail](proofs/Within.lean) |
+| [G215](#g215--a-conflict-discovered-during-a-conveyancing-engagement) | VIC | Does the duty to advise survive a conflict of interest? | [VicAdvice](proofs/Within.lean) |
+| [G264](#g264--a-third-party-seeks-to-exclude-property-from-forfeiture) | ACT | Can a third party obtain a limited exclusion order? | [ACTExclusion](proofs/Within.lean) |
+| [G556](#g556--a-permit-decision-falls-due-without-council-consent) | VIC | Can a building surveyor decide without council consent? | [VicPermit](proofs/CrossDocuments.lean) |
+| [G758](#g758--an-application-or-a-grant) | NI | Does registration follow an application or a grant? | [NIDogs](proofs/CrossDocuments.lean) |
+
+Three other issues are separate from the ten. G069 concerns a cross-reference, G894 a discretionary power and G969 a historical publication rule. Some literal conflicts have strong textual answers, especially the express priority in G203.
+
+The review addresses the shared issue in each group. Detailed checks of individual provisions focus on selected candidates. The 2,458 pairs are an index of the evidence, not separate legal conclusions. Editions differ in date and the ACT sample includes transcriptions. See [coverage and limitations](README.md#limits-and-attribution).
+
 The [readings](data/readings.tsv) give a reason and a classification for each group examined in this pass. The [pair register](results/followup_pairs.tsv) assigns each new ordered pair of source lines to a single group. Look up the part before `@` in [editions.csv](data/editions.csv) for the text, version and hash. The number after it is the extracted line. Use `python3 src/followup.py --write` to regenerate this table. The original screening and its priorities remain unchanged for comparison.
 
 A **conditional** result requires a fact pattern and interpretation that leave no compliant choice. A **reference** issue is a mismatch in the cited provision. Other entries describe why the match alone is insufficient. A consistent alternative is a test of sensitivity, not a legal determination.

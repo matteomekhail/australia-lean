@@ -2,12 +2,14 @@
 
 This project searches Australian legislation for duties that may conflict. It uses Python to identify passages for review and Lean 4 to check what follows from specific interpretations of those passages.
 
-**Two federal and six state or territory scenarios** have a conflict under stated assumptions. Each has a possible interpretation or factual limit that could avoid it. The proofs establish properties of the models. They do not establish that a court would find a contradiction.
+**Two federal and 16 state or territory scenarios** have a conflict under stated assumptions. Each has a possible interpretation or factual limit that could avoid it. The proofs establish properties of the models. They do not establish that a court would find a contradiction.
 
 | Study | Scope | Results |
 |---|---|---|
 | [National baseline](baseline/README.md) | 40,755 legislative documents | 24 groups of opposing phrases, two conditional conflicts and separate structural checks |
-| [Victoria and ten territories](territories/README.md) | 2,914 source files | 290,786 classified fragments and six conditional conflicts |
+| [Victoria and ten territories](territories/README.md) | 2,914 source files | 290,786 classified fragments and 16 conditional conflicts |
+
+The [follow-up review](territories/FOLLOWUP.md) covers 599 groups and indexes 2,458 additional pairs of source lines. It adds ten conditional scenarios and 74 Lean theorems, including tests of alternative interpretations. Download the [interactive report](territories/Report.html) to search the groups and explore the assumptions.
 
 The studies overlap. Adding the two file counts would double-count some sources. Both studies are experimental and are not legal advice.
 

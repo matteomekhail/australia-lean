@@ -43,9 +43,19 @@ def national(page):
 def territories(page):
     open_report(page, "territories")
     assert page.locator("#regions details").count() == 11
-    for index, count in enumerate((6, 2, 2, 1, 1)):
+    for index, count in enumerate((16, 8, 4, 2, 2)):
         page.locator("#filters button").nth(index).click()
         assert page.locator("#cards details").count() == count
+    for mode, (start, allowance) in enumerate(((10, 10), (5, 2))):
+        page.select_option("#permitType", index=mode)
+        for day in (1, start, start + allowance, start + allowance + 1, 35):
+            page.fill("#arrival", str(day))
+            for fallback in (True, False):
+                page.set_checked("#defaultRefusal", fallback)
+                reply = page.text_content("#permitResult")
+                due = min(start, day) + allowance
+                assert f"by day {due}." in reply, reply
+                assert ("Conditional conflict" in reply) == (day > due and not fallback)
     for years, early in itertools.product(range(13), (True, False)):
         page.set_checked("#early", early)
         page.fill("#years", str(years))
@@ -53,12 +63,25 @@ def territories(page):
         assert result.startswith("Conditional conflict") == (
             4 <= years < 10 and not early
         )
-    for index, count in enumerate((100, 2914, 982)):
+    for index, count in enumerate((599, 2458, 100, 2914, 982)):
         page.locator("#modes button").nth(index).click()
         assert page.text_content("#count") == f"1–10 of {count:,}"
         page.click("#next")
         assert page.text_content("#count").startswith("11–20")
         page.click("#previous")
+    page.locator("#modes button").first.click()
+    page.select_option("#finding", "conditional")
+    assert page.text_content("#count") == "1–10 of 10"
+    page.fill("#search", "G556")
+    page.click("#body button[data-pairs]")
+    assert page.text_content("#count") == "1–2 of 2"
+    assert "Building Regulations" in page.text_content("#body")
+    page.select_option("#finding", "")
+    page.fill("#search", "G458")
+    assert page.text_content("#count") == "1–10 of 492"
+    assert "s 873" in page.text_content("#body")
+    page.fill("#search", "")
+    page.locator("#modes button").last.click()
     page.select_option("#place", "VIC")
     page.fill("#search", "G020")
     assert page.text_content("#count") == "1–1 of 1"
