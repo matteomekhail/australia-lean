@@ -1,0 +1,82 @@
+"""Exercise the English reports offline with Playwright and installed Chrome."""
+
+import itertools
+from pathlib import Path
+
+from playwright.sync_api import sync_playwright
+
+root = Path(__file__).resolve().parents[1]
+
+
+def open_report(page, study):
+    page.goto((root / study / "Report.html").as_uri())
+    assert page.locator("html").get_attribute("lang").startswith("en")
+    for width in (375, 1280):
+        page.set_viewport_size({"width": width, "height": 850})
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), (
+            study,
+            width,
+        )
+
+
+def national(page):
+    open_report(page, "baseline")
+    page.locator("details:has(#agreement) summary").click()
+    for agreement, instruction in itertools.product(range(3), repeat=2):
+        page.select_option("#agreement", index=agreement)
+        page.select_option("#instruction", index=instruction)
+        result = page.text_content("#outcome")
+        conflict = {agreement, instruction} == {1, 2}
+        assert result.startswith("Conditional conflict") == conflict
+    for index, total in enumerate((19, 24, 49, 14395, 530, 28)):
+        page.locator("nav button").nth(index).click()
+        assert page.text_content("#tot").endswith(f"of {total:,}"), page.text_content(
+            "#tot"
+        )
+    page.locator("nav button").first.click()
+    page.fill("#q", "cheque")
+    assert "cheque" in page.text_content("#records").lower()
+    page.fill("#q", "absent-keyword-000")
+    assert page.text_content("#tot") == "No matching results"
+
+
+def territories(page):
+    open_report(page, "territories")
+    assert page.locator("#regions details").count() == 11
+    for index, count in enumerate((6, 2, 2, 1, 1)):
+        page.locator("#filters button").nth(index).click()
+        assert page.locator("#cards details").count() == count
+    for years, early in itertools.product(range(13), (True, False)):
+        page.set_checked("#early", early)
+        page.fill("#years", str(years))
+        result = page.text_content("#answer")
+        assert result.startswith("Conditional conflict") == (
+            4 <= years < 10 and not early
+        )
+    for index, count in enumerate((100, 2914, 982)):
+        page.locator("#modes button").nth(index).click()
+        assert page.text_content("#count") == f"1–10 of {count:,}"
+        page.click("#next")
+        assert page.text_content("#count").startswith("11–20")
+        page.click("#previous")
+    page.select_option("#place", "VIC")
+    page.fill("#search", "G020")
+    assert page.text_content("#count") == "1–1 of 1"
+    page.click("#body summary")
+    assert "Fisheries Act" in page.text_content("#body")
+    page.select_option("#place", "NT")
+    assert page.text_content("#count") == "No matching records"
+
+
+if __name__ == "__main__":
+    with sync_playwright() as playwright:
+        browser = playwright.chromium.launch(channel="chrome", headless=True)
+        page = browser.new_page(offline=True)
+        page.set_default_timeout(5000)
+        errors = []
+        page.on("pageerror", lambda error: errors.append(str(error)))
+        for test in (national, territories):
+            test(page)
+            assert not errors, errors
+            print(f"{test.__name__} report passed")
+        browser.close()

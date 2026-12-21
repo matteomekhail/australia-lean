@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en-AU"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Australia in Lean · Victoria and ten territories</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#142e2c;font:16px/1.53 system-ui,sans-serif}main,header div,footer{width:min(1140px,91%);margin:auto}header{border-bottom:1px solid #adbcb0}header div,nav,.bar,.line{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}header div{padding:17px 0}a{color:#125b54;text-underline-offset:3px;overflow-wrap:anywhere}nav a{text-decoration:none;font-size:14px}a:hover{text-decoration:underline}header b,.tag,small,code,th,.label{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.04em}header b,.tag,.label,th{text-transform:uppercase}.tag,small{color:#915136}h1,h2,h3,p{margin:0}h1,h2,h3,.number{font-family:Georgia,serif;font-weight:400;line-height:1.09;letter-spacing:-.027em}h1{font-size:clamp(46px,6.1vw,89px);max-width:850px;margin:16px 0 21px}h2{font-size:clamp(34px,4vw,54px);margin:6px 0 13px}h3{font-size:26px;letter-spacing:-.015em}section{padding:47px 0 18px}#intro{padding-top:58px}.lead{font-size:clamp(17px,1.65vw,21px);max-width:850px;color:#334d47}.stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid #81958b;margin-top:36px}.stats div{padding:21px 12px 20px 0}.number{display:block;font-size:clamp(34px,4.4vw,55px);font-variant-numeric:tabular-nums}.note,footer{color:#4c635f;font-size:14px}.note{margin:13px 0;max-width:900px}details{border-top:1px solid #bcc7be}summary{display:flex;cursor:pointer;align-items:center;gap:17px;padding:19px 0;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:'+';margin-left:auto;font-size:24px}details[open] summary:after{content:'−'}summary:hover{color:#12665d}.field{display:grid;grid-template-columns:1fr 1fr;column-gap:34px;row-gap:16px;padding:2px 0 22px}.field p,.box{min-width:0}.label{display:block;color:#935033;margin-bottom:5px}.links{border-top:1px dashed #c0cfc6;padding:12px 0 21px;font-size:14px}.links a{display:inline-block;margin-right:14px}.chip{display:inline-block;font:600 13px ui-monospace,monospace;min-width:58px;color:#8d472c}.bar{justify-content:flex-start;margin:21px 0;gap:10px}button,select,input{font:inherit;border-radius:3px;background:#fffef9;color:inherit;border:1px solid #a9bab2;padding:9px 12px;max-width:100%}button{cursor:pointer}button[aria-pressed=true],button:hover{color:white;background:#16463f}button:disabled{opacity:.4;cursor:auto}input[type=search]{flex:1;min-width:185px}input[type=range]{width:100%;padding:0;accent-color:#f4c493}input[type=checkbox]{accent-color:#f4c493}#lab{background:#123d37;color:#fcfaf1;padding:clamp(22px,4vw,45px);margin:35px 0 6px;border-radius:3px}#lab .tag,#lab .label,#lab small{color:#f4c493}#lab p{color:#dfede5}#lab h3{font-size:31px;margin:7px 0 12px}#lab .field{padding:15px 0 0}output{display:block;align-self:center;border-left:2px solid #fcce9f;padding-left:22px;font-family:Georgia,serif;font-size:23px}.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 34px}.box{border-top:1px solid #abbeb4;padding:16px 0}.box p{margin-top:10px}.box a{font-size:14px}.box ul{padding-left:18px;margin-bottom:0}.scroller{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:left;vertical-align:top;padding:11px 8px;border-bottom:1px solid #bbc6bd}td:first-child,th:first-child{padding-left:0}td:last-child{min-width:210px}td:nth-child(2){min-width:127px}p+p{margin-top:10px}.line{margin-top:14px}footer{border-top:1px solid #bec9c0;margin-top:44px;padding:21px 0 55px}.thin{font-size:14px;font-weight:400}.tabletext{min-width:220px}
+@media(max-width:700px){.stats,.field,.cols{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.stats div{padding:12px 8px 12px 0;font-size:14px}nav{gap:12px}h3{font-size:22px}summary{gap:8px}.chip{min-width:40px;font-size:11px}#intro{padding-top:34px}.tabletext{min-width:170px}section{padding-top:34px}.field{gap:13px}.bar>*{font-size:14px}#lab output{margin-top:14px}.box{padding:6px 0}.number{font-size:36px}}
+@media print{.bar,nav,#register,#lab,.line{display:none}details,article{break-inside:avoid}body{background:white;font-size:11pt}h1{font-size:40px}h2{font-size:28px}section{padding-top:24px}}
+
+summary > div, .field > *, .bar > * {min-width:0}
+summary, .links, .field, .box {overflow-wrap:anywhere}
+a:focus-visible, button:focus-visible, summary:focus-visible {outline:3px solid #d28a48;outline-offset:3px}
+</style></head>
+<body>
+<header><div><b>Australia in Lean 4</b><nav><a href="#cases">Cases</a><a href="#areas">Jurisdictions</a><a href="#register">Register</a><a href="#method">Method</a></nav></div></header>
+<main>
+<section id="intro">
+<span class="tag">Legislative audit &nbsp; / &nbsp; 21 December 2026</span>
+<h1>Victoria and ten territories</h1>
+<p class="lead">When a law requires a decision, can another provision forbid it? We found six scenarios in which both instructions apply under a particular reading. Each turns on a question about the facts, the timing or the reach of a provision.</p>
+<div class="stats">
+<div><span class="number">2,914</span>source files</div>
+<div><span class="number">290,786</span>fragments classified</div>
+<div><span class="number">100</span>groups reviewed</div>
+<div><span class="number">6</span>conditional conflicts</div>
+</div>
+<p class="note">Lean checks the consequences of explicit assumptions. Whether a court would accept those assumptions remains open. This snapshot is a research tool and does not provide legal advice.</p>
+</section>
+<section id="cases">
+<span class="tag">01 &nbsp; Case studies</span>
+<h2>Where the rules overlap</h2>
+<p>Choose an area and open a case to compare the two readings. Each example links to its source and names its Lean model.</p>
+<div class="bar" id="filters" aria-label="Filter cases"></div>
+<div id="cards"></div>
+<article id="lab">
+<span class="tag">Try the model &nbsp; / &nbsp; ACT · Section 65</span>
+<h3>When must the registrar remove a worker?</h3>
+<p>Assume the worker has reported taking another job. The period without credits begins when the worker leaves covered work. Move the slider to see when the two instructions overlap.</p>
+<div class="field">
+<div><label class="label" id="elapsed" for="years">Years elapsed</label><input type="range" min="0" max="12" step="1" value="6" id="years">
+<label><input type="checkbox" id="early"> An earlier event under subsection (4) has occurred</label></div>
+<output id="answer" for="years early"></output>
+</div>
+</article>
+</section>
+<section>
+<span class="tag">02 &nbsp; Other checks</span>
+<h2>Distinctions that change the result</h2>
+<div class="cols">
+<article class="box"><h3>Pipeline plans and consultation</h3>
+<p>Sections 128 and 135 of the <a href="https://www.legislation.vic.gov.au/in-force/acts/pipelines-act-2005/022">Pipelines Act 2005</a> link acceptance of safety and environmental plans to adequacy and compliance. The authority must also be satisfied about consultation.</p>
+<p>Can it accept compliance while doubting consultation? <a href="https://www.legislation.vic.gov.au/in-force/statutory-rules/pipelines-regulations-2017">Regulation 47</a> requires a report for the environmental plan. We tested both readings separately from the six main cases.</p></article>
+<article class="box"><h3>Abandoning part of an appeal</h3>
+<p>In Victoria a person can abandon a conviction appeal and still challenge the sentence. Distinguishing forms 3D and 3E, or 4C and 4D in youth proceedings, reconciles the instructions.</p>
+<p><a href="https://www.legislation.vic.gov.au/in-force/acts/criminal-procedure-act-2009">Criminal Procedure Act s 266</a> · <a href="https://www.legislation.vic.gov.au/in-force/acts/youth-justice-act-2024">Youth Justice Act s 344</a> · <a href="https://www.legislation.vic.gov.au/in-force/statutory-rules/county-court-criminal-procedure-rules-2019">Rules 3.05–06 and 4.05–06</a></p></article>
+<article class="box"><h3>Rental applications and personal data</h3>
+<p>The headings of sections 30BA and 30C of the <a href="https://www.legislation.vic.gov.au/in-force/acts/residential-tenancies-act-1997/115">Residential Tenancies Act 1997</a> suggest opposing rules. The cross-reference and <a href="https://www.legislation.vic.gov.au/in-force/statutory-rules/residential-tenancies-regulations-2021/009">regulations 14B and 15</a> distinguish information on form 3A from additional information in an ordinary application. Housing exceptions require separate review.</p></article>
+<article class="box"><h3>Payment and withdrawal of a notice</h3>
+<p>Paying a civil penalty notice in the ACT can prevent further proceedings. <a href="https://www.legislation.act.gov.au/a/1997-77/">Section 54I(2) of the Independent Competition and Regulatory Commission Act</a> removes that protection on withdrawal of the notice. Section 54J provides for repayment and section 54L deals with the remaining time limit.</p></article>
+<article class="box"><h3>Incompatibility in the ACT</h3>
+<p>In <em>Islam</em> on 19 November 2010 the Supreme Court declared section 9C of the Bail Act incompatible with section 18(5) of the Human Rights Act. The <a href="https://www.legislation.act.gov.au/Static/Notes/incompatibility_statement.pdf">declaration</a> was registered in 2011. Under <a href="https://www.legislation.act.gov.au/a/2004-5/">section 32(3)</a> the declaration alone leaves the law in effect.</p></article>
+<article class="box"><h3>State and territory powers</h3>
+<p>In <a href="https://elearning.humanrights.gov.au/sites/default/files/content/legal/FDL/2011/4_SDA.pdf#page=16">McBain v Victoria</a> part of a state restriction on fertility treatment was inconsistent with federal discrimination law. In the Northern Territory case <a href="https://www.hcourt.gov.au/sites/default/files/assets/publications/judgment-summaries/2019/hca-2-2019-02-06.pdf">Outback Ballooning</a> the High Court found that safety duties and aviation rules could coexist. These decisions provide historical comparisons.</p></article>
+</div>
+</section>
+<section id="areas">
+<span class="tag">03 &nbsp; Coverage</span>
+<h2>Which laws apply where?</h2>
+<p>Open a jurisdiction to inspect its coverage, the rules for applying laws from elsewhere and the source documents.</p>
+<div id="regions"></div>
+</section>
+<section id="register">
+<span class="tag">04 &nbsp; Register</span>
+<h2>Follow the evidence</h2>
+<p>Search by title, provision or group ID. Source line numbers refer to the extracted text. Groups from different tests can overlap.</p>
+<div class="bar" id="modes" aria-label="Choose records"></div>
+<div class="bar"><input type="search" id="search" placeholder="Search records…" aria-label="Search records">
+<select id="place" aria-label="Jurisdiction"><option value="">All jurisdictions</option></select></div>
+<div class="scroller"><table><thead id="head"></thead><tbody id="body"></tbody></table></div>
+<div class="line"><button id="previous">Previous</button><small id="count" aria-live="polite"></small><button id="next">Next</button></div>
+</section>
+<section id="method">
+<span class="tag">05 &nbsp; Method</span>
+<h2>What the checks establish</h2>
+<div class="cols">
+<article class="box"><h3>Five searches</h3>
+<p>We classified 126,732 possible duties, 25,686 prohibitions and 136,936 permissions. We left 1,432 ambiguous uses of “may not” out of comparisons. The narrow key matches the extracted subject and action. The broad key keeps the last three subject words and the first four action words.</p>
+<p>Tests 0 and 1 compare duties and prohibitions within a file, yielding 49 narrow and 270 broad groups. Tests 2 and 3 repeat the comparison within an area, yielding 62 and 380 groups. Test 4 found 221 narrow permission and prohibition groups within files.</p></article>
+<article class="box"><h3>What remains open</h3>
+<p>We reviewed 100 groups. Another 283 repeat previously seen line pairs. The other 599 groups contain 2,458 additional pairs. We searched nearby lines for exceptions, priority, timing and conditions. The 86 pairs without those markers have brief notes in 39 groups. All 599 still need a full reading.</p>
+<p>Lean recomputes the groups and checks 65 theorems in the models. Omitted conditions, legal definitions, dates and precedence can change the outcome. The scan can miss a conflict entirely.</p></article>
+</div>
+<p class="note">The ACT sample uses <a href="https://trueread.com.au/law/">Trueread</a> transcriptions. <a href="https://www.legislation.act.gov.au/sl/2026-1">SL2026-1</a> and <a href="https://legislation.act.gov.au/sl/2026-6/">SL2026-6</a> appear only in the index. Federal titles are a selection. The study does not reconstruct every law picked up from another jurisdiction.</p>
+</section>
+</main>
+<footer><p><a href="https://github.com/matteomekhail/australia-lean/tree/main/territories">English source code</a> · <a href="https://github.com/matteomekhail/australia-lean/blob/main/territories/proofs/Conflicts.lean">Lean proofs</a> · <a href="https://github.com/matteomekhail/australia-lean/blob/main/NOTICE.md">Source credits</a></p>
+<p>ACT legislation © Australian Capital Territory, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Sourced from the Federal Register of Legislation at 21 December 2026. For the latest information on Australian Government law please go to the <a href="https://www.legislation.gov.au/">Federal Register of Legislation</a>.</p></footer>
+<script>
+const [areas, cases, reviews, documents, groups] = /*DATA*/;
+const get = id => document.getElementById(id);
+const format = number => number.toLocaleString('en-AU');
+const escapeText = text => String(text).replaceAll('&','&amp;').replaceAll('<','&lt;')
+    .replaceAll('>','&gt;').replaceAll('"','&quot;');
+function link(url, title) {
+    if (!/^https?:\/\//i.test(url)) return escapeText(title);
+    return '<a target="_blank" rel="noopener" href="' + escapeText(url) + '">' + escapeText(title) + '</a>';
+}
+const sources = new Map(documents.map(record => [record.id,record]));
+
+function buttons(id, labels, onSelect) {
+    const container = get(id);
+    labels.forEach((label, index) => {
+        const button = document.createElement('button');
+        button.textContent = label;
+        button.setAttribute('aria-pressed', index === 0);
+        button.onclick = () => {
+            for (const item of container.children) item.setAttribute('aria-pressed', item === button);
+            onSelect(index);
+        };
+        container.append(button);
+    });
+}
+
+const fields = [
+    ['Scenario', 'assumptions'], ['Duty and prohibition', 'conflict'],
+    ['Alternative reading', 'alternative_reading'], ['What to verify', 'limitation']
+];
+function showCases(area) {
+    get('cards').innerHTML = cases.filter(item => !area || item.area === area).map((item, index) => {
+        const paragraphs = fields.map(([heading,key]) =>
+            '<p><span class="label">' + heading + '</span>' + escapeText(item[key]) + '</p>');
+        return '<details' + (index ? '' : ' open') + '><summary><span class="chip">' +
+            escapeText(item.area) + '<br>' + escapeText(item.group) + '</span><div><h3>' +
+            escapeText(item.topic) + '</h3><span class="thin">' + escapeText(item.act) +
+            ' · § ' + escapeText(item.sections) + '</span></div></summary><div class="field">' +
+            paragraphs.join('') + '</div><div class="links">' + link(item.source,'Official source') +
+            link(item.file,'File examined') + '<code>Audit.' + escapeText(item.model) +
+            '</code> · ' + escapeText(item.version) + '</div></details>';
+    }).join('');
+}
+const filters = ['', 'VIC', 'NT', 'ACT', 'NI'];
+buttons('filters', ['All cases', ...filters.slice(1)], index => showCases(filters[index]));
+showCases('');
+
+function updateModel() {
+    const years = Number(get('years').value);
+    const required = years >= 4;
+    const forbidden = years < 10 && !get('early').checked;
+    get('elapsed').textContent = 'Years elapsed · ' + years;
+    get('answer').textContent = required && forbidden
+        ? 'Conditional conflict. The literal reading both requires and forbids cancellation. Giving the protection priority would defer it.'
+        : required ? 'Cancellation is required. The protection has ended.'
+        : forbidden ? 'Protection applies. The four-year threshold has yet to be reached.'
+        : 'Neither rule requires or forbids cancellation under these assumptions.';
+}
+get('years').oninput = get('early').onchange = updateModel;
+updateModel();
+
+get('regions').innerHTML = areas.map(area => {
+    const [files,active,fragments] = area.counts.map(format);
+    get('place').add(new Option(area.name,area.id));
+    return '<details><summary><span class="chip">' + escapeText(area.id) + '</span><div><h3>' +
+        escapeText(area.name) + '</h3><span class="thin">' + files + ' ' + (files === '1' ? 'file' : 'files') +
+        ' · ' + active + ' with fragments · ' + fragments + ' fragments</span></div></summary><p>' +
+        escapeText(area.description) + '</p><div class="links">' +
+        area.links.map(([title,url]) => link(url,title)).join(' ') + '</div></details>';
+}).join('');
+
+function references(text) {
+    return text.split(' | ').map(ref => {
+        const [key,line] = ref.split('@');
+        const doc = sources.get(key);
+        return link(doc.source,doc.title + ' · line ' + line);
+    }).join('<br>');
+}
+const candidates = groups.map(group => {
+    const keys = new Set((group.positive_refs + ' | ' + group.negative_refs).split(' | ').map(ref => ref.split('@')[0]));
+    const records = Array.from(keys, key => sources.get(key));
+    return {...group, area:records[0].area, title:records.map(doc => doc.title).join(' · ')};
+});
+const headings = [
+    ['Group','Lead document','Reading and reasons'],
+    ['Area','Title and source','Version and fragments'],
+    ['Group','Test and status','Matching references']
+];
+function cells(row) {
+    const label = escapeText(row.id) + '<br>' + escapeText(row.area);
+    if (mode === 0) return [label, link(row.source,row.title),
+        '<span class="label">' + escapeText(row.outcome) + '</span>' + escapeText(row.note)];
+    if (mode === 1) return [escapeText(row.area), link(row.source,row.title),
+        escapeText(row.date || 'Date unavailable') + ' · ' + format(row.fragments) + '<br>' + link(row.file,'Source file')];
+    const note = row.screen ? '<p class="note">Unmarked pairs only · ' + escapeText(row.screen) + '</p>' : '';
+    return [label, 'Test ' + escapeText(row.test) + ' · Files ' + escapeText(row.documents) +
+        '<br>' + escapeText(row.positives) + ' / ' + escapeText(row.negatives) + '<br>' +
+        escapeText(row.status) + note,
+        '<details><summary>View references</summary><small>' + (row.test === '4' ? 'Permission' : 'Duty') +
+        '</small><br>' + references(row.positive_refs) + '<br><small>Prohibition</small><br>' +
+        references(row.negative_refs) + '</details>'];
+}
+
+let mode = 0, page = 0;
+const pageSize = 10;
+function render(reset = true) {
+    if (reset) page = 0;
+    const query = get('search').value.trim().toLowerCase();
+    const place = get('place').value;
+    const matches = [reviews,documents,candidates][mode].filter(row =>
+        (!place || place === row.area) && (!query || Object.values(row).join(' ').toLowerCase().includes(query)));
+    const start = page * pageSize;
+    const end = Math.min(matches.length,start + pageSize);
+    get('head').innerHTML = '<tr>' + headings[mode].map(text => '<th>' + text + '</th>').join('') + '</tr>';
+    get('body').innerHTML = matches.slice(start,end).map(row =>
+        '<tr>' + cells(row).map(value => '<td>' + value + '</td>').join('') + '</tr>').join('');
+    get('count').textContent = matches.length
+        ? format(start + 1) + '–' + format(end) + ' of ' + format(matches.length)
+        : 'No matching records';
+    get('previous').disabled = !page;
+    get('next').disabled = end >= matches.length;
+}
+buttons('modes', ['100 reviews','2,914 files','982 groups'], index => {mode = index; render();});
+get('previous').onclick = () => {page--; render(false);};
+get('next').onclick = () => {page++; render(false);};
+get('search').oninput = get('place').onchange = () => render();
+render();
+</script></body></html>
