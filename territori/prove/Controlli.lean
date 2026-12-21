@@ -161,3 +161,22 @@ theorem conformeInSensoAmpio (p : Piano) (v : VerificaPiano)
   | false => simp [tensione,urtoPiano,h1]
   | true => simp [tensione,urtoPiano,h h1]
 end Controlli
+
+/- Victoria. Procedimento unitario in County Court, impugnazioni di colpevolezza
+   e pena. Distinguere la rinuncia totale da quella alla sola colpevolezza.
+   Criminal Procedure Act 2009 s 266(2),(4) e Youth Justice Act 2024 s 344(3),(6).
+   County Court Criminal Procedure Rules 2019 rr 3.05–06 e 4.05–06. -/
+namespace Appello
+inductive Avviso where | nessuno | modulo3D | modulo3E | modulo4C | modulo4D
+def totale : Avviso → Bool
+  | .modulo3D | .modulo4C => true
+  | _ => false
+def parziale : Avviso → Bool
+  | .modulo3E | .modulo4D => true
+  | _ => false
+def collisione (a : Avviso) (ancheParziale : Bool) :=
+  (totale a || (ancheParziale && parziale a)) && parziale a
+theorem aggregazioneErrata : collisione .modulo3E true = true ∧
+    collisione .modulo4D true = true := by decide
+theorem rimaneLaPena (a : Avviso) : collisione a false = false := by cases a <;> decide
+end Appello
