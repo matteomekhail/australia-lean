@@ -29,3 +29,43 @@ In the [Information Act 2002](https://legislation.nt.gov.au/api/sitecore/Act/PDF
 ### G077 and G078 · Timing controls
 
 The [Planning Act 1999](https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12098#page=53), 10 February 2026, links preliminary and amendment decisions to practicability. `NTPlanning` tests the reading in which legal capacity is necessary for practicability. It keeps the three environmental routes separate and finds no clash on that reading.
+
+## Within-document review
+
+The first 211 groups have additional pairs within a file. A group can also include other pairs. The notes are a reading of the shared issue, with detailed provision checks for the cases below. A flag for further work is preserved when the match leaves important facts unresolved.
+
+[Lean models](proofs/Within.lean) · These six further candidates vary in strength.
+
+### G143 · Can a coastal strategy be made on time?
+
+Victoria’s [Marine and Coastal Act 2018, version 007](https://www.legislation.vic.gov.au/in-force/acts/marine-and-coastal-act-2018/007), ss 30–35. Assume the policy has been made, consultation is complete, a first strategy is due, and one required minister withholds agreement on every feasible text until after the twelve-month deadline. Section 31(1) sets that deadline. Section 34 prevents making the strategy before all required endorsements. Section 35 distinguishes making from publication.
+
+`VicStrategy.feasible` proves that a timely making exists exactly when both consultation and sustained agreement can be achieved by the deadline. Agreement at the last permissible instant works in the model. Agreement one instant later fails. This is an unsatisfiable timetable under the stated facts. An extension or a non-strict interpretation could change the result. The proof assumes neither a statutory extension nor an actual missed deadline. It concerns the first strategy, with s 27’s separate policy endorsement excluded.
+
+### G177 · Required comments containing prejudicial material
+
+Victoria’s [Audit Act 1994](https://www.legislation.vic.gov.au/in-force/acts/audit-act-1994), version 069, ss 56, 58(4), 65(1)(a). For timely comments on a proposed report, test full publication, summary and omission separately. Assume the only agreed full and summary versions both contain information the Auditor-General considers prejudicial to a specified investigation. No choice works if inclusion is unconditional. `VicAudit.noForm` also demonstrates why a single safe agreed summary defeats the example. A duty confined to disclosable material or further negotiation may avoid it. No specific comments are alleged.
+
+### G203 · A separate order for a child
+
+Victoria’s [Family Violence Protection Act 2008, version 071](https://www.legislation.vic.gov.au/in-force/acts/family-violence-protection-act-2008/071), ss 74, 74A, 77. The scanner matched an explanatory note. The model uses the operative s 77 instead. Fix an order for a different family member, a finding of violence against the child, different protection needs, and no finding under s 77(4) dispensing with protection. Assume an existing personal safety order still covers the child and respondent in either orientation and that the child is the relevant affected person under s 74A.
+
+The specific bar in s 74A expressly includes s 77. Treating that bar as controlling resolves the literal collision. Check the actual parties, whether the existing order remains in force, and the conversion and revocation provisions in Part 10A before relying on either reading. This is a sensitivity test, with a strong textual reason to apply the bar.
+
+### G205 · An owner elects before the custodian obtains the writing
+
+Victoria’s [Tourist and Heritage Railways Act 2010, version 016](https://www.legislation.vic.gov.au/in-force/acts/tourist-and-heritage-railways-act-2010/016), ss 12(3) and 13(1)–(2). A third party owns the asset. If an oral election or an undelivered writing triggers immediate disclosure to the Registrar, the custodian can simultaneously be required to disclose and barred from doing so. `VicRail.boundary` isolates those two states. Waiting for receipt of the written election or requiring it for a valid election resolves both. No immediate deadline is specified in the model's source provisions.
+
+### G215 · A conflict discovered during a conveyancing engagement
+
+Victoria’s [Conveyancers (Professional Conduct) Regulations 2018, version 001](https://www.legislation.vic.gov.au/in-force/statutory-rules/conveyancers-professional-conduct-regulations-2018/001), regs 25(3) and 26(1). Assume the licensee is engaged to advise a particular signatory, considers a specific warning appropriate, and discovers conflicting interests before giving the advice. Both instructions apply only if the advice duty continues despite the disqualification. Limiting the duty to eligible engagements prevents the clash. This broad reading is contestable and the proof supplies no basis to give prohibited advice.
+
+### G264 · A third party seeks to exclude property from forfeiture
+
+ACT [Confiscation of Criminal Assets Act 2003](https://www.legislation.act.gov.au/a/2003-8/current/pdf/2003-8.pdf), 16 April 2026, ss 75–77. Assume a non-offender makes a timely claim of interest under s 75. The property is untainted, lawfully acquired and potentially needed for a penalty order. An offender still effectively controls the claimant’s interest, defeating a condition in subsection (4). Under a broad reading of subsection (3), each ordinary or serious offence route requires an order preserving restraint but excluding forfeiture. Subsection (4) bars it.
+
+`ACTExclusion` tests the two routes separately. The lead-in to (3) and its reference to (2) support restricting (3) to offenders. Requiring (4) for all third-party applications also resolves the conflict. Sections 77A and 78 concern different routes. The ACT snapshot uses a transcription. Verify the official version for the relevant date.
+
+### G226 and G247 · Control for opposing signs
+
+[Victoria](https://www.legislation.vic.gov.au/in-force/statutory-rules/road-safety-road-rules-2017/027) and the [ACT](https://www.legislation.act.gov.au/sl/2017-43/) have left-turn provisions in rules 88 and 91. `TurnSigns` tests a fixed approach with two simultaneously effective directions. There is no evidence that such a pair actually applies together. This is a configuration control, excluded from the conditional case count.
