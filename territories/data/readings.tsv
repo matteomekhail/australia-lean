@@ -1,6 +1,212 @@
 id	finding	model	reason
+G050	exception		The chair's reporting duty is expressly subject to the following restriction on what the committee receives.
+G052	exception		Postal dispatch instructions apply to eligible applications. The adjacent exclusions limit which applicants receive voting papers.
+G053	distinction		The required declaration is under paragraph (2)(a). The additional restriction targets (2)(d).
+G054	exception		Worker and employer deregistration are separate. Each exclusive statutory route allows deregistration on its own listed grounds.
+G055	exception		The membership declaration is expressly subject to the protective qualifications in sections 159 and 160.
+G056	scope		Match the auditor appointment to the enabling section and vacancy before applying a restriction on a particular appointment route.
+G057	scope		The certificate concerns custody or services at an appropriate place. A supervision order need not include either term.
+G058	scope		Compare external order registration with the separate application by the respondent. The applicant and notification route matter.
+G059	distinction		Notices of voting arrangements or extensions differ from advance publicity of an application pending statements.
+G060	scope		The declaration power, paragraph and ground matter. A limit on a different declaration does not negate the required one.
+G061	exception		Postal dispatch instructions apply to eligible applications. The adjacent exclusions limit which applicants receive voting papers.
+G062	distinction		Deeming signature of a paper and deeming an incomplete return are different legal consequences.
+G063	distinction		A mining licence and environmental approval are different ministerial decisions.
+G064	distinction		The negative rule concerns transfer. Decision deadlines for other requests do not establish a transfer deadline.
 G065	conditional	NTNotice	An approved application awaits issue when the underlying environmental approval expires. Section 101(4) bars issue and s 102(1) requires it if the duty survives.
 G069	reference	NTReferral	Sections 111 and 113 point to s 112A(4), a filing deadline. The actual referral duty is in (5), as recognised by s 112B.
+G070	exception		The surrender registration duty expressly points to the restriction in subsection (9).
+G073	timing		Distinguish the next election from a further election on the later date.
 G074	conditional	NTCommunity	The two assessment routes require an interim order on clinical and plan criteria. Agency agreement and, for prisoners, corrections agreement may still be missing.
+G075	distinction		Notice of disposal of a right and notice of forfeiture of a lease concern different events.
 G077	timing	NTPlanning	Treating legal permission as part of practicability postpones the preliminary decision until the environmental referral gate in s 30P(2A) clears.
 G078	timing	NTPlanning	A practicability reading of s 30R(1) permits waiting for the environmental precondition in s 30S(2) before the Minister decides.
+G079	exception		Ballot issue is subject to the Part and section 89, including the eligibility checks for the requested paper.
+G081	scope		The order references point to different powers or local subsection numbers. Match the remedy and procedural stage before comparing them.
+G082	exception		The opening registration duty expressly preserves the exceptions within the same section.
+G083	scope		Access by a safety representative and disclosure of protected personal information have different objects and access conditions.
+G084	exception		Committee access is qualified by protections for personal and medical information.
+G085	scope		Compare the reporting divisions. A welfare-based withholding order for a report about a youth need not cover a victim report.
+G086	distinction		Advising a client to consult a solicitor is different from advising on the underlying legal matter.
+G087	distinction		The shared words identify a hiring. They do not make the purchase the required conduct.
+G088	timing		Check whether a decision is under regulation 41 and when the procedural steps are complete. The deadlines span several decision powers.
+G089	timing		Quota allocations subject to a waiting condition are distinguishable from a duty to allocate immediately.
+G090	timing		Quota allocations subject to a waiting condition are distinguishable from a duty to allocate immediately.
+G091	exception		The negative clause limits recipients of a Jigging Fishery licence to the eligible class.
+G092	distinction		A signalling device and a treated tyre are different fittings.
+G093	scope		A manner of doing authorised works does not compel anyone to undertake prohibited works.
+G094	distinction		Initial issue under by-law 77 differs from replacement of a lost or destroyed card under by-law 79.
+G095	distinction		The listed considerations and the factors excluded in risk assessments must be matched individually. Lead and noise assessments also differ.
+G096	exception		The particular accreditation ground and intervening review decision qualify mandatory refusal or cancellation. A different ground remains possible.
+G097	exception		The particular accreditation ground and intervening review decision qualify mandatory refusal or cancellation. A different ground remains possible.
+G098	scope		Reasonable timing of entry is a condition on exercise, not authority to enter without the prerequisites.
+G099	scope		Separate ordinary animals from dangerous, menacing and restricted classifications. Check the particular animal and conditions for renewal.
+G100	exception		The usual-work test expressly refers to its qualification. The psychiatric impairment rule concerns a different assessment.
+G101	scope		An annex and individual regulations within it have different application lists.
+G102	distinction		Elections under different paragraphs govern the treatment of the leave period.
+G103	scope		Separate category B and C pathways, fresh applications, reviews and noncompliance. The shared clearance label cannot identify one determination.
+G104	scope		Separate category B and C pathways, fresh applications, reviews and noncompliance. The shared clearance label cannot identify one determination.
+G105	scope		Separate category B and C pathways, fresh applications, reviews and noncompliance. The shared clearance label cannot identify one determination.
+G106	scope		Separate category B and C pathways, fresh applications, reviews and noncompliance. The shared clearance label cannot identify one determination.
+G108	exception		The scheme acceptance duty is expressly subject to subsection (2A).
+G109	exception		The usual-work test expressly refers to its qualification. The psychiatric impairment rule concerns a different assessment.
+G111	scope		The duty to hear a matter does not require proceeding without a competent interpreter. Match the hearing and any appeal separately.
+G112	distinction		Positive and negative provisions regulate the method of disposal. Check the permitted methods and goods in each section.
+G113	exception		The grant is barred in other circumstances. That wording excludes the very circumstances that trigger the grant.
+G115	scope		Application to a court sale and exceptions to particular subsections need to be tested at the subsection level.
+G116	distinction		Recording a dissolution and registering a firm name are separate entries.
+G117	open		Compare the permit class, the start of the prescribed period and suspensions of time pending referral before alleging an impossible deadline.
+G118	distinction		An owners corporation's claim is different from a claim by a building assessor or another office holder.
+G119	open		Test a specific suspension and the disciplinary ground against both deadlines. A duty to notify by a date may be satisfied earlier.
+G120	exception		The provisional licence rules turn on opposite findings about the same listed matters.
+G121	exception		The issue duty expressly incorporates both restrictions in subsections (2C) and (2CA).
+G122	exception		The certificate prohibition expressly overrides contrary instructions in the section.
+G123	scope		The duty to hear a matter does not require proceeding without a competent interpreter. Match the hearing and any appeal separately.
+G124	exception		The recipient restrictions refer back to transport reports otherwise due under the positive provisions.
+G125	distinction		A supervised order and an early diversion plan trigger different disclosure requirements.
+G126	scope		The duty to hear a matter does not require proceeding without a competent interpreter. Match the hearing and any appeal separately.
+G127	distinction		Sentencing following participation and a ceiling on the resulting sentence constrain different aspects of the decision.
+G128	scope		A direction to collect only from the individual when practicable governs the source if collection is lawful.
+G129	exception		Distinguish requested from unrequested jury directions. The restriction preserves the section 16 route.
+G130	distinction		The jury's standard of satisfaction differs from directions about doubting a witness on multiple counts.
+G131	distinction		The deductions concern particular heads of damages. A common instruction to consider amounts does not identify the same loss.
+G132	scope		Preserving contribution after liability ends does not displace a separate exclusion for a particular basis of liability.
+G133	distinction		Defamatory libel costs and recovery between parties responsible for damage are unrelated.
+G134	scope		The order references point to different powers or local subsection numbers. Match the remedy and procedural stage before comparing them.
+G135	distinction		Sentencing, monitoring, reopening and financial assessments involve different questions and factors.
+G136	distinction		Sentencing, monitoring, reopening and financial assessments involve different questions and factors.
+G137	scope		An indefinite sentence has its own rule. Check the sentence type before applying a minimum non-parole period.
+G139	distinction		The recommendations refer to different local subsections and must be identified by their statutory purpose.
+G140	distinction		Categories of information to include or omit require a matching item in both lists.
+G141	distinction		The adoption register and register of births are distinct records.
+G143	conditional	VicStrategy	The strategy must be made within twelve months. If a required endorsement never arrives by the deadline, no timely making is permitted.
+G145	exception		The criminal responsibility provision is expressly subject to the preceding subsection.
+G146	exception		The recommendation requirement expressly incorporates the restriction in subsection (5).
+G147	exception		The duty to draft amendments is subject to the section's limits on their contents.
+G148	scope		The application under the later subsection is distinct from licence applications made under sections 26 and 42ZI.
+G149	exception		The grant is barred in other circumstances. That wording excludes the very circumstances that trigger the grant.
+G150	exception		The grant is barred in other circumstances. That wording excludes the very circumstances that trigger the grant.
+G151	distinction		The two period-setting tasks are distinct. Even on a single clock exactly 28 days satisfies both numerical bounds.
+G152	permission		A declaration of lawfulness confers capacity. It does not mandate the act for which permission is limited.
+G155	exception		Section 106 is expressly preserved by the inquiry duty and contains the agreement requirement.
+G157	distinction		Information, agreement copies or advance notice are distinct from notices issued in a breach process.
+G158	distinction		Information, agreement copies or advance notice are distinct from notices issued in a breach process.
+G159	exception		The specific possession limits expressly override the normal section 330 or 498ZZH pathway.
+G160	distinction		Required written notifications and copies are distinct from giving a proposed site agreement prematurely.
+G161	distinction		Information, agreement copies or advance notice are distinct from notices issued in a breach process.
+G162	scope		The positive rule about use of the site is qualified. Compare the actual purpose with the prohibited purposes.
+G163	distinction		Information, agreement copies or advance notice are distinct from notices issued in a breach process.
+G164	distinction		An SDA information statement is different from a notice to vacate.
+G165	distinction		A ground-specific restriction about premises or approval in principle does not prevent refusal for unacceptable risk or missing provider approval.
+G166	exception		A requirement to consider surrounding circumstances can operate while omitting a specifically excluded factor.
+G168	exception		The membership declaration is expressly subject to the protective qualifications in sections 159 and 160.
+G169	scope		Match the auditor appointment to the enabling section and vacancy before applying a restriction on a particular appointment route.
+G170	exception		The chair's reporting duty is expressly subject to the following restriction on what the committee receives.
+G171	distinction		Transfer of a licence and transfer of an individual abalone quota unit have distinct objects.
+G172	exception		The particular accreditation ground and intervening review decision qualify mandatory refusal or cancellation. A different ground remains possible.
+G173	exception		The particular accreditation ground and intervening review decision qualify mandatory refusal or cancellation. A different ground remains possible.
+G174	open		Match the particular Order in Council and ministerial recommendation to the section 235 categories and their prerequisites.
+G176	exception		The assurance review prohibition expressly excludes estimated financial statements, the subject of the duty.
+G177	conditional	VicAudit	The only agreed ways to include timely comments might all disclose protected content. A lawful agreed summary would remove the impasse.
+G178	distinction		Sections 139 and 140 apply separately from the restriction involving section 138.
+G182	distinction		Satisfactory participation and a failure to participate engage different branches of the support plan rule.
+G183	distinction		A ground-specific restriction about premises or approval in principle does not prevent refusal for unacceptable risk or missing provider approval.
+G184	exception		The refusal duty is expressly subject to subsection (5).
+G185	scope		Conditional property clauses introduce alternatives. A shared opening condition is insufficient to identify conflicting duties.
+G186	exception		Both inquiry report restrictions expressly override contrary requirements in the Part.
+G187	exception		A particular discharge decision can preserve an earnings order despite the general cessation rule.
+G189	exception		The policy or reimbursement provisions expressly incorporate the relevant exclusions and exceptions.
+G190	exception		The policy or reimbursement provisions expressly incorporate the relevant exclusions and exceptions.
+G191	distinction		Indemnification of the employer and recompense from the Fund have different legal bases.
+G192	distinction		Offer notices across the various applications differ from a precertificate notice.
+G193	exception		Removal of points is expressly subject to the next subsection. Identify the particular points and removal route.
+G194	exception		The restriction on assessing impairment expressly displaces the general determination duty.
+G195	exception		The provisos qualify deemed accrual for a particular beneficiary or land interest.
+G196	exception		The provisos qualify deemed accrual for a particular beneficiary or land interest.
+G200	permission		A declaration of lawfulness confers capacity. It does not mandate the act for which permission is limited.
+G201	exception		The waiver duty is expressly subject to the exceptions in subsections (2) and (3).
+G203	conditional	VicChild	A separate order under s 77 can engage the s 74A bar where the child's existing personal safety order covers the same pair.
+G204	scope		The duty to fill the office allows selection of an eligible appointee. A restriction on a particular candidate does not bar every appointment.
+G205	conditional	VicRail	An owner could elect orally or sign without delivering the writing to a third-party custodian. Obtaining the writing can be treated as a condition of disclosure.
+G207	exception		Removal is forbidden except as provided by the same section, which contains the mandatory grounds.
+G208	scope		The duty to fill the office allows selection of an eligible appointee. A restriction on a particular candidate does not bar every appointment.
+G212	scope		Adult and child pathways and the terms committing a person to custody require separate analysis of the available supervision orders.
+G214	timing		The annual meeting duty permits prior notice to eligible voting members. No inevitable failure of notice is shown.
+G215	conditional	VicAdvice	An existing engagement and a newly discovered conflict can overlap if the advice duty survives disqualification. Limiting it to authorised advice restores consistency.
+G216	distinction		The listed considerations and the factors excluded in risk assessments must be matched individually. Lead and noise assessments also differ.
+G218	timing		The manner of dismantling an enclosure applies once the prior conditions for dismantling are met.
+G219	timing		Cancellation, suspension, amendment and withdrawal have different effective-date provisions. Check which notice starts the period.
+G220	timing		Consultation can precede the written determination. A requirement about its form does not compel premature action.
+G221	timing		Agreement with NOPSEMA can precede submission of the safety case.
+G226	control	TurnSigns	Opposing signs would need to govern the very same approach, lane, vehicle and time. No actual simultaneous installation is established.
+G227	exception		The right-lane requirement under rule 159 appears inside an express exception to the general restriction.
+G228	distinction		The grant and prohibition are separated by whether the person passes the assessment or completes the required process.
+G229	exception		The suspension duty is expressly subject to the next subregulation and Part 4.
+G230	scope		The duty to fill the office allows selection of an eligible appointee. A restriction on a particular candidate does not bar every appointment.
+G231	distinction		A signalling device and a treated tyre are different fittings.
+G232	scope		Required and excluded residences are separate fields in a form. No actual order gives both fields the same address.
+G234	scope		The order references point to different powers or local subsection numbers. Match the remedy and procedural stage before comparing them.
+G235	scope		The deeming provisions concern service in particular classes of proceeding. Compare the claim, appearance and service pathway.
+G236	scope		Minimising harm when using a device does not require its use on restricted land or in prohibited circumstances.
+G237	scope		Minimising harm when using a device does not require its use on restricted land or in prohibited circumstances.
+G238	distinction		A wildlife demonstrator licence and wildlife specimen licence have different conditions.
+G239	distinction		The matches are headings of inclusion and exclusion lists. No identical contract term is specified by the heading.
+G240	distinction		Required written notifications and copies are distinct from giving a proposed site agreement prematurely.
+G241	scope		The order references point to different powers or local subsection numbers. Match the remedy and procedural stage before comparing them.
+G242	scope		The deeming provisions concern service in particular classes of proceeding. Compare the claim, appearance and service pathway.
+G243	distinction		The matches are headings of inclusion and exclusion lists. No identical contract term is specified by the heading.
+G244	exception		The restriction on wall display allows compliant display. The positive provision describes the supporting structure.
+G246	exception		The special non-issue rule expressly overrides the probationary licence provision and other duties are qualified.
+G247	control	TurnSigns	Opposing signs would need to govern the very same approach, lane, vehicle and time. No actual simultaneous installation is established.
+G248	exception		The right-lane requirement under rule 159 appears inside an express exception to the general restriction.
+G249	scope		Fitting within the minimum number of bays does not require choosing an occupied metered or ticket space.
+G250	distinction		The listed considerations and the factors excluded in risk assessments must be matched individually. Lead and noise assessments also differ.
+G251	distinction		Giving a question, report or statement to parties differs from disclosing the particular order covered by the prohibition.
+G252	distinction		The filing provisions refer to different classes of documents and filing methods.
+G253	scope		The duty to fill the office allows selection of an eligible appointee. A restriction on a particular candidate does not bar every appointment.
+G254	open		Compare the declaration-voting and review routes. A favourable finding on identity alone does not establish timely proof of residence.
+G256	exception		The chair's reporting duty is expressly subject to the following restriction on what the committee receives.
+G257	exception		Section 22F expressly qualifies registration under section 20 for applicants requiring additional approval.
+G259	timing		The decision duty can await the requested information. Check the particular casino application and time limits.
+G260	timing		The decision duty can await the requested information. Check the particular casino application and time limits.
+G261	exception		The enduring responsibility provision has additional statutory conditions within the general care order rule.
+G263	scope		The order references point to different powers or local subsection numbers. Match the remedy and procedural stage before comparing them.
+G264	conditional	ACTExclusion	A penalty restraint can trigger a limited exclusion order while an independent third-party condition fails, if subsection (3) extends beyond offenders.
+G265	distinction		A forfeited asset and property still restrained to satisfy an order have different disposal rules.
+G266	scope		The duty to fill the office allows selection of an eligible appointee. A restriction on a particular candidate does not bar every appointment.
+G267	scope		The duty to fill the office allows selection of an eligible appointee. A restriction on a particular candidate does not bar every appointment.
+G271	distinction		Civil proof, criminal defence and the prosecution case are assessed separately.
+G273	exception		The following exception qualifies issue to an applicant. Identify the particular premises and application first.
+G274	distinction		A duty to decide permits refusal. The additional affirmative pathway and the change requiring satisfaction have different triggers.
+G276	distinction		Chair and deputy chair are distinct positions. The broad key also loses the non-public qualification.
+G277	scope		The duty to fill the office allows selection of an eligible appointee. A restriction on a particular candidate does not bar every appointment.
+G278	exception		The notification duty is qualified for matters whose disclosure would cause the specified harm.
+G279	distinction		Providing a copy of an agency agreement and including false information in a statutory report are distinct acts.
+G280	scope		The duty to fill the office allows selection of an eligible appointee. A restriction on a particular candidate does not bar every appointment.
+G281	distinction		Annuity and writ entries are not notices or declarations of trust.
+G282	scope		Registration on sale requires registrable form. Determine whether that incorporates the land sublease requirements and excludes a building sublease.
+G283	open		The mortgaged lease replacement rule is specific. A common register entry has not been demonstrated across the listed events.
+G288	scope		A reference to a requirement and an explanatory note are not independent commands to take the same planning action.
+G289	exception		Section 124(1) is expressly subject to (4). The ministerial direction concerns an investigation under that already limited power.
+G291	distinction		The prohibition targets the combination of two notices. A suspension notice by itself does not offend it.
+G293	exception		Presence requirements depend on the person, search type and express exceptions for the particular circumstances.
+G294	distinction		Mandatory removal under subsection (1) and restrictions on removal under (2) use different powers.
+G295	distinction		Retrieving information and communicating it are different acts, both qualified by practicability.
+G296	scope		The coordinating or consulting practitioner may choose another qualified recipient. No unique prohibited recipient is established.
+G297	scope		The coordinating or consulting practitioner may choose another qualified recipient. No unique prohibited recipient is established.
+G298	scope		Access by a safety representative and disclosure of protected personal information have different objects and access conditions.
+G299	exception		Committee access is qualified by protections for personal and medical information.
+G300	scope		The duty to fill the office allows selection of an eligible appointee. A restriction on a particular candidate does not bar every appointment.
+G301	timing		The express continuous six-month cap qualifies the deputy's acting duty. An extended vacancy raises a staffing issue.
+G302	distinction		A determination varying terms and the powers to make agreements under distinct sections do not identify a single transaction.
+G307	scope		Conditions governing how licensed operations are conducted apply only once authority to conduct them exists.
+G309	scope		The registration requirement is a condition in the opening clause. It does not direct acceptance of the prohibited name.
+G310	exception		The disclosure duty expressly preserves subsections (3) and (4).
+G311	distinction		Deemed relevance and association are separate tests with section-specific meanings.
+G312	distinction		A psychiatric examination order and terms concerning sentencing after a Tribunal finding address different procedural stages.
+G313	scope		Conditions governing how licensed operations are conducted apply only once authority to conduct them exists.
+G314	exception		The provisos qualify deemed accrual for a particular beneficiary or land interest.
+G315	exception		The provisos qualify deemed accrual for a particular beneficiary or land interest.
+G316	scope		The order references point to different powers or local subsection numbers. Match the remedy and procedural stage before comparing them.
+G317	distinction		The provision describes alternative forms of wrongdoing by reference to external duties. It does not itself require and forbid one act.
+G318	exception		The provision about advances carves out a particular event from the general termination rule.

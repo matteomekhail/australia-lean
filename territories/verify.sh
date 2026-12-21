@@ -11,4 +11,5 @@ trap 'rm -rf "$build"' EXIT
 export LEAN_PATH="$build"
 lean -o "$build/Conflicts.olean" proofs/Conflicts.lean
 lean proofs/NorthernTerritory.lean
+lean proofs/Within.lean
 lean --run proofs/Scan.lean
