@@ -1,12 +1,12 @@
 # Victoria and ten Australian territories
 
+**21 December 2026** · [Interactive report](Report.html) · [Follow-up findings and proofs](FOLLOWUP.md) · [599 group readings](data/readings.tsv) · [2,458 pairs](results/followup_pairs.tsv)
 
-**Follow-up** · [Additional cases, controls and proof details](FOLLOWUP.md) from the original 599-group queue. The counts below describe the first pass.
-**21 December 2026** · [Interactive report](Report.html) · [Six scenarios](results/cases.csv) · [100 review notes](results/review.csv) · [Reading priorities](results/priorities.csv)
+The original [six scenarios](results/cases.csv) and [ten additional scenarios](data/followup_cases.tsv) give 16 conditional conflicts. The [100 initial reviews](results/review.csv) and [original priorities](results/priorities.csv) preserve the first pass.
 
 Download the HTML file to explore the evidence offline. Select a jurisdiction, open a case or search by group ID. The links to external sources need internet access.
 
-## Six questions for legal review
+## Six initial questions for legal review
 
 In each scenario a literal reading can require and forbid the same act. Each has an alternative reading or factual condition that removes the conflict. The proofs check consequences of the stated assumptions. They leave open whether the facts can occur, whether both provisions apply and which interpretation a court would accept.
 
@@ -31,8 +31,13 @@ Run `sh verify.sh` here with Lean 4.35.0 and Python 3.10 or later. The checks re
 | [Conflicts](proofs/Conflicts.lean) | Models six cases and alternative readings. `Audit.criterion` proves that a binary decision has no compliant choice exactly when it is both required and forbidden for the same actor, object, time and action |
 | [Scope](proofs/Scope.lean) | Models source jurisdiction, criminal law, incorporation, suspension, conflict and the Norfolk Island schedules |
 | [Controls](proofs/Controls.lean) | Tests conditions, deadlines, appeals, rentals and interactions between Acts and regulations |
+| [NorthernTerritory](proofs/NorthernTerritory.lean) | Checks notice timing, plan agreement, referral references and practicability |
+| [Within](proofs/Within.lean) | Tests six further single-document scenarios and sign controls |
+| [CrossDocuments](proofs/CrossDocuments.lean) | Checks building permits, dog registration and a court-specific restriction |
+| [Permissions](proofs/Permissions.lean) | Separates power from obligation and tests historical publication rules |
+| [Procedure](proofs/Procedure.lean) | Tests procedural timing and the scope of orders |
 
-The three model files contain 65 theorems. The scanner checks completeness relative to supplied keys and tests. Extracting those keys and interpreting legal language are separate tasks.
+The eight model files contain 139 theorems. The scanner checks completeness relative to supplied keys and tests. Extracting those keys and interpreting legal language are separate tasks.
 
 ## Snapshot coverage
 
@@ -60,11 +65,13 @@ The [federal selection](src/territories.py) assigns 196 files by the first match
 - [rules.tsv](data/rules.tsv) stores document, line, mode, narrow key, broad key and a possible condition flag. Modes 0–3 represent duties (126,732), prohibitions (25,686), possible permissions (136,936) and ambiguous “may not” (1,432). The last category is excluded from comparisons.
 - [The extractor](src/extract.py) recognises expressions such as “must”, “shall”, “may” and “is required to”. It separates subject and action and trims possible conditions around markers such as “if” and “unless”. The narrow key represents the extracted subject and action. The broad key keeps the last three subject words and the first four action words. Equal strings receive the same local ID.
 - [comparisons.tsv](results/comparisons.tsv) stores test, scope, key, positive count and prohibition count. Tests 0 and 1 compare duties and prohibitions within one document using narrow and broad keys respectively (49 and 270 groups). Tests 2 and 3 repeat this within an area (62 and 380). Test 4 compares permission and prohibition within a document using narrow keys (221).
-- Groups overlap. `G000` is the first data row in [candidates.csv](results/candidates.csv). Four main cases came from test 0. G066 and G306 came from test 1.
+- Groups overlap. `G000` is the first data row in [candidates.csv](results/candidates.csv). Four initial cases came from test 0. G066 and G306 came from test 1.
 
 The 100 reviews cover all 49 groups in test 0, all 23 multi-file groups in test 2 and 28 other groups. Another 283 repeat pairs of line coordinates. Two fragments can share a line. Repeated coordinates alone do not show equivalent rules.
 
-The remaining 599 groups include 211 with additional internal pairs, 175 with additional cross-document pairs and 213 concerning permission and prohibition. [Screening](results/screening.csv) covers 2,458 additional pairs. It looks for priority, exceptions, timing and conditions one line either side of each reference, or two before and three after in PDFs. Categories overlap. Brief notes on 86 unmarked pairs in 39 groups apply only to those pairs. **All 599 groups remain open for full review.**
+The 599 groups selected for follow-up include 211 with additional internal pairs, 175 with additional cross-document pairs and 213 concerning permission and prohibition. [Screening](results/screening.csv) covers 2,458 additional pairs. It looks for priority, exceptions, timing and conditions one line either side of each reference, or two before and three after in PDFs. Categories overlap. Brief notes on 86 unmarked pairs in 39 groups apply only to those pairs.
+
+The [second review](FOLLOWUP.md) records a reason for each of the 599 groups. The pair register tracks the supporting coordinates. The review assesses the shared issue in each group and examines individual provisions for selected candidates. It does not adjudicate every pair separately.
 
 ## Optional source rebuild
 
@@ -80,6 +87,7 @@ python3 src/cases.py
 python3 src/review.py
 python3 src/priorities.py
 python3 src/screening.py
+python3 src/followup.py --write
 python3 src/report.py
 sh verify.sh
 ```

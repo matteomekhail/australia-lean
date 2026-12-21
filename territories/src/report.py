@@ -7,9 +7,9 @@ from pathlib import Path
 root = Path(__file__).resolve().parents[1]
 
 
-def rows(path):
+def rows(path, delimiter=","):
     with (root / path).open(encoding="utf-8-sig") as handle:
-        return list(csv.DictReader(handle))
+        return list(csv.DictReader(handle, delimiter=delimiter))
 
 
 regions = {
@@ -166,17 +166,69 @@ priorities = {row["id"]: row["status"] for row in rows("results/priorities.csv")
 screening = {
     row["id"]: row["unmarked_pair_note"] for row in rows("results/screening.csv")
 }
+readings = {row["id"]: row for row in rows("data/readings.tsv", "\t")}
+topics = {
+    row["reference"]: row["topic"] for row in rows("data/order_references.tsv", "\t")
+}
+pairs = rows("results/followup_pairs.tsv", "\t")
 groups = rows("results/candidates.csv")
+modules = {}
+for path in (root / "proofs").glob("*.lean"):
+    for line in path.read_text().splitlines():
+        if line.startswith("namespace Audit."):
+            modules[line.split(".")[-1]] = path.name
+
 for i, group in enumerate(groups):
     key = f"G{i:03d}"
     group.update(id=key, screen=screening.get(key, ""), status=priorities[key])
+    if key in readings:
+        group.update(readings[key])
+        group["status"] = "Follow-up · " + group["finding"]
+        if group["model"]:
+            group["module"] = modules[group["model"]]
 
+new_cases = []
+for item in rows("data/followup_cases.tsv", "\t"):
+    key = item["id"]
+    group = groups[int(key[1:])]
+    assert group["finding"] == "conditional"
+    keys = list(
+        dict.fromkeys(
+            ref.split("@")[0]
+            for name in ("positive_refs", "negative_refs")
+            for ref in group[name].split(" | ")
+        )
+    )
+    records = [sources[k] for k in keys]
+    lead = records[0]
+    new_cases.append(
+        dict(
+            item,
+            group=key,
+            area=lead["area"],
+            act=" and ".join(
+                d["title"].title() if d["area"] == "NT" else d["title"] for d in records
+            ),
+            conflict=group["reason"],
+            model=group["model"],
+            module=group["module"],
+            version=" / ".join(d["date"] for d in records),
+            sources=[(d["source"], d["file"]) for d in records],
+        )
+    )
+assert (
+    len(new_cases)
+    == len({row["group"] for row in new_cases})
+    == sum(g.get("finding") == "conditional" for g in groups)
+)
 payload = [
     areas,
-    rows("results/cases.csv"),
+    new_cases + rows("results/cases.csv"),
     rows("results/review.csv"),
     catalogue,
     groups,
+    pairs,
+    topics,
 ]
 encoded = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace(
     "<", "\\u003c"

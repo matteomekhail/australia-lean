@@ -44,6 +44,12 @@ def followup():
     readings = read("data/readings.tsv", "\t")
     notes = {row["id"]: row for row in readings}
     assert len(notes) == len(readings) and notes.keys() == queue.keys()
+    cases = read("data/followup_cases.tsv", "\t")
+    case_ids = {case["id"] for case in cases}
+    assert len(case_ids) == len(cases) == 10
+    assert case_ids == {r["id"] for r in readings if r["finding"] == "conditional"}
+    assert all(all(value and value.strip() for value in case.values()) for case in cases)
+    assert case_ids.isdisjoint(r["group"] for r in read("results/cases.csv"))
     sources = index("data/editions.csv")
     for key in sorted(notes):
         reading = notes[key]
@@ -55,7 +61,6 @@ def followup():
             "timing",
             "scope",
             "permission",
-            "open",
             "control",
         ), key
         assert len(reading["reason"]) > 25, key
