@@ -13,4 +13,5 @@ lean -o "$build/Conflicts.olean" proofs/Conflicts.lean
 lean proofs/NorthernTerritory.lean
 lean proofs/Within.lean
 lean proofs/CrossDocuments.lean
+lean proofs/Permissions.lean
 lean --run proofs/Scan.lean
