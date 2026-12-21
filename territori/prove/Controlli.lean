@@ -180,3 +180,23 @@ theorem aggregazioneErrata : collisione .modulo3E true = true ∧
     collisione .modulo4D true = true := by decide
 theorem rimaneLaPena (a : Avviso) : collisione a false = false := by cases a <;> decide
 end Appello
+
+namespace RegoleUlteriori
+-- VIC Residential Tenancies Act 1997 ss 30BA/30C e Regulations 2021
+-- rr 14B–15. Ramo ordinario dal 31 marzo 2026. Restano fuori le ipotesi
+-- speciali di edilizia sociale e le altre esclusioni dei regolamenti.
+def richiedibile (nelModulo3A : Bool) := nelModulo3A
+def esclusa (nelModulo3A : Bool) := !nelModulo3A
+theorem locazione (m : Bool) : (richiedibile m && esclusa m) = false := by
+  cases m <;> decide
+
+-- ACT Independent Competition and Regulatory Commission Act 1997
+-- ss 54I, 54J, 54L. Assumere il ritiro validamente notificato in tempo.
+def protetto (pagato ritirato : Bool) := pagato && !ritirato
+def ostacoloTemporale (scaduto ritirato : Bool) := !scaduto && !ritirato
+def viaAperta (pagato scaduto ritirato : Bool) :=
+  (!pagato && scaduto) || ritirato
+theorem rispettoAvviso (p s r : Bool) :
+    (viaAperta p s r && (protetto p r || ostacoloTemporale s r)) = false := by
+  cases p <;> cases s <;> cases r <;> decide
+end RegoleUlteriori

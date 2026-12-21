@@ -56,6 +56,26 @@ O|Accordo prima della consegna del titolo e accordo con intervento del Mining Co
 assert len(notes)==49
 cross={320:'Licenze professionali e di guida.',321:'Criteri di valutazione incompleti, procedimenti distinti.',322:'Autorizzazioni giudiziarie diverse, compreso il caso NT del consenso del pubblico ministero.',329:'Verificare se il medesimo strumento sia soggetto a certificazione e alla registrazione ex s 173. La conformità è preliminare.',330:'Domande diverse in materia di condotte e petrolio.',333:'Veicoli e regimi differenti. Controllare il tipo di veicolo prima di unire gli obblighi.',335:'Autorizzazioni e richiedenti diversi.',336:'Manca il criterio che segue la formula generica.',337:'Occorre confrontare le singole voci degli elenchi.',338:'Immobili e rischio di recidiva sono fattispecie diverse.',339:'Il riferimento a questa sezione è locale.',340:'I rinvii locali al comma 1 non coincidono.',341:'Licenza idrica e licenza relativa a una condotta.',342:'Radiazioni e sostanze regolamentate richiedono autorizzazioni diverse.',344:'Rinvii locali non identificano il medesimo oggetto.',346:'Rinuncia totale e parziale in appello. Moduli 3D/3E e 4C/4D. Vedi Appello in Controlli.lean.',347:'Permessi di esplorazione per risorse diverse, con deroga espressa per lo stoccaggio.',348:'Concessioni diverse e fasi anteriori al diniego.',349:'Riesami interni in materie diverse.',351:'Relazioni non coincidenti.',353:'Computo da una data e fino a una data.',364:'Gli ordini sono provvedimenti di natura diversa.',365:'La chiave perde l’oggetto di keep. Confronto insufficiente.'}
 other={66:'M|NT102. Ordini esecutivi e ricorso pendente. Verificare l’esigibilità e la dichiarazione del tribunale reciproco.',206:'T|La decisione entro 28 giorni può seguire subito l’esame della memoria. Una mancata valutazione tempestiva non dimostra impossibilità iniziale.',290:'P|Sezione 26(8). Prevalgono le sezioni 23A e 24(2), incluse somme non pagate e tetto alle licenze.',304:'P|Jervis Bay. Il segretario deve prima accertare il raggiungimento di 18 anni.',305:'O|HIMI. La chiave comune è solo una circostanza di luogo. Le azioni sono differenti.',306:'M|NI11. Stesso motivo già respinto dalla Supreme Court e unico motivo di diniego.',308:'C|Norfolk. Il rispetto delle condizioni del permesso presuppone il permesso.',972:'O|Cocos. Il permesso nel segnale positivo compare in un esempio della sezione 7.',973:'O|Christmas Island. Verificare i singoli componenti del prodotto secondo la sezione 7.',974:'O|Norfolk. Un esempio di alternativa non è un permesso incondizionato.'}
+other.update({
+68:'O|La nomina di un tutore è distinta dall’attribuzione di un potere già conferito a un rappresentante.',
+76:'O|Permesso di esplorazione e licenza di produzione sono oggetti distinti.',
+142:'C|Il metodo di pagamento imposto per i rottami è compatibile con il divieto di contanti.',
+179:'C|Trattazione indipendente e imparziale della controversia possibile anche senza arbitrato.',
+199:'P|L’eccezione relativa alla tessera di identificazione è formulata espressamente in deroga al comma 1.',
+209:'O|La registrazione dell’uso idrico e la licenza di uso idrico sono atti diversi.',
+222:'C|Per il piano di sviluppo del giacimento la seconda disposizione rinvia ai requisiti della prima.',
+223:'C|Piano di stoccaggio. I requisiti richiamati sono complementari.',
+224:'C|Piano di gestione del pozzo. Il Ministro valuta il medesimo insieme di requisiti.',
+225:'C|Piano di gestione del pozzo. NOPSEMA valuta il medesimo insieme di requisiti.',
+245:'C|La prestazione sicura ed etica non richiede di prestare servizio in stato di alterazione.',
+269:'P|L’eccezione per chi dichiara di aver già votato deroga espressamente alla regola precedente.',
+275:'P|L’esclusione dal pagamento del fondo prevale espressamente sul comma 2.',
+769:'T|La revoca prima dell’accertamento dell’adempimento e l’adempimento accertato sono fasi diverse. Controllare eventuali fatti sopravvenuti.',
+836:'P|Locazioni. Le rubriche nascondono il rinvio a 30C. Regolamenti 14B e 15, dati del modulo 3A e dati esterni al modulo nel ramo ordinario.',
+839:'T|Le sezioni 197D ed E distinguono l’impegno ancora efficace da quello ritirato.',
+952:'P|Il pagamento conforme impedisce il procedimento salvo ritiro dell’avviso, come specifica la sezione 54I(2). Vedi anche 54L.',
+953:'P|La sezione 54I(2) esclude la protezione penale da pagamento se l’avviso viene ritirato ai sensi della 54J.'})
+
 assert set(cross)=={i for i,x in enumerate(c) if x['test']=='2' and int(x['documenti'])>1}
 labels={'P':'eccezione o priorità','O':'oggetto o contesto','M':'ipotesi modellata','C':'condizioni','T':'sequenza temporale','S':'sensibilità del modello','X':'confronto tra testi'}
 with (r/'vaglio.csv').open('w') as out:

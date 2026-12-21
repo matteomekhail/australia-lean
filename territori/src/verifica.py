@@ -27,10 +27,19 @@ for i,(row,vals) in enumerate(zip(c,a)):
    k,l=ref.split('@')
    require(1<=int(l)<=int(ids[k]['righe']),ref)
 notes=rows('risultati/vaglio.csv')
-require(len(notes)==len(set(x['id'] for x in notes))==82,'vaglio')
+require(len(notes)==len(set(x['id'] for x in notes))==100,'vaglio')
 for x in notes:
  y=c[int(x['id'][1:])]
  require(y['test']==x['test'] and y['riferimenti_positivi']==x['coordinate_positive'] and y['riferimenti_negativi']==x['coordinate_negative'],x['id'])
 for p in Path('prove').glob('*.lean'):
  require(not re.search(r'\b(sorry|admit|axiom|native_decide)\b',p.read_text()),p.name)
-print('Integrità verificata, 11 aree, 982 gruppi su 5 test, 82 annotazioni.')
+print('Integrità verificata, 11 aree, 982 gruppi su 5 test, 100 annotazioni.')
+from collections import Counter
+p=rows('risultati/priorita.csv')
+require(len(p)==982 and len({g['id'] for g in p})==982,'copertura priorità')
+require(Counter(x['stato'] for x in p)=={'annotato':100,'coordinate già presenti':283,'interno da leggere':211,'tra testi da leggere':175,'facoltà e divieto':213},'ripartizione')
+cases=rows('risultati/casi.csv')
+require(len(cases)==len({x['gruppo'] for x in cases})==6,'casi principali')
+for x in cases:
+ require('namespace '+x['modello'] in Path('prove/Conflitti.lean').read_text() or 'namespace Audit.'+x['modello'] in Path('prove/Conflitti.lean').read_text(),x['modello'])
+ require(x['riferimento'] in c[int(x['gruppo'][1:])]['riferimenti_positivi'],x['gruppo'])

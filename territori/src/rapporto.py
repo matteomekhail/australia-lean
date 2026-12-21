@@ -26,6 +26,9 @@ extra=rows('dati/integrativi.csv')[0]
 index[extra['id']]=dict(extra,fonte=extra['file'])
 area=[dict(id=k,nome=v[0],testo=v[1],fonti=[[index[x]['titolo'],index[x]['file'] if index[x]['file'].startswith('https://www.legislation.gov.au/') else index[x]['fonte']] for x in v[2:]],n=areas[k]) for k,v in dettagli.items()]
 dati=[{k:a[k] for k in ['id','titolo','fonte','file','data','area','n']} for a in docs]
-pacchetto=[area,rows('risultati/casi.csv'),rows('risultati/vaglio.csv'),dati,rows('risultati/candidati.csv')]
+priorita={x['id']:x['stato'] for x in rows('risultati/priorita.csv')}
+gruppi=rows('risultati/candidati.csv')
+for i,g in enumerate(gruppi):g['stato']=priorita[f'G{i:03d}']
+pacchetto=[area,rows('risultati/casi.csv'),rows('risultati/vaglio.csv'),dati,gruppi]
 s=(base/'src/pagina.html').read_text().replace('/*DATI*/',json.dumps(pacchetto,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
 (base/'Rapporto.html').write_text(s)
