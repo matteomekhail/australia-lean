@@ -15,9 +15,11 @@ def rows(path, delimiter=","):
 regions = {
     "VIC": (
         "Victoria",
-        "The sample covers 826 Acts and 469 statutory rules. The models "
-        "include fisheries licences, County Court orders, pipeline plans and "
-        "time limits.",
+        (
+            "The sample covers 826 Acts and 469 statutory rules. The models "
+            "include fisheries licences, County Court orders, pipeline plans and "
+            "time limits."
+        ),
         [
             "a269961f-05fa-31eb-9a12-d840e3bd8065",
             "fa4160b3-11da-33bd-a29f-83d4358c7fba",
@@ -27,18 +29,22 @@ regions = {
     ),
     "ACT": (
         "Australian Capital Territory",
-        "The sample uses 529 transcriptions and 49 federal texts selected by "
-        "title. Section 28 allows the specified sources to operate "
-        "concurrently. Checks also cover bookmaking licences and the form of "
-        "land transfers.",
+        (
+            "The sample uses 529 transcriptions and 49 federal texts selected by "
+            "title. Section 28 allows the specified sources to operate "
+            "concurrently. Checks also cover bookmaking licences and the form of "
+            "land transfers."
+        ),
         ["C2004A03699", "a-2001-49", "a-1925-1", "a-2009-25"],
     ),
     "NT": (
         "Northern Territory",
-        "The sample includes 385 Acts, 300 subordinate instruments and 41 "
-        "federal texts. Section 6 concerns legislative power. The model does "
-        "not automatically apply the constitutional rule for states. It also "
-        "tests the threshold of 200 statements for electoral advertising.",
+        (
+            "The sample includes 385 Acts, 300 subordinate instruments and 41 "
+            "federal texts. Section 6 concerns legislative power. The model does "
+            "not automatically apply the constitutional rule for states. It also "
+            "tests the threshold of 200 statements for electoral advertising."
+        ),
         [
             "C2004A01857",
             "RETIREMENT-VILLAGES-ACT-1995",
@@ -48,19 +54,23 @@ regions = {
     ),
     "JBT": (
         "Jervis Bay Territory",
-        "Section 4A picks up applicable ACT laws consistent with the "
-        "ordinances, subject to federal exceptions. Section 18 also requires "
-        "the decision maker to establish that a person is at least 18 for the "
-        "community register.",
+        (
+            "Section 4A picks up applicable ACT laws consistent with the "
+            "ordinances, subject to federal exceptions. Section 18 also requires "
+            "the decision maker to establish that a person is at least 18 for the "
+            "community register."
+        ),
         ["C1915A00019", "C2004A03405"],
     ),
     "NI": (
         "Norfolk Island",
-        "The sample contains 209 continued laws and 29 federal texts. Section "
-        "18A and the two suspension schedules distinguish NSW and Queensland. "
-        "Lean checks 22 and 14 exempt titles respectively, plus special "
-        "employment conditions. The general end date in the versions of 1 "
-        "December 2026 is 31 December 2031.",
+        (
+            "The sample contains 209 continued laws and 29 federal texts. Section "
+            "18A and the two suspension schedules distinguish NSW and Queensland. "
+            "Lean checks 22 and 14 exempt titles respectively, plus special "
+            "employment conditions. The general end date in the versions of 1 "
+            "December 2026 is 31 December 2031."
+        ),
         [
             "C2004A02035",
             "F2021L01817",
@@ -72,47 +82,59 @@ regions = {
     ),
     "CI": (
         "Christmas Island",
-        "Section 8A picks up Western Australian law subject to suspension and "
-        "inconsistency. Section 7 of the biosecurity determination "
-        "distinguishes permits and alternative conditions for composite goods.",
+        (
+            "Section 8A picks up Western Australian law subject to suspension and "
+            "inconsistency. Section 7 of the biosecurity determination "
+            "distinguishes permits and alternative conditions for composite goods."
+        ),
         ["C1958A00041", "F2006B00507", "F2016L01015"],
     ),
     "CKI": (
         "Cocos (Keeling) Islands",
-        "Section 8A distinguishes state laws from federal instruments. In the "
-        "division examined, a component that requires a permit and has no "
-        "alternative brings the product within the permit requirement.",
+        (
+            "Section 8A distinguishes state laws from federal instruments. In the "
+            "division examined, a component that requires a permit and has no "
+            "alternative brings the product within the permit requirement."
+        ),
         ["C1955A00034", "F2006B01318", "F2016L01014"],
     ),
     "ACI": (
         "Ashmore and Cartier Islands",
-        "Section 6 picks up applicable Northern Territory law. Sections 7 and "
-        "8 distinguish local modifications and direct federal application. "
-        "Section 10 requires tabling in both Houses within 15 sitting days of "
-        "each.",
+        (
+            "Section 6 picks up applicable Northern Territory law. Sections 7 and "
+            "8 distinguish local modifications and direct federal application. "
+            "Section 10 requires tabling in both Houses within 15 sitting days of "
+            "each."
+        ),
         ["C1933A00060"],
     ),
     "CSI": (
         "Coral Sea Islands",
-        "The 1973 ordinance picks up ACT law within the limits of sections 2 "
-        "and 3. Section 7 covers only pre-existing laws. In the 1982 "
-        "ordinance, service exceptions limit the prohibitions on importing "
-        "firearms and granting licences.",
+        (
+            "The 1973 ordinance picks up ACT law within the limits of sections 2 "
+            "and 3. Section 7 covers only pre-existing laws. In the 1982 "
+            "ordinance, service exceptions limit the prohibitions on importing "
+            "firearms and granting licences."
+        ),
         ["C1969A00058", "F2006B00277", "F2006B01487"],
     ),
     "AAT": (
         "Australian Antarctic Territory",
-        "Section 6 distinguishes ACT non-criminal law from Jervis Bay "
-        "criminal law. A separate manual check covers environmental permits "
-        "and consistency with a protected area management plan.",
+        (
+            "Section 6 distinguishes ACT non-criminal law from Jervis Bay "
+            "criminal law. A separate manual check covers environmental permits "
+            "and consistency with a protected area management plan."
+        ),
         ["C1954A00042", "C1933A00008", "C2004A02304"],
     ),
     "HIMI": (
         "Heard Island and McDonald Islands",
-        "Section 5 distinguishes ACT and Jervis Bay law. Section 28 of the "
-        "fisheries plan requires dispatch of a gear loss notice within 48 "
-        "hours and written confirmation of complete, legible receipt. The "
-        "ban on targeting other species concerns a different action.",
+        (
+            "Section 5 distinguishes ACT and Jervis Bay law. Section 28 of the "
+            "fisheries plan requires dispatch of a gear loss notice within 48 "
+            "hours and written confirmation of complete, legible receipt. The "
+            "ban on targeting other species concerns a different action."
+        ),
         ["C1953A00007", "F2005B02477"],
     ),
 }
@@ -146,13 +168,13 @@ def link(key):
 
 
 areas = [
-    dict(
-        id=key,
-        name=name,
-        description=description,
-        links=[link(k) for k in keys],
-        counts=totals[key],
-    )
+    {
+        "id": key,
+        "name": name,
+        "description": description,
+        "links": [link(k) for k in keys],
+        "counts": totals[key],
+    }
     for key, (name, description, keys) in regions.items()
 ]
 catalogue = [
@@ -179,10 +201,22 @@ for i, (pair, assessment) in enumerate(zip(pairs, assessments, strict=True), 1):
         pair[k] = assessment[k]
 groups = rows("results/candidates.csv")
 modules = {}
+locations = {}
 for path in (root / "proofs").glob("*.lean"):
-    for line in path.read_text().splitlines():
+    for number, line in enumerate(path.read_text().splitlines(), 1):
         if line.startswith("namespace Audit."):
-            modules[line.split(".")[-1]] = path.name
+            model = line.removeprefix("namespace Audit.")
+            assert model not in modules, model
+            modules[model] = path.name
+            locations[model] = number
+
+for item in rows("data/pair_models.tsv", "\t"):
+    model = item["model"]
+    pair = pairs[int(item["pair"][1:]) - 1]
+    assert pair["pair"] == item["pair"]
+    pair.setdefault("proofs", []).append(
+        [model, f"{modules[model]}#L{locations[model]}", item["relation"]]
+    )
 
 for i, group in enumerate(groups):
     key = f"G{i:03d}"

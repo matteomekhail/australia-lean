@@ -284,7 +284,10 @@ function cells(row) {
         '<div class="compared">' + sourceCell(row.positive,row.positive_rule) +
         '</div>' + sourceCell(row.prohibition,row.limiting_rule),
         '<span class="label">' + escapeText(results[row.result]) + '</span><p class="reason">' +
-        escapeText(row.reasoning) + '</p>'
+        escapeText(row.reasoning) + '</p>' +
+        (row.proofs || []).map(([name,path,relation]) =>
+            link(proofLink(path), (relation === 'model' ? 'Lean' : relation) + ' · Audit.' + name)
+        ).join('<br>')
     ];
     if (mode === 3) return [label,
         '<details><summary>' + escapeText(row.title.split(' · ')[0]) + '</summary>' +

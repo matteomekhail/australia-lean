@@ -29,7 +29,7 @@ Run `sh verify.sh` here with Lean 4.35.0 and Python 3.10 or later. The checks re
 
 | Lean module | Checks |
 |---|---|
-| [Scan](proofs/Scan.lean) | Reads both input tables, validates line bounds and counts, recomputes opposing groups and checks that every group from the five tests appears exactly once |
+| [Scan](proofs/Scan.lean) | Reads both input tables, validates line bounds and counts, recomputes opposing groups and reconstructs each follow-up pair directly from the rule positions |
 | [Conflicts](proofs/Conflicts.lean) | Models six cases and alternative readings. `Audit.criterion` proves that a binary decision has no compliant choice exactly when it is both required and forbidden for the same actor, object, time and action |
 | [Scope](proofs/Scope.lean) | Models source jurisdiction, criminal law, incorporation, suspension, conflict and the Norfolk Island schedules |
 | [Controls](proofs/Controls.lean) | Tests conditions, deadlines, appeals, rentals and interactions between Acts and regulations |
