@@ -18,4 +18,5 @@ lean proofs/Permissions.lean
 lean proofs/Procedure.lean
 lean proofs/PairScope.lean
 lean proofs/PairPriority.lean
+lean proofs/PairPowers.lean
 lean --run proofs/Scan.lean

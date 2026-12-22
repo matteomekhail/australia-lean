@@ -10,9 +10,9 @@ def check():
     expected = {
         f"P{n:04d}": (r["id"], r["positive"], r["prohibition"])
         for n, r in enumerate(pairs, 1)
-        if r["test"] in {"2", "3"}
+        if r["test"] in {"2", "3", "4"}
     }
-    assert len(reviewed) == len(expected) == 1699
+    assert len(reviewed) == len(expected) == 2024
     assert list(expected) == [r["pair"] for r in reviewed]
     for r in reviewed:
         key = r["pair"]
@@ -21,7 +21,7 @@ def check():
         assert r["positive_rule"] != r["limiting_rule"], key
         assert (
             r["result"]
-            in "scope remedy office permission procedure priority compatible exception polarity timing unresolved".split()
+            in "scope remedy office permission procedure priority compatible exception polarity timing unresolved signal".split()
         )
     print(
         "Individual pair assessments",
