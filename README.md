@@ -1,5 +1,7 @@
 # Australia in Lean 4
 
+**[Public records and timing tests](territories/FIELDWORK.md)** trace the NT police-warning question to dated records. A June 2012 review fell outside the section 42 detention window but within the general Tribunal review period. The record does not establish a police-warning conflict.
+
 This project searches Australian legislation for duties that may conflict. It uses Python to identify passages for review and Lean 4 to check what follows from specific interpretations of those passages.
 
 **[Legislation and case-law review · 22 December 2026](territories/AUTHORITIES.md)** revisits six open pairs and three Land Council scenarios. None establishes an unavoidable legal breach. One related timing conflict in the Northern Territory can be stated exactly. A 12-hour warning first possible at hour 61 cannot fit inside a 72-hour outer limit. Whether impossibility excuses non-compliance is a separate legal issue. [Explore the timing model offline](territories/Report.html) or [compare the assessments](territories/data/authority_review.tsv).
