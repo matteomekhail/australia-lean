@@ -40,11 +40,11 @@ Run `sh verify.sh` here with Lean 4.35.0 and Python 3.10 or later. The checks re
 | [Procedure](proofs/Procedure.lean) | Tests procedural timing, the scope of orders and overlapping ACT declaration vote rules |
 | [PairScope](proofs/PairScope.lean) | Tests common targets and exceptions for orders |
 | [PairPriority](proofs/PairPriority.lean) | Checks the authority to issue building permits and release examination transcripts |
-| [PairPowers](proofs/PairPowers.lean) | Tests overhead signals, two insurance waiting periods and ACT referrals |
+| [PairPowers](proofs/PairPowers.lean) | Tests sign restrictions and defences, overhead signals, two insurance waiting periods and ACT referrals |
 | [AfterExceptions](proofs/AfterExceptions.lean) | Checks consultation dates, repeat inquiries, transitional permits, alternative outcomes and protected content |
 | [LandCouncil](proofs/LandCouncil.lean) | Tests three determination routes, group consent, priority and ministerial substitution |
 
-The 13 model files contain 184 theorems, including 45 added in the [individual pair review](PAIRS.md). The scanner checks completeness relative to supplied keys and tests. Extracting those keys and interpreting legal language are separate tasks.
+The 13 model files contain 192 theorems, including 53 added in the [individual pair review](PAIRS.md). The scanner checks completeness relative to supplied keys and tests. Extracting those keys and interpreting legal language are separate tasks.
 
 ## Snapshot coverage
 
