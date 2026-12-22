@@ -240,3 +240,82 @@ theorem evidenceControlsOmissions (o : Omission) (panel : Bool) :
     conflict (rules (missing o) panel true) = false :=
   evidencePriority _ _
 end Audit.ElectionReturns
+
+namespace Audit.AnnualLetters
+open FieldEvidence VictorianReports
+
+-- Each day in a row is indexed from 1 October = 1, so 24 November = 55.
+-- The last value is a possible specified date, never an observed one.
+-- The 2019 transition row is included as a sensitivity test.
+structure Entry where
+  year : Nat
+  octFirst : Nat  -- Monday = 0
+  requested : Nat
+  response : Nat
+  transmitted : Nat
+  possibleCut : Nat
+
+def letters : List Entry :=
+  [⟨2019,1,18,31,44,43⟩, ⟨2020,3,28,43,55,54⟩,
+   ⟨2021,4,27,42,48,47⟩, ⟨2022,5,11,17,28,27⟩,
+   ⟨2023,6,33,48,55,54⟩, ⟨2024,1,31,49,53,52⟩,
+   ⟨2025,2,34,49,55,52⟩, ⟨2026,3,8,22,30,29⟩]
+
+-- Melbourne calendar in the eight intervals used here only.
+def working (e : Entry) (day : Nat) : Bool :=
+  let weekday := (e.octFirst + day - 1) % 7
+  decide (weekday < 5) && !(decide (32 ≤ day ∧ day ≤ 38) && weekday == 1)
+
+def elapsed (e : Entry) (day : Nat) : Nat :=
+  ((List.range (day - e.requested)).filter
+    (fun i => working e (e.requested + i + 1))).length
+
+-- A proposed report could have been given on the letter date. A
+-- published response could have been made on its face date. Both are
+-- assumptions for this witness. The word "before" is strict.
+def fits (e : Entry) : Bool :=
+  working e e.possibleCut && decide (10 ≤ elapsed e e.possibleCut) &&
+  decide (e.requested ≤ e.response ∧ e.response < e.possibleCut ∧
+    e.possibleCut < e.transmitted ∧ e.transmitted ≤ 55)
+
+theorem datedWindows :
+    letters.map (fun e => elapsed e e.transmitted) = [17,18,14,13,15,15,14,16] ∧
+    letters.all fits = true := by decide
+
+theorem onTenthDay :
+    (letters.filter (fun e => elapsed e e.response == 10)).map Entry.year =
+      [2020,2021,2023,2025,2026] := by decide
+
+theorem noSlackYears :
+    (letters.filter (fun e => e.transmitted == 55)).map Entry.year =
+      [2020,2023,2025] := by decide
+
+-- Distinguish a disclosed response from proof that the parties agreed
+-- on its form or that all timely material could lawfully be included.
+structure Publication where
+  visibleResponse : Bool
+  timely : Bool
+  obtainable : Form → Prop
+
+def blocked (p : Priority) (r : Publication) :=
+  ¬ feasible .annual57 false r.timely p r.obtainable
+
+theorem publishedIsInconclusive (p : Priority) :
+    ¬ established (fun r => r.visibleResponse = true ∧ r.timely = true)
+      (blocked p) := by
+  let safe : Form := ⟨true,false,false,false,false,false⟩
+  apply alternative (x := ⟨true,true,fun f => f = safe⟩)
+  · exact ⟨rfl,rfl⟩
+  · intro h
+    exact h (neutralSummary p _ rfl)
+
+-- Moving a deadline cannot create an agreement, but may make a new
+-- agreed summary attainable. Only impossibility over the wider set
+-- rules out the smaller set as well.
+theorem extendedWindow (p : Priority) (early late : Form → Prop)
+    (more : ∀ f, early f → late f)
+    (blockedLate : ¬ feasible .annual57 false true p late) :
+    ¬ feasible .annual57 false true p early := by
+  rw [annualBoundary] at *
+  exact fun f h => blockedLate f (more f h)
+end Audit.AnnualLetters
