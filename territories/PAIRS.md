@@ -71,3 +71,23 @@ The final 325 comparisons (P2134–P2458) start from possible permissions. A per
 **P0241** · [Education and Care Services National Law](https://www.legislation.vic.gov.au/in-force/acts/education-and-care-services-national-law-act-2010), ss 49A and 340. The earlier permit rule overrides the missing-holder ground. It does not excuse failure to follow plans or remove other safety grounds.
 
 Other readings worth checking in the register include P0028 (the NT Information Act referral cross-reference), P0298 and P0334 (opposing mandatory directions would need simultaneous applicable signs), P0315–P0316 and P0326 (appearance versus service on an additional recipient), P0363 and P0368 (separate ACT third-party safeguards) and P0411 (the express six-month limit on continuous deputy service). A problem in a citation, a vacancy or a hypothetical display does not by itself require a person to perform and refrain from the same act.
+
+## Additional Land Council comparisons
+
+**Separate from the 2,458.** P0412–P0414 compare a determined variation under s 48B(3) with restrictions on particular agreements in ss 48A(4), 67B(3) and 11A(3). Each restriction refers back to agreements under its own section. Following the Council's functions beyond those three pairs raises a different question. Does the broader s 23(3) restriction apply to implementing a determination?
+
+[Aboriginal Land Rights (Northern Territory) Act 1976, Commonwealth compilation of 30 November 2024](https://www.legislation.gov.au/C2004A01620/2024-11-30/2024-11-30/text/original/epub/OEBPS/document_1/document_1.html) · [Lean tests](proofs/LandCouncil.lean). All line numbers refer to the C2004A01620 extract.
+
+| Test | Entry duty | Minister if satisfied of refusal or unwillingness | Assumptions for a lawful referral and determination |
+|---|---|---|---|
+| M1 | s 46(12), line 2048 | Must enter under (13), line 2049 | Eligible mining proposal, failed negotiation within the applicable period, written request, conciliation and lawful determination under (7)–(11). |
+| M2 | s 48B(3), line 2178 | Must enter under (4), line 2179 | Existing agreement and grant, non-financial impracticability beyond the holder's control, no variation clause, inability to agree, written request and determination specifying the variation. |
+| M3 | s 48E(2), line 2195 | May enter under (3), line 2196 | Operative s 48C proclamation, agreement needed under s 48D, Minister satisfied of a negotiation trigger under s 48E(1), consultation, appointment and determined terms. |
+
+In each test, assume the counterparty is willing, the decision is due, and the action concerns Aboriginal land in the Council's area held by a Land Trust. Assume other consultation duties have been met. Under s 23(3) (lines 1451–1453) the Council must be satisfied of affected communities' opportunity to be heard and, where there are traditional owners, their understanding and group consent to the proposed action. The model includes both decision processes in s 77A (lines 3495–3497) and allows an independent sufficient basis for consent. Individual dissent does not disprove group consent. Consent to the original grant need not cover a later variation.
+
+**What survives the express controls?** Suppose there is understanding and consultation but no affirmative group decision or other basis for satisfaction. The specific negotiation safeguard in s 46(4) is expressly qualified by (7)–(11). The model does not count it as a second veto. Section 48B(5) continues s 46(12) for a varied s 46 agreement. For M3, s 48D(3) (line 2188) protects the entry from invalidation on account of noncompliance with s 23(3). Validity alone does not make the Council's conduct compliant. This separates the consequence of an act from the obligation governing it.
+
+If both rules bind personally at that point, entering breaches the restriction and abstaining breaches the entry duty. The proof checks both choices for all three routes. It also tests release upon the Minister's satisfaction and release only upon actual authorised entry. The distinction matters especially for M3, where the Minister can decline to act. Before satisfaction neither substitution reading alone removes the conditional collision.
+
+**Limits.** Specific determination provisions could displace the general bar, or s 23(3) could qualify the personal duty. Either priority reading eliminates the modelled contradiction. An authorised substitute is assumed to discharge it. The tests establish no actual proclamation, non-consenting group, expired opportunity to obtain consent or binding resolution of priority. They are conditional findings, not three unavoidable breaches.
