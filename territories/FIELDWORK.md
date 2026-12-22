@@ -41,3 +41,35 @@ The [NT Health issues paper, §6.9, pp 39–40](https://digitallibrary.health.nt
 * [Two visitor case studies](https://cvp.nt.gov.au/our-programs/mental-health/case-studies/timely-review-of-involuntary-admission) distinguish a missed Wednesday referral followed by 48 hours beyond expiry from a late s 42 examination that led to an apology. The latter is undated. The site's 72-hour description cannot establish either the applicable edition or a warning time.
 * The events examined in [A0011/2018](https://justice.nt.gov.au/__data/assets/pdf_file/0004/735403/A00112018-Jordan-Allen.pdf#page=10) and [A0066/2017](https://agd.nt.gov.au/media/docs/inquest-finding-pubications/2019/A00662017-Linden-Kunoth.pdf#page=9) involved leave. [D0160/2020](https://agd.nt.gov.au/media/docs/inquest-finding-pubications/2022/D01602020-Reginald-Roy.pdf#page=4) records voluntary status before discharge. None supplies the specified release event.
 * I searched indexed passages of visitor reports for 2011–12 through 2025–26, excluding the inaccessible 2023–24 PDF, and searched published inquests, tribunal material and judgments for s 44(4), police notice, mental disturbance, discharge and delay. No matching warning episode was established. The search cannot cover confidential clinical notes, police logs or all unreported decisions.
+
+## E1 · ACT declaration votes
+
+**The evidence narrows the question to missing names.** The 2024 report places all 27 in-person declarations in the group described as off roll and records no liaison officer challenges. Its postal section explicitly says all eight returned postal votes were admitted. Of 28 admissions from the combined group, that leaves 20 in person. Seven of the 27 lacked timely residence evidence. No individual record establishes the disputed prior-issue mark in the [original E1 example](AUTHORITIES.md#e1--independent-schedule-3-route-to-a-collision).
+
+### Six Elections ACT reports
+
+Each link leads to the report. Compare the issue and scrutiny sections. These totals exclude postal votes and count admissions before testing formality. A declaration can be issued on several grounds, so supplying proof and having a ballot admitted need separate columns.
+
+| Election | In person | Supplied proof | Admitted | Exclusions |
+|---|---:|---:|---:|---|
+| [2008](https://www.elections.act.gov.au/__data/assets/pdf_file/0007/2465170/2008-ATSIEB-Election-Report.pdf#page=5) | 34 | 31 | 31 | 3 without proof |
+| [2011](https://www.elections.act.gov.au/__data/assets/pdf_file/0004/2465149/2011-ATSIEB-Election-Report.pdf#page=5) | 13 | 13 | 13 | None |
+| [2014](https://www.elections.act.gov.au/__data/assets/pdf_file/0008/2465144/2014-ATSIEB-Election-Report.pdf#page=12) | 89 | 75 | 74 | 14 off roll without proof and one further panel rejection |
+| [2017](https://www.elections.act.gov.au/__data/assets/pdf_file/0008/2465126/2017-ATSIEB-Election-Report.pdf#page=14) | 102 | 82 | 82 | 19 off roll without proof and one further panel rejection |
+| [2021](https://www.elections.act.gov.au/__data/assets/pdf_file/0010/2467108/2021-ATSIEB-Election-Report.pdf#page=16) | 40 | 39 | 39 | One off roll without timely proof |
+| [2024](https://www.elections.act.gov.au/__data/assets/pdf_file/0008/2557367/2024-ATSIEB-Election-Report.pdf#page=16) | 27 | 20 | 20 | Seven excluded by subtraction. No challenge reported |
+| **Total** | **305** | **260** | **259** | **46** |
+
+In 2014 the 85 total admissions included 11 postal ballots. In 2017 the 89 included seven. The 2017 report says all 82 who supplied proof were admitted. A separate eligibility rejection need not be an evidence rejection. Do not infer an individual mismatch by subtracting the totals across all elections.
+
+Under the 2024 report's stated exclusion practice, all 20 admissions came from those who supplied evidence. The four margins **alone** allow anywhere from zero to seven admitted without proof. The [ElectionReturns proofs](proofs/FieldEvidence.lean) demonstrate that distinction. They make no allegation about an unidentified voter or official.
+
+### A second test for the actual off-roll group
+
+Read the [Elected Body Act register](https://www.legislation.act.gov.au/a/2008-12/) with the [Electoral Act register](https://www.legislation.act.gov.au/a/1992-71/). For the 2024 scrutiny the relevant editions are R15 and R67. In 2021 they were R15 and R61. The earlier Elected Body editions at scrutiny were R1, R3, R9 and R14 respectively. The 2017 poll and scrutiny straddled the 15 July change from R13 to R14. These are administrative counts across different elections. No inference about an earlier paper depends on applying the 2024 rules retrospectively.
+
+* Under [R15 items 1.42A and 1.43](https://www.legislation.act.gov.au/DownloadFile/a/2008-12/20200806-74782/PDF/2008-12.PDF#page=56), a name missing from the certified list differs from a disputed prior-issue mark. Evidence may be provided at issue or to the Commissioner by the third business day after closing. Distinguish actual enrolment, the s 135A(4) deeming rule, and the s 135A(5) exclusion. See also the [2024 scrutineers' guide](https://www.elections.act.gov.au/__data/assets/pdf_file/0005/2508089/Information-for-scrutineers-ATSIEB-2024.pdf#page=12).
+* For an omitted name, sch 3 cl 9 requires officer satisfaction about entitlement at roll close and a causative official error. Under [modification 1.105A](https://www.legislation.act.gov.au/DownloadFile/a/2008-12/20200806-74782/PDF/2008-12.PDF#page=82), the relevant exclusion concerns a removal **before the roll closed for the previous election**. Taking the previous election to be the preceding ATSIEB general election, the [2021 timetable](https://www.elections.act.gov.au/__data/assets/pdf_file/0010/2467108/2021-ATSIEB-Election-Report.pdf#page=8) puts that boundary at 5 pm on 21 June 2021. Mere absence from a list does not establish a qualifying statutory removal. The Lean boundary test uses comparable instants and assumes a removal before the current scrutiny.
+* Even on that narrower route, verify signature, witness, validity, the single set or selection under cl 10(2) and any required panel decision. On the literal independent reading a qualifying omitted elector without evidence can still trigger both instructions. Applying the specific exclusion to cl 10 removes that conflict in every modelled case. The election reports support an exclusion practice. They do not settle its legal priority.
+
+The available reports do not give the individual roll history or officer findings needed to put any of the seven 2024 exclusions into cl 9. No indexed decision of the Court of Disputed ATSIEB Elections resolving that combination was located. Some official ACT PDFs were only accessible in extracts. The model uses the register dates, available extracts and the project transcriptions, without claiming full historical consolidation.
