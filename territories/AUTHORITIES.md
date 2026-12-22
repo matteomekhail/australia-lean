@@ -70,6 +70,19 @@ Take the 72-hour outer limit in s 42(1). Assume no other detention power, valid 
 
 This impossibility **survives giving s 45(2) full priority** because the order branch is no longer in play. A different endpoint, earlier effective notice or a construction limiting the notice duty in an impossible case can change the result. No power to extend detention is inferred from notification. [North Australian Aboriginal Justice Agency Ltd v Northern Territory [2015] HCA 41](https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/north-australian-aboriginal-justice-agency-limited-v-northern-territory) concerns a different detention scheme and cautions against treating a maximum as automatic authority for the entire period. I found no reported decision resolving s 44(4) on these late-arising facts. This is a conditional scheduling conflict, not evidence of a particular unlawful detention.
 
+#### Could impossibility excuse non-compliance?
+
+[Van Dongen v Northern Territory of Australia [2005] NTCA 6](https://casechat.au/cases/au/van-dongen-v-northern-territory-of-australia-2), especially [14]–[16] and [25], is local appellate authority on impossibility. The court did **not** allow the maxim to excuse non-compliance in that compensation case. Whether consequences attach when compliance was impossible depends on construction, and fault in causing the inability matters. There is no holding here about the mental health provision.
+
+The second [ReleaseNotice test](proofs/AuthorityReview.lean) compares two histories with no effective notice by hour 61 and the same 72-hour outer limit.
+
+| History | Was the original relaxed window feasible? | At hour 61 | If a no-fault impossibility excuse applies |
+|---|---|---|---|
+| First possible effective notice at hour 61 due to unforeseen facts outside the practitioner's control | No | No timely future schedule | The timing shortfall may be excused. It does not become compliance. |
+| Effective notice possible from hour 59 but culpably delayed until hour 61 | Yes, on the outer-limit model alone | No timely future schedule | That excuse is unavailable. The earlier opportunity defeats a claim of inherent impossibility. |
+
+The proof shows that, with the proposed excuse and a genuinely external obstacle, an unexcused failure cannot also have been inevitable from the start. It does **not** choose whether Parliament intended that excuse or justify any delay. An earlier binding release time must replace the outer limit in the calculation. The defensible finding is an unsatisfiable timetable on explicit facts, without a demonstrated inescapable legal sanction or a licence to detain.
+
 ## P0234 · Victorian audit comments
 
 **The original pair does not establish a forced reporting deadline.** Section 56(1) allows a report. Section 58(1) confines this consultation route to s 56 reports, and s 59(1) calls for transmission as soon as practicable **after completion**. This does not fix when an unfinished draft must be completed. It does not authorise suppressing a completed report or evading an existing obligation.
