@@ -271,3 +271,70 @@ theorem panelEffect :
     scheduled {marked with underChallenge := true, favourableMember := true} = true ∧
     scheduled {marked with enrolled := false, officialError := true} = true := by decide
 end Audit.DeclarationPaper
+
+namespace Audit.ExaminationAccess
+-- P1927. One public portion in one Supreme Court proceeding. Assume
+-- an examinee's timely, fee-compliant application. Whether the request
+-- can be met with a written record is a separate question of scope.
+structure Request where
+  scheduleApplies : Bool
+  dispensed : Bool
+  recordFiled : Bool
+  recordCanAnswer : Bool
+  transcriptFiled : Bool
+  coveredBy74A : Bool
+  party : Bool
+  goodReasonAccepted : Bool
+  section597Record : Bool
+  inspectionTermsMet : Bool
+
+def inspection (r : Request) := r.section597Record && r.inspectionTermsMet
+def recordOption (r : Request) := r.recordFiled && r.recordCanAnswer
+def transcriptGate (r : Request) :=
+  r.coveredBy74A && !r.party && !r.goodReasonAccepted
+
+-- Only the r 11.9 duty is tested against s 74A(6). No conclusion
+-- about a separate application for a certified copy under s 74A(5).
+def transcript (r : Request) (statuteControls : Bool) : Decision :=
+  let need := r.scheduleApplies && !r.dispensed && r.transcriptFiled && !recordOption r
+  ⟨need && !(statuteControls && transcriptGate r), transcriptGate r⟩
+
+theorem literal (r : Request) :
+    (¬ ∃ supply, compliant (transcript r false) supply = true) ↔
+    r.scheduleApplies = true ∧ r.dispensed = false ∧ r.transcriptFiled = true ∧
+    recordOption r = false ∧ r.coveredBy74A = true ∧ r.party = false ∧
+    r.goodReasonAccepted = false := by
+  rw [← criterion]
+  simp [conflict, transcript, transcriptGate, and_assoc]
+
+theorem actPriority (r : Request) :
+    conflict (transcript r true) = false := by
+  cases b : transcriptGate r <;> simp [conflict, transcript, b]
+
+theorem effectiveOrder (r : Request) (p : Bool) (d : r.dispensed = true) :
+    conflict (transcript r p) = false := by simp [conflict, transcript, d]
+
+theorem alternativeCopy (r : Request) (p : Bool) (a : r.recordFiled = true)
+    (b : r.recordCanAnswer = true) :
+    conflict (transcript r p) = false := by
+  simp [conflict, transcript, recordOption, a, b]
+
+def narrowRequest : Request where
+  scheduleApplies := true
+  dispensed := false
+  recordFiled := true
+  recordCanAnswer := false
+  transcriptFiled := true
+  coveredBy74A := true
+  party := false
+  goodReasonAccepted := false
+  section597Record := true
+  inspectionTermsMet := true
+
+theorem differentRemedies :
+    inspection narrowRequest = true ∧
+    conflict (transcript narrowRequest false) = true ∧
+    transcript narrowRequest true = ⟨false,true⟩ ∧
+    transcript {narrowRequest with goodReasonAccepted := true} true = ⟨true,false⟩ := by
+  decide
+end Audit.ExaminationAccess
