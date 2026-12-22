@@ -319,3 +319,100 @@ theorem extendedWindow (p : Priority) (early late : Form → Prop)
   rw [annualBoundary] at *
   exact fun f h => blockedLate f (more f h)
 end Audit.AnnualLetters
+
+namespace Audit.NTClinicalReview
+open FieldEvidence PoliceWarning
+
+-- Two distinct records, CVP 2010–11, printed p 36. These are partial
+-- observations. Example completions are logical tests only.
+structure Assessment where
+  threatsOnWard : Bool
+  promptDischargeRecommended : Bool
+  release : History
+
+def wardRecord (a : Assessment) :=
+  a.threatsOnWard = true ∧ a.promptDischargeRecommended = true
+
+-- Even granting a s 44 release and strict enforcement, the scope of the
+-- recorded risk opinion matters. Ward behaviour alone cannot establish it.
+theorem wardRiskIsInsufficient :
+    ¬ established wardRecord (fun a => impossible a.release) := by
+  apply alternative (x := ⟨true,true,⟨.reviewRelease,false,true,61,72⟩⟩)
+  · exact ⟨rfl,rfl⟩
+  · simp [impossible, triggered]
+
+structure Seclusion where
+  duration : Nat   -- seconds in seclusion
+  first : Nat      -- earliest effective police notice from admission
+  last : Nat       -- last permitted release from admission
+
+def secondRecord (s : Seclusion) : Prop := s.duration = 60 * 3600 + 5 * 60
+
+-- Even if the unreported admission clock had a 72-hour cap, the
+-- reported duration does not identify the first notice opportunity.
+theorem clocksIndependent :
+    ¬ established (fun s => secondRecord s ∧ s.last = 72 * 3600)
+      (fun s => ¬ secondsWindow 12 s.first s.last) := by
+  apply alternative (x := ⟨216300,216000,259200⟩)
+  · exact ⟨rfl,rfl⟩
+  · intro h
+    exact h ((secondsBoundary _ _ _).mpr (by decide))
+
+theorem wrongClockWouldFail :
+    ¬ secondsWindow 12 216300 259200 := by rw [secondsBoundary]; decide
+
+-- Current ss 15, 42 and 44. Restrict to actual practitioner findings,
+-- no qualifying illness, complex impairment or community route, and
+-- no competing authority. 'extended' is an existing valid s 42(2)
+-- period. The initial two-practitioner test is not waived by a review.
+-- Keep admission and continuation findings separate, even when identical.
+structure Findings where
+  extended : Bool
+  conductWithin48 : Bool  -- whole s 15(b) test
+  otherAdmissionCriteria : Bool  -- s 15(c)–(e)
+  continuationCriteria : Bool  -- s 42(2)(a)–(c)
+  possibleHarmToOther : Bool
+
+def disturbance (f : Findings) := f.conductWithin48 && f.otherAdmissionCriteria
+def continueDuty (f : Findings) :=
+  if f.extended then f.continuationCriteria else disturbance f
+
+-- A positive duty here means release, a negative duty means continued
+-- detention for this same decision. Compare independent application of
+-- s 44(2)(d) with reading it subject to the specific continuation rule.
+def decision (f : Findings) (continuationControls : Bool) : Decision :=
+  ⟨!disturbance f && !(continuationControls && continueDuty f), continueDuty f⟩
+
+def warn (f : Findings) (priority : Bool) :=
+  (decision f priority).required && f.possibleHarmToOther
+
+theorem literalOverlap (f : Findings) :
+    conflict (decision f false) = true ↔
+    f.extended = true ∧ disturbance f = false ∧ f.continuationCriteria = true := by
+  cases hx : f.extended <;> cases hd : disturbance f <;>
+    simp [decision, conflict, continueDuty, hx, hd]
+
+theorem specificContinuation (f : Findings) :
+    conflict (decision f true) = false := by
+  cases hc : continueDuty f <;> simp [decision, conflict, hc]
+
+theorem noWarningOnContinuation (f : Findings) (c : continueDuty f = true) :
+    warn f true = false := by simp [warn, decision, c]
+
+-- If the s 15(b) conduct has dropped out of the lookback period,
+-- the result can differ even with identical findings on the other
+-- criteria. No assumption that a missed examination extends authority.
+theorem conductAgedOut :
+    let later : Findings := ⟨true,false,true,true,true⟩
+    conflict (decision later false) = true ∧
+    decision later true = ⟨false,true⟩ ∧ warn later true = false := by decide
+
+-- Even a strict priority rule does not remove a genuine release case.
+-- A possible risk does not entail the separate consent and necessity tests.
+theorem independentWarning :
+    let initial : Findings := ⟨false,false,false,false,true⟩
+    decision initial true = ⟨true,false⟩ ∧ warn initial true = true ∧
+    ¬ ReleaseNotice.schedule 61 72 := by
+  simp only [ReleaseNotice.exactWindow]
+  decide
+end Audit.NTClinicalReview
