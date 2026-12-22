@@ -82,3 +82,92 @@ theorem exceptionPrevails (a : Assessment) (f : Field) (g : Ground)
 theorem fieldAlone (a : Assessment) (f : Field) (h : ∀ g, a.proved f g = false) :
     prohibited a f = a.primaFacie f := by simp [prohibited,h]
 end Audit.VicEquality
+
+namespace Audit.ACTDual
+-- P0347. A different question from ACTBallot. Import only the mechanics
+-- of s 135(4). Can the *independent* s 135(1) issue conditions also hold?
+-- Fix an in-person election claim, no indication of prior voting, one
+-- completed declaration, correct certification and no competing envelope.
+structure Facts where
+  challengeElected : Bool       -- valid s 133A challenge and s 133B election
+  missing : Bool                -- certified list lacks the claimant's name
+  markedButDisputed : Bool      -- a prior issue is marked but voting denied
+  memberAccepts : Bool          -- any favourable s 134A(5) determination
+  evidenceAtIssue : Bool
+  evidenceByDeadline : Bool     -- given to commissioner in time
+  enrolled : Bool
+  entitledAtClose : Bool
+  omittedByOfficialError : Bool
+
+def independent (f : Facts) := f.missing || f.markedButDisputed
+def evidence (f : Facts) := f.evidenceAtIssue || f.evidenceByDeadline
+
+-- A partial check of schedule 3 cls 7–10, not a definition of admission.
+-- Section 135A(4) expressly deems enrolment on the commissioner route.
+def rollCheck (f : Facts) :=
+  f.enrolled || f.evidenceByDeadline || (f.entitledAtClose && f.omittedByOfficialError)
+
+inductive Status where | both | challengeOnly | listOnly
+inductive Priority where | cumulative | evidenceControls | challengeControls
+
+-- Restrict to a challenged claim for which s 133B has been elected.
+-- Where both issue grounds exist, vary the legal attribution of that paper.
+def admission (f : Facts) (s : Status) (p : Priority) : Decision :=
+  let accept := f.challengeElected && f.memberAccepts &&
+    (match s with | .listOnly => !independent f | _ => true)
+  let reject := independent f && !evidence f &&
+    (match s with | .challengeOnly => !f.challengeElected | _ => true)
+  match p with
+  | .cumulative => ⟨accept, reject⟩
+  | .evidenceControls => ⟨accept && !reject, reject⟩
+  | .challengeControls => ⟨accept, reject && !accept⟩
+
+theorem boundary (f : Facts) :
+    (¬ ∃ acceptPaper, compliant (admission f .both .cumulative) acceptPaper = true) ↔
+    f.challengeElected = true ∧ f.memberAccepts = true ∧
+    (f.missing = true ∨ f.markedButDisputed = true) ∧
+    f.evidenceAtIssue = false ∧ f.evidenceByDeadline = false := by
+  rw [← criterion]
+  simp [admission, independent, evidence, conflict, and_assoc]
+
+theorem exclusive (f : Facts) :
+    conflict (admission f .challengeOnly .cumulative) = false ∧
+    conflict (admission f .listOnly .cumulative) = false := by
+  cases c : f.challengeElected <;> cases l : independent f <;>
+    simp [conflict, admission, c, l]
+
+theorem priority (a b : Bool) :
+    conflict ⟨a && !b, b⟩ = false ∧ conflict ⟨a, b && !a⟩ = false := by
+  cases a <;> cases b <;> decide
+
+theorem eitherLimit (f : Facts) (s : Status) :
+    conflict (admission f s .evidenceControls) = false ∧
+    conflict (admission f s .challengeControls) = false := by
+  unfold admission
+  exact priority _ _
+
+-- After the evidence window closes, suppose the panel has accepted
+-- the challenge claimant. The roll omission satisfies modified cl 9.
+def omitted : Facts where
+  challengeElected := true
+  missing := true
+  markedButDisputed := false
+  memberAccepts := true
+  evidenceAtIssue := false
+  evidenceByDeadline := false
+  enrolled := false
+  entitledAtClose := true
+  omittedByOfficialError := true
+
+theorem distinctChecks :
+    rollCheck omitted = true ∧
+    conflict (admission omitted .both .cumulative) = true := by decide
+
+theorem priorityChangesOutcome :
+    admission omitted .both .evidenceControls = ⟨false,true⟩ ∧
+    admission omitted .both .challengeControls = ⟨true,false⟩ := by decide
+
+theorem timelyEvidence (f : Facts) (s : Status) (h : evidence f = true) :
+    conflict (admission f s .cumulative) = false := by simp [conflict, admission, h]
+
+end Audit.ACTDual
