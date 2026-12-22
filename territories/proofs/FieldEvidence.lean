@@ -142,3 +142,101 @@ theorem shorterNoticeMayStillFail :
   simp only [secondsBoundary]
   decide
 end Audit.PoliceWarning
+
+namespace Audit.ElectionReturns
+open DeclarationPaper FieldEvidence
+
+-- In-person declarations only. One row per Elections ACT report.
+structure Return where
+  year : Nat
+  issued : Nat
+  supplied : Nat
+  rejected : Nat
+  deriving DecidableEq
+
+def elections : List Return :=
+  [⟨2008,34,31,3⟩, ⟨2011,13,13,0⟩, ⟨2014,89,75,15⟩,
+   ⟨2017,102,82,20⟩, ⟨2021,40,39,1⟩, ⟨2024,27,20,7⟩]
+
+theorem allSix :
+    (elections.map Return.issued).sum = 305 ∧
+    (elections.map Return.rejected).sum = 46 ∧
+    (elections.map Return.supplied).sum = 260 ∧
+    elections.all (fun e => e.supplied ≤ e.issued && e.rejected ≤ e.issued) = true :=
+  by decide
+
+theorem postalSeparation (inPerson : Nat) (admitted : inPerson + 8 = 28) :
+    inPerson = 20 ∧ 27 - inPerson = 7 := by omega
+
+-- Explicit individual reasons matter. The net difference in 2014
+-- includes the additional panel rejection. In 2017 it is one of 20.
+theorem additionalGround :
+    89 - 75 = 14 ∧ 89 - (14 + 1) = 74 ∧
+    102 - (19 + 1) = 82 ∧ 82 + 7 = 89 := by decide
+
+-- A cross-tabulation, to test inference from the 2024 margins ALONE.
+-- These cells are unknown. Do not infer noncompliance from one filling.
+structure Cells where
+  withIn : Nat
+  withOut : Nat
+  withoutIn : Nat
+  withoutOut : Nat
+
+def totals (x : Cells) : Prop :=
+  x.withIn + x.withOut = 20 ∧ x.withoutIn + x.withoutOut = 7 ∧
+  x.withIn + x.withoutIn = 20 ∧ x.withOut + x.withoutOut = 7
+
+theorem exactRange (n : Nat) :
+    (∃ x, totals x ∧ x.withoutIn = n) ↔ n ≤ 7 := by
+  constructor
+  · rintro ⟨x, ⟨_, b, _⟩, rfl⟩
+    omega
+  · intro le
+    refine ⟨⟨20-n,n,n,7-n⟩, ?_, rfl⟩
+    unfold totals
+    dsimp
+    omega
+
+theorem noInferenceFromTotals :
+    ¬ established totals (fun x => 0 < x.withoutIn) := by
+  apply alternative (x := ⟨20,0,0,7⟩)
+  · unfold totals
+    decide
+  · decide
+
+theorem reportedPractice (x : Cells) (r : totals x)
+    (evidenceRequired : x.withoutIn = 0) :
+    x.withIn = 20 ∧ x.withOut = 0 ∧ x.withoutOut = 7 := by
+  unfold totals at r
+  omega
+
+-- Modified sch 3 cl 9 and item 1.105A. Assume the officer is satisfied
+-- about entitlement at close and the signature, witness and single set.
+-- The roll omission must be caused by a qualifying removal. The exclusion
+-- concerns a removal BEFORE the previous election's roll closure.
+structure Omission where
+  causedByRemovalUnderAct : Bool
+  removed : Nat
+  previousClose : Nat
+
+def missing (o : Omission) : Facts :=
+  { marked with
+    enrolled := false
+    officialError := o.causedByRemovalUnderAct && decide (o.previousClose ≤ o.removed) }
+
+theorem residualRoute (o : Omission) :
+    conflict (rules (missing o) false false) = true ↔
+      o.causedByRemovalUnderAct = true ∧ o.previousClose ≤ o.removed := by
+  simp [missing, marked, conflict, rules, scheduled, prelim, roll, barred]
+
+theorem priorCloseBoundary (day : Nat) :
+    conflict (rules (missing ⟨true,day,day+1⟩) false false) = false ∧
+    conflict (rules (missing ⟨true,day,day⟩) false false) = true := by
+  simp [missing, marked, conflict, rules, scheduled, prelim, roll, barred]
+
+-- Both are compatible with an off-roll description alone. Neither
+-- supplies a conflict under the specific-evidence-priority reading.
+theorem evidenceControlsOmissions (o : Omission) (panel : Bool) :
+    conflict (rules (missing o) panel true) = false :=
+  evidencePriority _ _
+end Audit.ElectionReturns
