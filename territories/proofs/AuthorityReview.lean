@@ -192,3 +192,82 @@ theorem conditionalInclusion (a : Form → Prop) (p : Priority) :
     exact ⟨some x, hx⟩
   · exact ⟨none, h⟩
 end Audit.VictorianReports
+
+namespace Audit.DeclarationPaper
+-- P0347 and E1. Applied ACT Electoral Act. A single completed in-person
+-- declaration, received on time, no competing envelope and no indication
+-- of having already voted. Examine at the end of the evidence window.
+-- Keep sorting sealed papers distinct from admitting the actual ballot.
+structure Facts where
+  underChallenge : Bool
+  underListRule : Bool
+  favourableMember : Bool
+  correctSignature : Bool
+  witnessAccepted : Bool
+  enrolled : Bool
+  entitledAtClose : Bool
+  officialError : Bool
+  evidenceAtIssue : Bool
+  evidenceToCommissionerInTime : Bool
+
+def prelim (f : Facts) :=
+  f.correctSignature && f.witnessAccepted && (!f.underChallenge || f.favourableMember)
+
+def roll (f : Facts) :=
+  f.enrolled || (f.underListRule && f.evidenceToCommissionerInTime) ||
+    (f.entitledAtClose && f.officialError)
+
+def scheduled (f : Facts) := prelim f && roll f
+def barred (f : Facts) :=
+  f.underListRule && !f.evidenceAtIssue && !f.evidenceToCommissionerInTime
+
+-- A panel ruling may clear the challenge only, rather than itself
+-- conclusively admitting the ballot. Test both views, independently of
+-- whether the specific residence bar limits the schedule 3 instruction.
+def rules (f : Facts) (panelFinal evidenceControls : Bool) : Decision :=
+  let positive := scheduled f || (panelFinal && f.underChallenge && f.favourableMember)
+  ⟨positive && !(evidenceControls && barred f), barred f⟩
+
+theorem scheduleOnly (f : Facts) :
+    (¬ ∃ enter, compliant (rules f false false) enter = true) ↔
+    scheduled f = true ∧ f.underListRule = true ∧
+    f.evidenceAtIssue = false ∧ f.evidenceToCommissionerInTime = false := by
+  rw [← criterion]
+  simp [rules, conflict, barred, and_assoc]
+
+theorem evidencePriority (f : Facts) (p : Bool) :
+    conflict (rules f p true) = false := by
+  cases h : barred f <;> simp [conflict, rules, h]
+
+theorem separateRoute (f : Facts) (p q : Bool) (h : f.underListRule = false) :
+    conflict (rules f p q) = false := by simp [conflict, rules, barred, h]
+
+-- E1. Erroneous prior-issue mark disputed by an actually enrolled elector.
+-- No favourable challenge decision or cl 9 official omission is necessary.
+def marked : Facts where
+  underChallenge := false
+  underListRule := true
+  favourableMember := false
+  correctSignature := true
+  witnessAccepted := true
+  enrolled := true
+  entitledAtClose := true
+  officialError := false
+  evidenceAtIssue := false
+  evidenceToCommissionerInTime := false
+
+theorem noDualStatusNeeded (p : Bool) :
+    rules marked p false = ⟨true,true⟩ ∧
+    rules marked p true = ⟨false,true⟩ := by cases p <;> decide
+
+theorem evidenceRestores :
+    rules {marked with evidenceAtIssue := true} false true = ⟨true,false⟩ ∧
+    rules {marked with enrolled := false, evidenceToCommissionerInTime := true}
+      false true = ⟨true,false⟩ := by decide
+
+-- A failed panel test is different from an independent list defect.
+theorem panelEffect :
+    scheduled {marked with underChallenge := true} = false ∧
+    scheduled {marked with underChallenge := true, favourableMember := true} = true ∧
+    scheduled {marked with enrolled := false, officialError := true} = true := by decide
+end Audit.DeclarationPaper
