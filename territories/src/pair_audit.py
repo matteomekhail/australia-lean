@@ -10,9 +10,8 @@ def check():
     expected = {
         f"P{n:04d}": (r["id"], r["positive"], r["prohibition"])
         for n, r in enumerate(pairs, 1)
-        if r["test"] in {"2", "3", "4"}
     }
-    assert len(reviewed) == len(expected) == 2024
+    assert len(reviewed) == len(expected) == 2458
     assert list(expected) == [r["pair"] for r in reviewed]
     for r in reviewed:
         key = r["pair"]
@@ -21,8 +20,16 @@ def check():
         assert r["positive_rule"] != r["limiting_rule"], key
         assert (
             r["result"]
-            in "scope remedy office permission procedure priority compatible exception polarity timing unresolved signal".split()
+            in "scope remedy office permission procedure priority compatible exception polarity timing unresolved signal reference".split()
         )
+    # The caution list is pinned by ID, not by the number of matches.
+    for result, ids in {
+        "unresolved": {27, 31, 32, 234, 347, 1927},
+        "signal": {298, 334, 2341, 2397},
+        "reference": {28},
+    }.items():
+        assert {int(r["pair"][1:]) for r in reviewed if r["result"] == result} == ids
+    assert Counter(r["test"] for r in pairs) == {"1": 434, "3": 1699, "4": 325}
     print(
         "Individual pair assessments",
         len(reviewed),

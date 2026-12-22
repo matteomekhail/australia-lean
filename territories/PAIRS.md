@@ -4,6 +4,14 @@
 
 P0001 is the first data row of the source register. Each assessment identifies both passages, the relevant action, the limitation on it and the reason for the result. A reference ends in the extracted line number following `@`. The same rule can occur in many pairs. For a repeated comparison the two descriptions identify the particular rules and the shared rationale states the test applied to them.
 
+## Results after exceptions and priority
+
+The 434 within-document duty pairs, 1,699 cross-document comparisons and 325 permission pairs account for all 2,458 rows. **No pair was established to force a breach after applying the available exceptions and priority rules.** Six remain unresolved (P0027, P0031, P0032, P0234, P0347 and P1927). Four need facts about simultaneous signals (P0298, P0334, P2341 and P2397). P0028 is a cross-reference issue. These are different from a confirmed contradiction. The earlier conditional examples are stress tests and should be read alongside these findings.
+
+The unit of review is the extracted pair. The assessment uses shared descriptions of recurring provisions and joins them with the reason for the comparison. It tests whether the same actor must and must not perform the same act on the same facts within the available time. For a permission, it also tests whether the permission can coexist with the limit on exercising it. Where scope or priority turns on construction, the register records the reading used. These are interpretive judgments, not 2,458 independent legal opinions. Editions vary and some ACT texts are transcriptions. Additional legislation, case law or facts may change an assessment.
+
+The [register check](src/pair_audit.py) verifies coverage, order, coordinates and the caution lists. Lean checks selected consequences under the stated assumptions. Neither check proves that a legal interpretation is binding or that the search was exhaustive beyond this register.
+
 ## Orders
 
 G382, G458, G666 and G745 contain 556 cross-document pairs. For each pair compare the statutory or procedural power, remedy and the scope of its conditions. All 556 have separate remedies. For example, a Victorian serious drug offender declaration can affect confiscation. It does not require an order substituting property. Neither a generic reference to a court nor the possibility of the same litigants makes those orders identical.
@@ -41,3 +49,25 @@ The final 325 comparisons (P2134–P2458) start from possible permissions. A per
 * P2341 and P2397 compare r 152(4) with (2) in [Victoria](https://www.legislation.vic.gov.au/in-force/statutory-rules/road-safety-road-rules-2017/027) and the [ACT](https://www.legislation.act.gov.au/sl/2017-43/). Distinguish the dictionary entries for an individual overhead signal and the equipment capable of displaying multiple signals. No single indication in the model both permits and bars passing. Combining indications on one structure changes the result only with a concurrent qualifying display. No simultaneous display or legal basis for aggregation is established. These tests do not model the separate rule on leaving a lane or give driving guidance.
 * P2437 tests [Nature Conservation Act 2014](https://www.legislation.act.gov.au/a/2014-59/) s 182. After six months the Minister may proceed without referral. A return from the committee triggers a duty and releases the prohibition at the same time.
 * P2446 turns on whether the Minister gave a certificate within 14 days. The historical s 79 publication issue in the [earlier analysis](FOLLOWUP.md) involves another clause. It is outside this pair.
+
+## Within-document duties
+
+[AfterExceptions.lean](proofs/AfterExceptions.lean) checks the repeat-inquiry, building, consultation, community treatment and report examples below.
+
+### Remaining questions
+
+* P0027 · [NT Environment Protection Act 2019](https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12380#page=87), ss 101–102. Distinguish deciding within 60 business days from issuing the document. If the approval expires or is revoked after the decision but before issue, does the issue duty survive? The text supplies no separate deadline establishing the overlap.
+* P0031–P0032 · [NT Mental Health and Related Services Act 1998](https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11997), ss 16(c), 38(2), 44(2) and 45(2). Give the agreement requirement full effect. Assume no other admission, continued detention or special route, including under s 44(2A)–(2B). With a practically deliverable plan but no necessary agency agreement or, for a prisoner, no corrections agreement, an order is blocked. If the criteria still hold, the fallback release clause may also be unavailable. Lean characterises the resulting gap among those branches. If capability itself requires the agreements, the gap disappears. No authority to detain follows from the model.
+* P0234 · [Victorian Audit Act 1994](https://www.legislation.vic.gov.au/in-force/acts/audit-act-1994), ss 58(4), 65(1). One unsafe comment does not settle the question. Include every lawful version, including an agreed summary, and test whether any avoids the protected material. Even if all fail, the inclusion duty would have to remain unconditional when the report is due. Applying the content restriction to the inclusion duty avoids the collision.
+* P0347 · [ACT Aboriginal and Torres Strait Islander Elected Body Act 2008](https://www.legislation.act.gov.au/a/2008-12/), ss 133B, 134A, 135 and 135A. Importing the procedure in s 135(4) leaves open whether the residence-evidence rule for votes under s 135 extends to the successfully reviewed challenge ballot. If it does, that specific restriction may still limit admission.
+* P1927 is discussed under the cross-document comparisons.
+
+### Timing and express priority
+
+**P0174** · [Victorian Marine and Coastal Act 2018](https://www.legislation.vic.gov.au/in-force/acts/marine-and-coastal-act-2018/002), ss 31, 33–35. The [6 March 2020 Gazette](https://www.gazette.vic.gov.au/gazette/Gazettes2020/GG2020S110.pdf) puts the making of the policy no later than March 2020. The ordinary 12-month window thus ended by March 2021. The [29 July 2021 draft launch](https://www.premier.vic.gov.au/marine-and-coastal-strategy-launched-feedback) came later. If that consultation was necessary to make the first strategy, even zero further delay cannot meet the ordinary deadline. The actual process calls for at least 28 days for submissions, agreement and consideration. See also the [20 May 2022 notice](https://www.gazette.vic.gov.au/gazette/Gazettes2022/GG2022S248.pdf). Neither Gazette date is assumed to be the exact making date. This evidence does not show that agreement was withheld or rule out a prior process, extension or excuse. A possible missed deadline does not establish contradictory statutes or invalidity.
+
+**P0188** · [Statewide Treaty Act 2025](https://www.legislation.vic.gov.au/in-force/acts/statewide-treaty-act-2025/002), ss 104–106. The ministerial exception is in s 105(3), correcting the previous group note. Section 106(1)(b) preserves the Act's limits. Absent agreement, a live referral can wait until the 12-month restriction ends, assuming no intervening inquiry or separate deadline.
+
+**P0241** · [Education and Care Services National Law](https://www.legislation.vic.gov.au/in-force/acts/education-and-care-services-national-law-act-2010), ss 49A and 340. The earlier permit rule overrides the missing-holder ground. It does not excuse failure to follow plans or remove other safety grounds.
+
+Other readings worth checking in the register include P0028 (the NT Information Act referral cross-reference), P0298 and P0334 (opposing mandatory directions would need simultaneous applicable signs), P0315–P0316 and P0326 (appearance versus service on an additional recipient), P0363 and P0368 (separate ACT third-party safeguards) and P0411 (the express six-month limit on continuous deputy service). A problem in a citation, a vacancy or a hypothetical display does not by itself require a person to perform and refrain from the same act.
