@@ -48,3 +48,10 @@ P2333	WaitingPeriods	model
 P2341	Lane	model
 P2397	Lane	model
 P2437	Plan	model
+P0027	StrategicApproval	model
+P0031	InterimOrder	model
+P0032	InterimOrder	model
+P0032	ReleaseNotice	additional comparison
+P0412	LandCouncil.Approval	additional comparison
+P0413	LandCouncil.Approval	additional comparison
+P0414	LandCouncil.Approval	additional comparison
