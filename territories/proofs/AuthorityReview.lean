@@ -116,6 +116,59 @@ theorem noExtraAuthority (first endOfAuthority : Nat)
     ¬ ∃ release, first + 12 ≤ release ∧ release ≤ endOfAuthority := by
   rintro ⟨_,a,b⟩
   omega
+
+-- Van Dongen [2005] NTCA 6 distinguishes an external obstacle
+-- from a failure attributable to the person bound to act. Use two
+-- clocks so a missed opportunity is not disguised as impossibility.
+structure History where
+  firstPossible : Nat
+  firstStillAvailable : Nat
+  cap : Nat
+  noPriorNotice : Bool
+  beyondControl : Bool
+  ordered : firstPossible ≤ firstStillAvailable
+  beforeCap : firstStillAvailable ≤ cap
+
+def noTimeLeft (h : History) : Prop :=
+  h.noPriorNotice = true ∧ ¬ schedule h.firstStillAvailable h.cap
+
+def excuseHypothesis (h : History) : Prop :=
+  h.beyondControl = true ∧ ¬ schedule h.firstPossible h.cap
+
+-- This is a test of a possible excuse, not statutory authority to
+-- continue detention and not a deeming of timely notice.
+def unexcused (h : History) (recognised : Bool) : Prop :=
+  noTimeLeft h ∧ ¬ (recognised = true ∧ excuseHypothesis h)
+
+theorem distinctHistories (h : History) :
+    unexcused h true ↔ h.noPriorNotice = true ∧ h.cap < h.firstStillAvailable + 12 ∧
+      (h.beyondControl = false ∨ h.firstPossible + 12 ≤ h.cap) := by
+  unfold unexcused noTimeLeft excuseHypothesis
+  simp only [exactWindow]
+  cases b : h.beyondControl <;> simp [and_assoc]
+
+theorem initiallyImpossible (h : History)
+    (external : h.beyondControl = true) (late : h.cap < h.firstPossible + 12) :
+    ¬ unexcused h true := by
+  rw [distinctHistories]
+  simp [external, late]
+
+def unforeseen : History := ⟨61,61,72,true,true,by decide,by decide⟩
+def delayed : History := ⟨59,61,72,true,false,by decide,by decide⟩
+
+theorem sameClockDifferentHistory :
+    noTimeLeft unforeseen ∧ noTimeLeft delayed ∧
+    unexcused unforeseen false ∧ ¬ unexcused unforeseen true ∧
+    unexcused delayed true ∧ schedule delayed.firstPossible delayed.cap := by
+  simp [unexcused, noTimeLeft, excuseHypothesis, exactWindow, unforeseen, delayed]
+
+-- If the proposed excuse is accepted and the obstacle is beyond the
+-- actor's control, no case can be both initially impossible and unexcused.
+theorem noAbsoluteWitness (h : History) (out : h.beyondControl = true)
+    (breach : unexcused h true) : schedule h.firstPossible h.cap := by
+  rw [distinctHistories] at breach
+  rw [exactWindow]
+  exact breach.2.2.resolve_left (by simp [out])
 end Audit.ReleaseNotice
 
 namespace Audit.VictorianReports
