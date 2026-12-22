@@ -17,4 +17,5 @@ lean proofs/CrossDocuments.lean
 lean proofs/Permissions.lean
 lean proofs/Procedure.lean
 lean proofs/PairScope.lean
+lean proofs/PairPriority.lean
 lean --run proofs/Scan.lean
