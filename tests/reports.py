@@ -80,16 +80,28 @@ def territories(page):
     page.click("#openQuestions")
     assert page.text_content("#count") == "1–6 of 6"
     assert page.locator("#body b").all_text_contents() == [
-        "P0027", "P0031", "P0032", "P0234", "P0347", "P1927"
+        "P0027",
+        "P0031",
+        "P0032",
+        "P0234",
+        "P0347",
+        "P1927",
     ]
     page.fill("#search", "P0031")
     assert page.text_content("#count") == "1–1 of 1"
     pair = page.text_content("#body")
     assert "s 38(2)(c)" in pair and "s 45(2)" in pair and "capable plan" in pair
-    assert page.locator("#body a").count() == 2
+    assert page.locator("#body td:nth-child(2) a").count() == 2
+    assert page.locator("#body a[href*='AfterExceptions.lean#L']").count() == 1
+    assert "Audit.CommunityOptions" in pair
+    page.fill("#search", "ACTDual")
+    assert page.text_content("#count") == "1–1 of 1"
+    assert "P0347" in page.text_content("#body")
     for width in (375, 1280):
         page.set_viewport_size({"width": width, "height": 850})
-        assert page.locator(".scroller").evaluate("el => el.scrollWidth <= el.clientWidth")
+        assert page.locator(".scroller").evaluate(
+            "el => el.scrollWidth <= el.clientWidth"
+        )
     page.fill("#search", "")
     page.select_option("#result", "signal")
     assert page.text_content("#count") == "1–4 of 4"

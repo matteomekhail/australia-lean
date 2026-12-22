@@ -1,0 +1,50 @@
+pair	model	relation
+P0027	NTNotice	model
+P0028	NTReferral	model
+P0031	CommunityOptions	model
+P0031	NTCommunity	model
+P0032	CommunityOptions	model
+P0032	NTCommunity	model
+P0174	CoastalDates	model
+P0174	VicStrategy	model
+P0188	RepeatInquiry	model
+P0234	AgreedForms	model
+P0234	VicAudit	model
+P0241	Premises	model
+P0279	VicChild	referenced duty
+P0281	VicRail	model
+P0289	VicAdvice	model
+P0298	SignEffect	model
+P0298	TurnSigns	model
+P0334	SignEffect	model
+P0334	TurnSigns	model
+P0347	ACTBallot	model
+P0347	ACTDual	model
+P0363	ACTExclusion	model
+P0368	ACTExclusion	model
+P0412	LandCouncil	additional comparison
+P0413	LandCouncil	additional comparison
+P0414	LandCouncil	additional comparison
+P1804	PermitPriority	model
+P1804	VicPermit	model
+P1805	PermitPriority	model
+P1805	VicPermit	model
+P1927	Examination	model
+P2133	NIDogs	model
+P2320	WaitingPeriods	model
+P2321	WaitingPeriods	model
+P2322	WaitingPeriods	model
+P2323	WaitingPeriods	model
+P2324	WaitingPeriods	model
+P2325	WaitingPeriods	model
+P2326	WaitingPeriods	model
+P2327	WaitingPeriods	model
+P2328	WaitingPeriods	model
+P2329	WaitingPeriods	model
+P2330	WaitingPeriods	model
+P2331	WaitingPeriods	model
+P2332	WaitingPeriods	model
+P2333	WaitingPeriods	model
+P2341	Lane	model
+P2397	Lane	model
+P2437	Plan	model
