@@ -22,6 +22,19 @@ a:focus-visible, button:focus-visible, summary:focus-visible {outline:3px solid 
 #body details p{padding-bottom:8px}
 #body td{overflow-wrap:anywhere}
 #body .reason{max-width:650px}
+.compared{border-bottom:1px dotted #adbcb0;padding-bottom:9px;margin-bottom:9px}
+.pair-view td:first-child{min-width:75px}
+.pair-view td:nth-child(2){width:43%}
+.pair-view td a{font-size:13px}
+@media(max-width:700px){
+.pair-view table,.pair-view tbody,.pair-view tr,.pair-view td{display:block;width:100%!important}
+.pair-view thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.pair-view tr{border-top:2px solid #16463f;padding:14px 0}
+.pair-view td{border:0;padding:6px 0}
+.pair-view td:first-child br{display:none}
+.pair-view td:first-child{display:flex;gap:10px;color:#915136;white-space:pre}
+.pair-view td:last-child{background:#ebe6da;padding:12px;margin-top:8px}
+}
 </style></head>
 <body>
 <header><div><b>Australia in Lean 4</b><nav><a href="#cases">Cases</a><a href="#areas">Jurisdictions</a><a href="#register">Register</a><a href="#method">Method</a></nav></div></header>
@@ -29,19 +42,19 @@ a:focus-visible, button:focus-visible, summary:focus-visible {outline:3px solid 
 <section id="intro">
 <span class="tag">Legislative audit &nbsp; / &nbsp; 21 December 2026</span>
 <h1>Victoria and ten territories</h1>
-<p class="lead">When can the same decision be both required and forbidden? Reviewing 599 further groups brought the total to 16 conditional cases. Start with the coastal strategy deadline, or <a href="#register">inspect the 2,458 additional pairs</a>.</p>
+<p class="lead">The review of <a id="openPairs" href="#register">2,458 pairs</a> found no established unavoidable breach after exceptions and priority rules. <a id="openQuestions" href="#register">Six pairs remain unresolved</a> and four depend on facts about traffic signals.</p>
 <div class="stats">
 <div><span class="number">2,914</span>source files</div>
 <div><span class="number">290,786</span>fragments classified</div>
 <div><span class="number">599</span>follow-up groups</div>
-<div><span class="number">16</span>conditional conflicts</div>
+<div><span class="number">2,458</span>pairs assessed</div>
 </div>
 <p class="note">Lean checks the consequences of explicit assumptions. Whether a court would accept those assumptions remains open. This snapshot is a research tool and does not provide legal advice.</p>
 </section>
 <section id="cases">
 <span class="tag">01 &nbsp; Case studies</span>
 <h2>Where the rules overlap</h2>
-<p>The first ten cases come from the follow-up. The original six follow. Open a case to compare interpretations and inspect the source and proof.</p>
+<p>These 16 scenarios show where a conflict can arise under stated assumptions. The first ten come from the follow-up. The original six follow. Use the register for the later assessment of each follow-up pair.</p>
 <div class="bar" id="filters" aria-label="Filter cases"></div>
 <div id="cards"></div>
 <article id="deadline">
@@ -96,10 +109,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible {outline:3px solid 
 <section id="register">
 <span class="tag">04 &nbsp; Register</span>
 <h2>Follow the evidence</h2>
-<p>Start with the 599 follow-up readings. Filter by finding or enter a group ID such as G556. In the pairs view, each link identifies a source and a one-based line of extracted text. Line numbers can differ from printed page numbers.</p>
+<p>Search groups by ID, such as G556, or select the pairs view to look up a pair such as P0031. Each assessment gives the two rules and explains how they interact. Line numbers refer to the extracted text. <a href="https://github.com/matteomekhail/australia-lean/blob/main/territories/PAIRS.md">Read the pair analysis and sources</a>.</p>
 <div class="bar" id="modes" aria-label="Choose records"></div>
 <div class="bar"><input type="search" id="search" placeholder="Search records…" aria-label="Search records">
 <select id="finding" aria-label="Finding"><option value="">All findings</option></select>
+<select id="result" hidden aria-label="Pair assessment"><option value="">All assessments</option></select>
 <select id="place" aria-label="Jurisdiction"><option value="">All jurisdictions</option></select></div>
 <div class="scroller"><table><thead id="head"></thead><tbody id="body"></tbody></table></div>
 <div class="line"><button id="previous">Previous</button><small id="count" aria-live="polite"></small><button id="next">Next</button></div>
@@ -113,7 +127,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {outline:3px solid 
 <p>Tests 0 and 1 compare duties and prohibitions within a file, yielding 49 narrow and 270 broad groups. Tests 2 and 3 repeat the comparison within an area, yielding 62 and 380 groups. Test 4 found 221 narrow permission and prohibition groups within files.</p></article>
 <article class="box"><h3>What remains open</h3>
 <p>The initial 100 reviews and 283 groups repeating previously seen pairs left 599 groups. We classified all 599 and traced 2,458 additional pairs. Ten groups yielded new conditional cases. One raised a cross-reference issue. G894 concerns the reach of a power. G969 leads to a separate historical publication question. <a href="https://github.com/matteomekhail/australia-lean/blob/main/territories/FOLLOWUP.md">Read the assumptions and limits</a>.</p>
-<p>Lean recomputes the groups and checks 139 theorems in the models. Omitted conditions, legal definitions, dates and precedence can change the outcome. The scan can miss a conflict entirely.</p></article>
+<p>Lean recomputes the groups and checks 177 theorems in the models. The pair review reuses reasons for recurring comparisons. It also traces <a href="https://github.com/matteomekhail/australia-lean/blob/main/territories/PAIRS.md#additional-land-council-comparisons">three additional Land Council scenarios</a> outside the 2,458. Omitted conditions, legal definitions, dates and precedence can change the outcome. The scan can miss a conflict entirely.</p></article>
 </div>
 <p class="note">The ACT sample uses <a href="https://trueread.com.au/law/">Trueread</a> transcriptions. <a href="https://www.legislation.act.gov.au/sl/2026-1">SL2026-1</a> and <a href="https://legislation.act.gov.au/sl/2026-6/">SL2026-6</a> appear only in the index. Federal titles are a selection. The study does not reconstruct every law picked up from another jurisdiction.</p>
 </section>
@@ -224,9 +238,8 @@ const candidates = groups.map(group => {
     return {...group, area:records[0].area, title:records.map(doc => doc.title).join(' · ')};
 });
 const followup = candidates.filter(row => row.finding);
-const byGroup = new Map(followup.map(row => [row.id,row]));
 const additionalPairs = pairs.map(pair => ({
-    ...pair, finding:byGroup.get(pair.id).finding,
+    ...pair,
     title:[pair.positive,pair.prohibition].map(ref => sources.get(ref.split('@')[0]).title).join(' · '),
     subjects:[topics[pair.positive],topics[pair.prohibition]].filter(Boolean).join(' · ')
 }));
@@ -237,19 +250,42 @@ const findingLabels = {
 };
 for (const [key,name] of Object.entries(findingLabels)) get('finding').add(new Option(name,key));
 
-function sourceCell(ref) {
-    return references(ref) + (topics[ref] ? '<p>' + escapeText(topics[ref]) + '</p>' : '');
+const results = {
+    unresolved:'Unresolved',signal:'Signal facts needed',reference:'Cross-reference',
+    priority:'Priority',exception:'Exception',timing:'Timing',scope:'Scope',
+    remedy:'Separate remedies',office:'Different roles',permission:'Permission',
+    procedure:'Procedure',compatible:'Compatible duties',polarity:'Direction of rule'
+};
+for (const [key,name] of Object.entries(results)) {
+    const total = additionalPairs.filter(row => row.result === key).length;
+    get('result').add(new Option(name + ' (' + format(total) + ')',key));
+}
+function sourceCell(ref, rule) {
+    const [key,line] = ref.split('@');
+    const doc = sources.get(key);
+    const version = doc.date ? ' · ' + doc.date : '';
+    const source = doc.file.startsWith('https://www.legislation.gov.au/') ? doc.file : doc.source;
+    const description = rule.includes(doc.title) ? rule : doc.title + ' · ' + rule;
+    return '<div>' + escapeText(description) + '</div>' +
+        link(source, 'Line ' + line + version) +
+        (topics[ref] && !rule.includes(topics[ref]) ? '<p>' + escapeText(topics[ref]) + '</p>' : '');
 }
 const headings = [
     ['Group','Lead document','Reading and reasons'],
     ['Area','Title and source','Version and fragments'],
     ['Group','Test and status','Matching references'],
     ['Group','Documents','Finding and reason'],
-    ['Group','Duty or permission','Prohibition']
+    ['Pair','Rules compared','Assessment after exceptions']
 ];
 function cells(row) {
     const label = escapeText(row.id) + '<br>' + escapeText(row.area);
-    if (mode === 4) return [label, sourceCell(row.positive), sourceCell(row.prohibition)];
+    if (mode === 4) return [
+        '<b>' + escapeText(row.pair) + '</b><br>' + escapeText(row.id) + ' · ' + escapeText(row.area),
+        '<div class="compared">' + sourceCell(row.positive,row.positive_rule) +
+        '</div>' + sourceCell(row.prohibition,row.limiting_rule),
+        '<span class="label">' + escapeText(results[row.result]) + '</span><p class="reason">' +
+        escapeText(row.reasoning) + '</p>'
+    ];
     if (mode === 3) return [label,
         '<details><summary>' + escapeText(row.title.split(' · ')[0]) + '</summary>' +
         [...new Set((row.positive_refs + ' | ' + row.negative_refs).split(' | ').map(ref => ref.split('@')[0]))]
@@ -276,10 +312,13 @@ function render(reset = true) {
     if (reset) page = 0;
     const query = get('search').value.trim().toLowerCase();
     const place = get('place').value;
-    get('finding').hidden = mode < 3;
-    const finding = mode < 3 ? '' : get('finding').value;
+    get('finding').hidden = mode !== 3;
+    get('result').hidden = mode !== 4;
+    get('register').classList.toggle('pair-view', mode === 4);
+    const finding = mode === 3 ? get('finding').value : '';
+    const assessment = mode === 4 ? get('result').value : '';
     const matches = [reviews,documents,candidates,followup,additionalPairs][mode].filter(row =>
-        (!finding || row.finding === finding) &&
+        (!finding || row.finding === finding) && (!assessment || row.result === assessment) &&
         (!place || place === row.area) && (!query || Object.values(row).join(' ').toLowerCase().includes(query)));
     const start = page * pageSize;
     const end = Math.min(matches.length,start + pageSize);
@@ -297,14 +336,20 @@ buttons('modes', ['599 follow-up readings','2,458 pairs','100 initial reviews','
     mode = modes[index];
     render();
 });
-get('body').onclick = event => {
-    const button = event.target.closest('[data-pairs]');
-    if (!button) return;
-    get('search').value = button.dataset.pairs;
+function showPairs(group = '', result = '') {
+    get('search').value = group;
+    get('result').value = result;
+    get('place').value = '';
     get('modes').children[1].click();
     get('register').scrollIntoView();
+}
+get('openPairs').onclick = () => showPairs();
+get('openQuestions').onclick = () => showPairs('', 'unresolved');
+get('body').onclick = event => {
+    const button = event.target.closest('[data-pairs]');
+    if (button) showPairs(button.dataset.pairs);
 };
-get('finding').onchange = () => render();
+get('result').onchange = get('finding').onchange = () => render();
 get('previous').onclick = () => {page--; render(false);};
 get('next').onclick = () => {page++; render(false);};
 get('search').oninput = get('place').onchange = () => render();

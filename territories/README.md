@@ -1,10 +1,12 @@
 # Victoria and ten Australian territories
 
-**21 December 2026** · [Interactive report](Report.html) · [Follow-up findings and proofs](FOLLOWUP.md) · [599 group readings](data/readings.tsv) · [2,458 pairs](results/followup_pairs.tsv)
+**21 December 2026** · [Interactive report](Report.html) · [Follow-up findings and proofs](FOLLOWUP.md) · [599 group readings](data/readings.tsv) · [2,458 pair assessments](results/pair_audit.tsv)
+
+**[Results after exceptions and priority](PAIRS.md)** · None of the 2,458 pairs establishes an unavoidable contradiction. Six require further interpretation, four depend on facts about signals and one raises a cross-reference issue. Three additional Land Council comparisons are separate from these counts.
 
 The original [six scenarios](results/cases.csv) and [ten additional scenarios](data/followup_cases.tsv) give 16 conditional conflicts. The [100 initial reviews](results/review.csv) and [original priorities](results/priorities.csv) preserve the first pass.
 
-Download the HTML file to explore the evidence offline. Select a jurisdiction, open a case or search by group ID. The links to external sources need internet access.
+Download the HTML file to explore the evidence offline. Select a jurisdiction, open a case or search by group ID. In the pairs view, search a pair ID such as P0031 or filter by assessment. The links to external sources need internet access.
 
 ## Six initial questions for legal review
 
@@ -36,8 +38,13 @@ Run `sh verify.sh` here with Lean 4.35.0 and Python 3.10 or later. The checks re
 | [CrossDocuments](proofs/CrossDocuments.lean) | Checks building permits, dog registration and a court-specific restriction |
 | [Permissions](proofs/Permissions.lean) | Separates power from obligation and tests historical publication rules |
 | [Procedure](proofs/Procedure.lean) | Tests procedural timing and the scope of orders |
+| [PairScope](proofs/PairScope.lean) | Tests common targets and exceptions for orders |
+| [PairPriority](proofs/PairPriority.lean) | Checks the authority to issue building permits and release examination transcripts |
+| [PairPowers](proofs/PairPowers.lean) | Tests overhead signals, two insurance waiting periods and ACT referrals |
+| [AfterExceptions](proofs/AfterExceptions.lean) | Checks consultation dates, repeat inquiries, transitional permits, alternative outcomes and protected content |
+| [LandCouncil](proofs/LandCouncil.lean) | Tests three determination routes, group consent, priority and ministerial substitution |
 
-The eight original and follow-up model files contain 139 theorems. See also the [individual pair assessments](PAIRS.md). The scanner checks completeness relative to supplied keys and tests. Extracting those keys and interpreting legal language are separate tasks.
+The 13 model files contain 177 theorems, including 38 added in the [individual pair review](PAIRS.md). The scanner checks completeness relative to supplied keys and tests. Extracting those keys and interpreting legal language are separate tasks.
 
 ## Snapshot coverage
 
@@ -71,7 +78,7 @@ The 100 reviews cover all 49 groups in test 0, all 23 multi-file groups in test 
 
 The 599 groups selected for follow-up include 211 with additional internal pairs, 175 with additional cross-document pairs and 213 concerning permission and prohibition. [Screening](results/screening.csv) covers 2,458 additional pairs. It looks for priority, exceptions, timing and conditions one line either side of each reference, or two before and three after in PDFs. Categories overlap. Brief notes on 86 unmarked pairs in 39 groups apply only to those pairs.
 
-The [second review](FOLLOWUP.md) records a reason for each of the 599 groups. The pair register tracks the supporting coordinates. The review assesses the shared issue in each group and examines individual provisions for selected candidates. It does not adjudicate every pair separately.
+The [second review](FOLLOWUP.md) records a reason for each of the 599 groups. The [third review](PAIRS.md) maps each [source pair](results/followup_pairs.tsv) to an [individual assessment](results/pair_audit.tsv). Recurring rules and comparisons share descriptions and reasoning. The checks verify the mapping and selected formal consequences. Legal interpretation remains a separate step.
 
 ## Optional source rebuild
 

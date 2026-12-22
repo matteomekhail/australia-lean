@@ -2,7 +2,9 @@
 
 This project searches Australian legislation for duties that may conflict. It uses Python to identify passages for review and Lean 4 to check what follows from specific interpretations of those passages.
 
-**Two federal and 16 state or territory scenarios** have a conflict under stated assumptions. Each has a possible interpretation or factual limit that could avoid it. The proofs establish properties of the models. They do not establish that a court would find a contradiction.
+**[Individual review of 2,458 pairs](territories/PAIRS.md)** found no established unavoidable breach after accounting for exceptions and priority. Six questions remain unresolved, four require facts about simultaneous signals and one concerns a cross-reference. [Search the report offline](territories/Report.html) or [inspect the register](territories/results/pair_audit.tsv).
+
+Following one group beyond the register led to [three additional Land Council comparisons](territories/PAIRS.md#additional-land-council-comparisons). The [Lean model](territories/proofs/LandCouncil.lean) tests how consent, ministerial substitution and legal priority affect a duty to enter an agreement. The proofs establish consequences of specified interpretations. They do not establish that a court would find a contradiction.
 
 | Study | Scope | Results |
 |---|---|---|

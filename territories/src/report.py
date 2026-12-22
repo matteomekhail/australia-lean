@@ -171,6 +171,12 @@ topics = {
     row["reference"]: row["topic"] for row in rows("data/order_references.tsv", "\t")
 }
 pairs = rows("results/followup_pairs.tsv", "\t")
+assessments = rows("results/pair_audit.tsv", "\t")
+for i, (pair, assessment) in enumerate(zip(pairs, assessments, strict=True), 1):
+    assert assessment["pair"] == f"P{i:04d}" and assessment["group"] == pair["id"]
+    assert all(assessment[k] == pair[k] for k in ("positive", "prohibition"))
+    for k in ("pair", "positive_rule", "limiting_rule", "result", "reasoning"):
+        pair[k] = assessment[k]
 groups = rows("results/candidates.csv")
 modules = {}
 for path in (root / "proofs").glob("*.lean"):
