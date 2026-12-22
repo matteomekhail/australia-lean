@@ -35,14 +35,28 @@ a:focus-visible, button:focus-visible, summary:focus-visible {outline:3px solid 
 .pair-view td:first-child{display:flex;gap:10px;color:#915136;white-space:pre}
 .pair-view td:last-child{background:#ebe6da;padding:12px;margin-top:8px}
 }
+#warningClock{padding:clamp(18px,3vw,36px);background:#133e38;color:#fffef9;border-radius:5px;margin:24px 0}
+#warningClock .label,#warningClock .tag{color:#ffcb94}
+#warningClock .field{padding:12px 0 0}
+#warningClock input{accent-color:#ffcb94}
+#warningClock label{display:block;margin:6px 0}
+#warningClock p{margin:8px 0}
+#warningClock output{font-size:21px}
+#warningClock .meter{height:9px;background:#ffcb94;position:relative;margin:14px 0 20px;border-radius:4px}
+.meter:before{content:"";position:absolute;height:100%;width:83.33333%;background:#95d4bf;border-radius:4px 0 0 4px}
+#timeMark{position:absolute;width:3px;height:19px;top:-5px;background:#fff}
+#authorityRows .links a{overflow-wrap:anywhere;max-width:100%}
+#authorityRows .chip{min-width:60px}
+#authorityRows summary{font-size:18px}
+#authorityRows .field p{margin:0}
 </style></head>
 <body>
-<header><div><b>Australia in Lean 4</b><nav><a href="#cases">Cases</a><a href="#areas">Jurisdictions</a><a href="#register">Register</a><a href="#method">Method</a></nav></div></header>
+<header><div><b>Australia in Lean 4</b><nav><a href="#authorities">Latest review</a><a href="#cases">Cases</a><a href="#areas">Jurisdictions</a><a href="#register">Register</a><a href="#method">Method</a></nav></div></header>
 <main>
 <section id="intro">
-<span class="tag">Legislative audit &nbsp; / &nbsp; 21 December 2026</span>
+<span class="tag">Legislative audit &nbsp; / &nbsp; Updated 22 December 2026</span>
 <h1>Victoria and ten territories</h1>
-<p class="lead">The review of <a id="openPairs" href="#register">2,458 pairs</a> found no established unavoidable breach after exceptions and priority rules. <a id="openQuestions" href="#register">Six pairs remain unresolved</a> and four depend on facts about traffic signals.</p>
+<p class="lead">The <a href="#authorities">latest review</a> found no unavoidable breach established in the six open pairs or three Land Council cases. One related release rule leaves too little time for notice under specific conditions. Explore the <a id="openQuestions" href="#register">six original questions</a> or <a id="openPairs" href="#register">all 2,458 pairs</a>.</p>
 <div class="stats">
 <div><span class="number">2,914</span>source files</div>
 <div><span class="number">290,786</span>fragments classified</div>
@@ -50,6 +64,26 @@ a:focus-visible, button:focus-visible, summary:focus-visible {outline:3px solid 
 <div><span class="number">2,458</span>pairs assessed</div>
 </div>
 <p class="note">Lean checks the consequences of explicit assumptions. Whether a court would accept those assumptions remains open. This snapshot is a research tool and does not provide legal advice.</p>
+</section>
+<section id="authorities">
+<span class="tag">Legislation and judgments &nbsp; / &nbsp; 22 December 2026</span>
+<h2>What survives closer review?</h2>
+<p>These assessments revisit the provisions, priority rules and evidence. The linked judgments address particular points or analogous situations. None decides the exact collision as modelled. <a href="https://github.com/matteomekhail/australia-lean/blob/main/territories/AUTHORITIES.md">Read the full legal analysis and source limits</a>.</p>
+<div class="bar" id="reviewModes" aria-label="Choose authority comparisons"></div>
+<div id="authorityRows"></div>
+<article id="warningClock">
+<span class="tag">NT · T1 &nbsp; / &nbsp; Section 44(4)</span>
+<h3>Can 12 hours of notice still fit?</h3>
+<p>Assume a release requiring police notification, a 72-hour outer limit and no prior notice or other authority. An earlier release duty can shorten the available time. The example gives no authority to detain.</p>
+<div class="field"><div>
+<label for="firstHour">Earliest possible notice at hour <b id="firstValue"></b></label>
+<input id="firstHour" type="range" min="0" max="72" value="61">
+<label for="waitHours">Hours of avoidable delay &nbsp; <b id="waitValue"></b></label>
+<input id="waitHours" type="range" min="0" max="72" value="0">
+<div class="meter" aria-hidden="true"><span id="timeMark"></span></div>
+<label><input type="checkbox" id="allowExcuse"> Assume an excuse for unavoidable impossibility</label>
+</div><output id="noticeResult" for="firstHour waitHours allowExcuse" aria-live="polite"></output></div>
+</article>
 </section>
 <section id="cases">
 <span class="tag">01 &nbsp; Case studies</span>
@@ -135,7 +169,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {outline:3px solid 
 <footer><p><a href="https://github.com/matteomekhail/australia-lean/tree/main/territories">English source code</a> · <a href="https://github.com/matteomekhail/australia-lean/blob/main/territories/proofs/Conflicts.lean">Lean proofs</a> · <a href="https://github.com/matteomekhail/australia-lean/blob/main/NOTICE.md">Source credits</a></p>
 <p>ACT legislation © Australian Capital Territory, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Sourced from the Federal Register of Legislation at 21 December 2026. For the latest information on Australian Government law please go to the <a href="https://www.legislation.gov.au/">Federal Register of Legislation</a>.</p></footer>
 <script>
-const [areas, cases, reviews, documents, groups, pairs, topics] = /*DATA*/;
+const [areas, cases, reviews, documents, groups, pairs, topics, authorities] = /*DATA*/;
 const get = id => document.getElementById(id);
 const format = number => number.toLocaleString('en-AU');
 const escapeText = text => String(text).replaceAll('&','&amp;').replaceAll('<','&lt;')
@@ -165,6 +199,49 @@ const fields = [
     ['Alternative reading', 'alternative_reading'], ['What to verify', 'limitation']
 ];
 const proofLink = name => 'https://github.com/matteomekhail/australia-lean/blob/main/territories/proofs/' + name;
+function authorityList(tab) {
+    const rows = authorities.filter(item => item.id.startsWith('P') ? tab === 0 :
+        item.id.startsWith('M') ? tab === 1 : tab === 2);
+    get('authorityRows').innerHTML = rows.map(item =>
+        '<details><summary><span class="chip">' + escapeText(item.id) +
+        '</span><div><small>' + escapeText(item.area) + '</small><br>' +
+        escapeText(item.question) + '</div></summary><div class="field"><p><span class="label">Assessment</span>' +
+        escapeText(item.assessment) + '</p><p><span class="label">Limits</span>' + escapeText(item.limitation) +
+        '</p></div><div class="links">' + link(item.source, 'Legislation') +
+        link(item.judgment,item.authority) + link(proofLink(item.proof),'Audit.' + item.model) +
+        '</div></details>'
+    ).join('');
+}
+buttons('reviewModes', ['Six original pairs', 'Three Council cases', 'Three related findings'], authorityList);
+authorityList(0);
+
+function showNotice() {
+    const first = Number(get('firstHour').value);
+    const wait = get('waitHours');
+    wait.max = 72 - first;
+    const delay = Number(wait.value);
+    const earliest = first + delay + 12;
+    get('firstValue').textContent = first;
+    get('waitValue').textContent = delay;
+    get('timeMark').style.left = (100 * (first + delay) / 72) + '%';
+    const timing = 'The notice period would end at hour ' + earliest + '. ';
+    let finding;
+    if (earliest <= 72) {
+        finding = 'It fits the outer limit. An earlier release requirement can still matter.';
+    } else if (first <= 60) {
+        finding = 'The window was missed. Timely notice was originally possible.';
+    } else {
+        finding = 'No schedule fits, even without delay. ';
+        if (delay) finding += 'The effect of the added delay on any excuse is left open.';
+        else finding += get('allowExcuse').checked ?
+            'On this assumption the shortfall is excused, but the timing is still impossible.' :
+            'Whether the law excuses this shortfall remains open.';
+    }
+    get('noticeResult').textContent = timing + finding;
+}
+for (const name of ['firstHour', 'waitHours', 'allowExcuse']) get(name).oninput = showNotice;
+showNotice();
+
 function caseLinks(item) {
     const records = item.sources || [[item.source,item.file]];
     return records.map(([source,file],index) => {

@@ -1,6 +1,8 @@
 # Victoria and ten Australian territories
 
-**21 December 2026** · [Interactive report](Report.html) · [Follow-up findings and proofs](FOLLOWUP.md) · [599 group readings](data/readings.tsv) · [2,458 pair assessments](results/pair_audit.tsv)
+**Corpus snapshot · 21 December 2026** · [Interactive report](Report.html) · [Follow-up findings and proofs](FOLLOWUP.md) · [599 group readings](data/readings.tsv) · [2,458 pair assessments](results/pair_audit.tsv)
+
+**[Later review · 22 December 2026](AUTHORITIES.md)** covers all six open pairs and three additional Land Council questions. The [comparison table](data/authority_review.tsv) also identifies three related tests outside the original list. Forty new theorems examine the effect of statutes and judgments under stated assumptions. Use the report’s notice controls to compare an unavoidable time shortfall with a missed opportunity.
 
 **[Results after exceptions and priority](PAIRS.md)** · None of the 2,458 pairs establishes an unavoidable contradiction. Six require further interpretation, four depend on facts about signals and one raises a cross-reference issue. Three additional Land Council comparisons are separate from these counts.
 
