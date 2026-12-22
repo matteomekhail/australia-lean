@@ -135,3 +135,88 @@ theorem savedYetNoncompliant :
     proxyRequired f = false := by decide
 
 end Audit.LandCouncil
+
+namespace Audit.LandCouncil.Approval
+-- Follow-up to M1–M3. These are contracts relating to Aboriginal land.
+-- Amount is a single covered payment or receipt in Australian dollars.
+structure Contract where
+  amount : Nat
+  higherPrescribed : Nat
+  satisfiedAsToEarlierSteps : Bool
+  approved : Bool
+
+def over (c : Contract) := decide (max 5000000 c.higherPrescribed < c.amount)
+def withheld (c : Contract) := over c && !c.approved
+def lawfulApproval (c : Contract) : Prop :=
+  c.approved = true → c.satisfiedAsToEarlierSteps = true
+
+-- Approval of the contract is distinct from consent to grant the interest
+-- and from the Minister's satisfaction as to refusal or unwillingness.
+theorem mandatoryWithholding (c : Contract) (v : over c = true)
+    (u : c.satisfiedAsToEarlierSteps = false) (l : lawfulApproval c) :
+    withheld c = true := by
+  cases a : c.approved
+  · simp [withheld, v, a]
+  · have t := l a
+    simp [u] at t
+
+theorem strictThreshold :
+    over ⟨5000000,0,false,false⟩ = false ∧
+    over ⟨5000001,0,false,false⟩ = true ∧
+    over ⟨5000001,6000000,false,false⟩ = false := by decide
+
+-- Accept the strongest case for displacing a new owner consent veto at
+-- implementation. Retain independent consultation and understanding.
+def continuingBar (f : Facts) :=
+  f.trustLandInArea &&
+    ((f.ownersExist && !f.understands) || !f.communitiesHeard)
+
+def implementation (f : Facts) (s : Switch) (c : Contract) : Decision :=
+  ⟨personal f s, continuingBar f || withheld c⟩
+
+theorem residual (f : Facts) (s : Switch) (c : Contract)
+    (h : continuingBar f = false) :
+    (¬ ∃ act, compliant (implementation f s c) act = true) ↔
+    personal f s = true ∧ over c = true ∧ c.approved = false := by
+  rw [← criterion]
+  simp [implementation, conflict, h, withheld]
+
+-- This witness leaves the Minister unsatisfied about steps leading to the
+-- contract. A missing new consent at entry does not entail this fact.
+def large : Contract := ⟨5000001,0,false,false⟩
+theorem threeRoutes (r : Route) (s : Switch) :
+    lawfulApproval large ∧
+    (¬ ∃ act, compliant (implementation (exampleFacts r) s large) act = true) ∧
+    conflict (implementation (exampleFacts r) s {large with amount := 5000000}) = false := by
+  rw [← criterion]
+  unfold lawfulApproval
+  cases r <;> cases s <;> decide
+
+-- Alternative construction: only lawful entry is required. Even here a
+-- condition of grant can remain unsatisfied without inconsistent duties.
+def subjectToApproval (d : Decision) : Decision := ⟨d.required && !d.forbidden, d.forbidden⟩
+theorem noPersonalConflict (d : Decision) :
+    ∃ act, compliant (subjectToApproval d) act = true := by
+  cases d with
+  | mk r b =>
+    cases r <;> cases b <;> first | exact ⟨false, rfl⟩ | exact ⟨true, rfl⟩
+
+-- s 46(15) concerns the miner and an existing licence or lease.
+-- The input is the end of the applicable period, not a Council deadline.
+def cancellation (minerEntered : Bool) (now endOfPeriod : Nat) :=
+  !minerEntered && decide (endOfPeriod < now)
+
+theorem extensionMatters :
+    cancellation false 91 90 = true ∧ cancellation false 91 100 = false ∧
+    cancellation true 91 90 = false := by decide
+
+-- Assume s 77B(2) agency or authorised direction has separately been
+-- established. A right to substitute need not itself establish agency.
+def attributedBar (f : Facts) (attributed : Bool) :=
+  proxyAvailable f && f.substituted && attributed && bar f
+
+theorem attributionSeparate (r : Route) :
+    let f := { pending r with substituted := true }
+    personal f .onEntry = false ∧ attributedBar f true = true ∧
+    attributedBar f false = false := by cases r <;> decide
+end Audit.LandCouncil.Approval

@@ -200,10 +200,13 @@ for i, (pair, assessment) in enumerate(zip(pairs, assessments, strict=True), 1):
     for k in ("pair", "positive_rule", "limiting_rule", "result", "reasoning"):
         pair[k] = assessment[k]
 groups = rows("results/candidates.csv")
+theorem_count = 0
 modules = {}
 locations = {}
 for path in (root / "proofs").glob("*.lean"):
     for number, line in enumerate(path.read_text().splitlines(), 1):
+        if line.startswith("theorem "):
+            theorem_count += 1
         if line.startswith("namespace Audit."):
             model = line.removeprefix("namespace Audit.")
             assert model not in modules, model
@@ -274,4 +277,5 @@ encoded = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace
     "<", "\\u003c"
 )
 template = (root / "src/template.html").read_text()
+template = template.replace("<!--THEOREMS-->", str(theorem_count))
 (root / "Report.html").write_text(template.replace("/*DATA*/", encoded))

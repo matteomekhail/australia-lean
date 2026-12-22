@@ -1,5 +1,7 @@
 # Individual pair assessments
 
+[Later legislation and case-law analysis](AUTHORITIES.md) includes the separate approval requirement for Land Council contracts.
+
 [Review register](results/pair_audit.tsv) · [Source coordinates](results/followup_pairs.tsv) · [Versions, links and hashes](data/editions.csv)
 
 P0001 is the first data row of the source register. Each assessment identifies both passages, the relevant action, the limitation on it and the reason for the result. A reference ends in the extracted line number following `@`. The same rule can occur in many pairs. For a repeated comparison the two descriptions identify the particular rules and the shared rationale states the test applied to them.
