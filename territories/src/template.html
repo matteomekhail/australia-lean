@@ -48,15 +48,22 @@ a:focus-visible, button:focus-visible, summary:focus-visible {outline:3px solid 
 #authorityRows .links a{overflow-wrap:anywhere;max-width:100%}
 #authorityRows .chip{min-width:60px}
 #authorityRows summary{font-size:18px}
-#authorityRows .field p{margin:0}
+#authorityRows .field p,#evidenceRows .field p{margin:0}
+#evidenceRows summary{font-size:18px}
+#evidenceRows .chip{min-width:68px;text-align:center}
+#evidenceRows .links a{overflow-wrap:anywhere;max-width:100%}
+#evidenceFinding{border-left:4px solid #b36134;padding:8px 20px;margin:20px 0;background:#ebe6da}
+#evidenceFinding b{display:block;color:#173f38;margin:3px 0;font-size:19px}
+#evidenceFinding p{margin:6px 0}
+#evidenceRows small{color:#52605c}
 </style></head>
 <body>
-<header><div><b>Australia in Lean 4</b><nav><a href="#authorities">Latest review</a><a href="#cases">Cases</a><a href="#areas">Jurisdictions</a><a href="#register">Register</a><a href="#method">Method</a></nav></div></header>
+<header><div><b>Australia in Lean 4</b><nav><a href="#evidence">Evidence</a><a href="#authorities">Legal review</a><a href="#cases">Cases</a><a href="#areas">Jurisdictions</a><a href="#register">Register</a><a href="#method">Method</a></nav></div></header>
 <main>
 <section id="intro">
 <span class="tag">Legislative audit &nbsp; / &nbsp; Updated 22 December 2026</span>
 <h1>Victoria and ten territories</h1>
-<p class="lead">The <a href="#authorities">latest review</a> found no unavoidable breach established in the six open pairs or three Land Council cases. One related release rule leaves too little time for notice under specific conditions. Explore the <a id="openQuestions" href="#register">six original questions</a> or <a id="openPairs" href="#register">all 2,458 pairs</a>.</p>
+<p class="lead">No unavoidable breach was established in the <a href="#evidence">23 public records</a> reviewed. The NT warning can become impossible on a particular timetable. See the <a href="#warningClock">12-hour timing test</a>. Explore the <a id="openQuestions" href="#register">six original questions</a> or <a id="openPairs" href="#register">all 2,458 pairs</a>.</p>
 <div class="stats">
 <div><span class="number">2,914</span>source files</div>
 <div><span class="number">290,786</span>fragments classified</div>
@@ -64,6 +71,14 @@ a:focus-visible, button:focus-visible, summary:focus-visible {outline:3px solid 
 <div><span class="number">2,458</span>pairs assessed</div>
 </div>
 <p class="note">Lean checks the consequences of explicit assumptions. Whether a court would accept those assumptions remains open. This snapshot is a research tool and does not provide legal advice.</p>
+</section>
+<section id="evidence">
+<span class="tag">Public records &nbsp; / &nbsp; 22 December 2026</span>
+<h2>What do the records establish?</h2>
+<p>Compare the facts in each source with the evidence still needed to establish a conflict. Each entry links to the original record and the relevant Lean model. <a href="https://github.com/matteomekhail/australia-lean/blob/main/territories/FIELDWORK.md">Read the statutory analysis</a>.</p>
+<div id="evidenceModes" class="bar" aria-label="Choose a set of records"></div>
+<div id="evidenceFinding" aria-live="polite"></div>
+<div id="evidenceRows"></div>
 </section>
 <section id="authorities">
 <span class="tag">Legislation and judgments &nbsp; / &nbsp; 22 December 2026</span>
@@ -169,7 +184,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {outline:3px solid 
 <footer><p><a href="https://github.com/matteomekhail/australia-lean/tree/main/territories">English source code</a> · <a href="https://github.com/matteomekhail/australia-lean/blob/main/territories/proofs/Conflicts.lean">Lean proofs</a> · <a href="https://github.com/matteomekhail/australia-lean/blob/main/NOTICE.md">Source credits</a></p>
 <p>ACT legislation © Australian Capital Territory, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Sourced from the Federal Register of Legislation at 21 December 2026. For the latest information on Australian Government law please go to the <a href="https://www.legislation.gov.au/">Federal Register of Legislation</a>.</p></footer>
 <script>
-const [areas, cases, reviews, documents, groups, pairs, topics, authorities] = /*DATA*/;
+const [areas, cases, reviews, documents, groups, pairs, topics, authorities, evidence] = /*DATA*/;
 const get = id => document.getElementById(id);
 const format = number => number.toLocaleString('en-AU');
 const escapeText = text => String(text).replaceAll('&','&amp;').replaceAll('<','&lt;')
@@ -199,6 +214,33 @@ const fields = [
     ['Alternative reading', 'alternative_reading'], ['What to verify', 'limitation']
 ];
 const proofLink = name => 'https://github.com/matteomekhail/australia-lean/blob/main/territories/proofs/' + name;
+const recordSets = [
+    ['T1', 'NT · 9 episodes', 'A late review and a different warning deadline',
+        'The June 2012 review exceeded the time available under section 42 alone. None of the accounts establishes both a qualifying release and the earliest effective notice to police.'],
+    ['E1', 'ACT · 6 elections', '305 in-person declarations across six elections',
+        'Of 27 declarations in person in 2024, 20 were admitted. The seven exclusions do not establish a qualifying removal from the roll or a mistaken prior-issue mark.'],
+    ['V1', 'Victoria · 8 reports', 'Three letters dated on the statutory deadline',
+        'The 2020, 2023 and 2025 transmission letters are dated 24 November. All eight reports allow a possible schedule if delivery occurred on the request date. Actual cutoffs remain unknown.']
+];
+function evidenceList(index) {
+    const [key, , title, description] = recordSets[index];
+    const rows = evidence.filter(item => item.test === key);
+    get('evidenceFinding').innerHTML = '<b>' + escapeText(title) + '</b><p>' +
+        escapeText(description) + '</p>';
+    get('evidenceRows').innerHTML = rows.map((item, i) =>
+        '<details' + (i === 0 ? ' open' : '') + '><summary><span class="chip">' +
+        escapeText(item.id) + '</span><div>' + escapeText(item.record) +
+        '<br><small>' + escapeText(item.pinpoint) + '</small></div></summary>' +
+        '<div class="field"><p><span class="label">Recorded facts</span>' +
+        escapeText(item.observed) + '</p><p><span class="label">What remains open</span>' +
+        escapeText(item.limit) + '</p></div><div class="links">' +
+        link(item.url, 'Source record') + link(proofLink(item.proof), 'Audit.' + item.model) +
+        '</div></details>'
+    ).join('');
+}
+buttons('evidenceModes', recordSets.map(row => row[1]), evidenceList);
+evidenceList(0);
+
 function authorityList(tab) {
     const rows = authorities.filter(item => item.id.startsWith('P') ? tab === 0 :
         item.id.startsWith('M') ? tab === 1 : tab === 2);

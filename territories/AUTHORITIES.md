@@ -2,6 +2,8 @@
 
 Review date 22 December 2026. The [original pair register](PAIRS.md) preserves the historical screening decisions. This supplement tests the six open pairs and three further comparisons against the most recent texts I could identify. A register entry shows the version located, not a guarantee that all later amendments, commencements, instruments or decisions have been indexed.
 
+The [public record review](FIELDWORK.md) tests T1, E1 and V1 against 23 records and separates documented events from possible alternatives.
+
 ## Results at a glance
 
 **None of the nine original comparisons was established to require an unavoidable breach.** The [assessment table](data/authority_review.tsv) and [interactive report](Report.html) keep the six original questions, three Land Council routes and three additional tests distinct. The initial 2,458-pair register is unchanged.

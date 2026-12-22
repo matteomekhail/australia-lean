@@ -1,6 +1,6 @@
 # Victoria and ten Australian territories
 
-**[Public records and timing tests](FIELDWORK.md)** trace the NT police-warning question to dated records. A June 2012 review fell outside the section 42 detention window but within the general Tribunal review period. The record does not establish a police-warning conflict.
+**[Public records and timing tests](FIELDWORK.md)** examine nine NT episodes, six ACT elections and eight Victorian audit reports. No record establishes an unavoidable breach. A 2012 review exceeded the detention time available under NT section 42 alone, yet fell within the general Tribunal review period. [Explore the evidence](Report.html#evidence) or [check the 35 new theorems](proofs/FieldEvidence.lean).
 
 **Corpus snapshot · 21 December 2026** · [Interactive report](Report.html) · [Follow-up findings and proofs](FOLLOWUP.md) · [599 group readings](data/readings.tsv) · [2,458 pair assessments](results/pair_audit.tsv)
 
@@ -48,7 +48,7 @@ Run `sh verify.sh` here with Lean 4.35.0 and Python 3.10 or later. The checks re
 | [AfterExceptions](proofs/AfterExceptions.lean) | Checks consultation dates, repeat inquiries, transitional permits, alternative outcomes and protected content |
 | [LandCouncil](proofs/LandCouncil.lean) | Tests three determination routes, group consent, priority and ministerial substitution |
 | [AuthorityReview](proofs/AuthorityReview.lean) | Tests updated statutory conditions and release timing in the [authority review](AUTHORITIES.md) |
-| [FieldEvidence](proofs/FieldEvidence.lean) | Tests what incomplete records establish about release and review deadlines |
+| [FieldEvidence](proofs/FieldEvidence.lean) | Tests public records against release, election and audit duties |
 
 The 15 model files contain 267 theorems, including 53 added in the [individual pair review](PAIRS.md). The scanner checks completeness relative to supplied keys and tests. Extracting those keys and interpreting legal language are separate tasks.
 

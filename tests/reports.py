@@ -43,6 +43,24 @@ def national(page):
 def territories(page):
     open_report(page, "territories")
     assert page.locator("#regions details").count() == 11
+    for index, (prefix, count, finding) in enumerate(
+        [("NT", 9, "2012"), ("ACT", 6, "305"), ("VIC", 8, "24 November")]
+    ):
+        page.locator("#evidenceModes button").nth(index).click()
+        assert finding in page.text_content("#evidenceFinding")
+        assert page.locator("#evidenceRows .chip").all_text_contents() == [
+            f"{prefix}{i:02d}" for i in range(1, count + 1)
+        ]
+        for card in page.locator("#evidenceRows details").all():
+            if card.get_attribute("open") is None:
+                card.locator("summary").click()
+            assert card.locator("a[href^='https://']").count() == 2
+            assert card.locator("a[href*='FieldEvidence.lean#L']").count() == 1
+            assert card.locator(".field p").count() == 2
+        for width in (375, 1280):
+            page.set_viewport_size({"width": width, "height": 850})
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    page.locator("#evidenceModes button").first.click()
     for index, expected in enumerate(
         (
             ["P0027", "P0031", "P0032", "P0234", "P0347", "P1927"],
@@ -72,6 +90,33 @@ def territories(page):
         page.set_checked("#allowExcuse", excuse)
         reply = page.text_content("#noticeResult")
         assert f"hour {first + delay + 12}." in reply and finding in reply, reply
+    # Compare every slider combination against the exact 12-hour window.
+    # Run in the page to avoid thousands of browser round trips.
+    checks = page.evaluate(
+        """() => {
+            let count = 0;
+            for (let first = 0; first <= 72; first++) {
+                get('firstHour').value = first;
+                showNotice();
+                for (let wait = 0; wait <= 72 - first; wait++) {
+                    for (const excuse of [false, true]) {
+                        get('waitHours').value = wait;
+                        get('allowExcuse').checked = excuse;
+                        showNotice();
+                        const reply = get('noticeResult').textContent;
+                        const expected = first+wait <= 60 ? 'It fits' :
+                            first <= 60 ? 'was missed' : wait ? 'left open' :
+                            excuse ? 'is excused' : 'remains open';
+                        if (!reply.includes('hour ' + (first+wait+12) + '.') ||
+                            !reply.includes(expected)) throw Error(reply);
+                        count++;
+                    }
+                }
+            }
+            return count;
+        }"""
+    )
+    assert checks == 5402
     page.locator("#reviewModes button").first.click()
     for index, count in enumerate((16, 8, 4, 2, 2)):
         page.locator("#filters button").nth(index).click()
