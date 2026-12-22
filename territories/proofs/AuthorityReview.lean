@@ -117,3 +117,78 @@ theorem noExtraAuthority (first endOfAuthority : Nat)
   rintro ⟨_,a,b⟩
   omega
 end Audit.ReleaseNotice
+
+namespace Audit.VictorianReports
+-- P0234 and V1. A form can be the full comments or any summary.
+-- At a fixed endpoint quantify over every form that could be agreed
+-- in time, including a new redaction or replacement. No assumption that
+-- disclosing information also authorises a prohibited finding or opinion.
+structure Form where
+  agreed : Bool
+  prejudicial : Bool
+  prohibitedFinding : Bool
+  acquiredInOffice : Bool
+  relevant : Bool
+  publicInterest : Bool
+
+inductive Priority where | findingsControl | disclosureOverridesInformation
+
+def permitted (x : Form) (p : Priority) : Bool :=
+  let exceptional := match p with
+    | .findingsControl => false
+    | .disclosureOverridesInformation => x.acquiredInOffice && x.relevant && x.publicInterest
+  x.agreed && !x.prohibitedFinding && (!x.prejudicial || exceptional)
+
+inductive Route where | discretionary56 | annual57
+
+def due (r : Route) (completed : Bool) :=
+  match r with
+  | .discretionary56 => completed -- assume practicable transmission is now due
+  | .annual57 => true             -- at the statutory deadline
+
+-- Existential choice of a permitted, agreed form. The last disjunct
+-- allows postponing a report that is not mandatory at this endpoint.
+def feasible (r : Route) (completed timely : Bool) (p : Priority)
+    (available : Form → Prop) : Prop :=
+  due r completed = false ∨ timely = false ∨
+    ∃ x, available x ∧ permitted x p = true
+
+theorem uncommitted (t : Bool) (p : Priority) (a : Form → Prop) :
+    feasible .discretionary56 false t p a := Or.inl rfl
+
+theorem annualBoundary (c : Bool) (p : Priority) (a : Form → Prop) :
+    ¬ feasible .annual57 c true p a ↔ ∀ x, a x → permitted x p = false := by
+  simp [feasible, due]
+
+theorem noAgreement (c : Bool) (p : Priority) (a : Form → Prop)
+    (h : ∀ x, a x → x.agreed = false) :
+    ¬ feasible .annual57 c true p a := by
+  rw [annualBoundary]
+  intro x hx
+  simp [permitted, h x hx]
+
+theorem disclosureLimit :
+    let x : Form := ⟨true,true,false,true,true,true⟩
+    permitted x .findingsControl = false ∧
+    permitted x .disclosureOverridesInformation = true ∧
+    permitted { x with prohibitedFinding := true } .disclosureOverridesInformation = false := by
+  decide
+
+theorem neutralSummary (p : Priority) (a : Form → Prop)
+    (h : a ⟨true,false,false,false,false,false⟩) :
+    feasible .annual57 false true p a := by
+  exact Or.inr (Or.inr ⟨_, h, rfl⟩)
+
+-- Competing construction: inclusion is conditional on being able to
+-- agree a lawful form. Timely comments alone then do not force a breach.
+def acceptable (a : Form → Prop) (p : Priority) : Option Form → Prop
+  | none => ¬ ∃ x, a x ∧ permitted x p = true
+  | some x => a x ∧ permitted x p = true
+
+theorem conditionalInclusion (a : Form → Prop) (p : Priority) :
+    ∃ choice, acceptable a p choice := by
+  by_cases h : ∃ x, a x ∧ permitted x p = true
+  · obtain ⟨x, hx⟩ := h
+    exact ⟨some x, hx⟩
+  · exact ⟨none, h⟩
+end Audit.VictorianReports
