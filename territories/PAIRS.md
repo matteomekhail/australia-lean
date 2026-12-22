@@ -14,7 +14,7 @@ The unit of review is the extracted pair. The assessment uses shared description
 
 The [register check](src/pair_audit.py) verifies coverage, order, coordinates and the caution lists. Independently, the [Lean scanner](proofs/Scan.lean) uses the indexed fragments and group keys to rebuild all 2,458 ordered pairs. It excludes positions already checked together in the initial 100 reviews, uses the original match order to assign a group, then removes each pair exactly once as its assessment is read. It rejects missing, repeated, misassigned and unknown pairs. This is an executable data check.
 
-[Selected links to Lean models](data/pair_models.tsv) connect 40 pairs to 49 model references, including every unresolved, signal and cross-reference entry. The [offline report](Report.html) links to the relevant namespaces. A referenced duty can require looking beyond a matched note. An additional comparison tests another provision reached from the pair. The theorems check consequences under stated assumptions. Neither the data checks nor the theorems establish a binding legal interpretation or exhaust all possible interactions outside this register.
+[Selected links to Lean models](data/pair_models.tsv) connect 40 pairs to the relevant models, including every unresolved, signal and cross-reference entry. The [offline report](Report.html) links to the relevant namespaces. A referenced duty can require looking beyond a matched note. An additional comparison tests another provision reached from the pair. The theorems check consequences under stated assumptions. Neither the data checks nor the theorems establish a binding legal interpretation or exhaust all possible interactions outside this register.
 
 ## Orders
 

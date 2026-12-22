@@ -21,4 +21,5 @@ lean proofs/PairPriority.lean
 lean proofs/PairPowers.lean
 lean proofs/AfterExceptions.lean
 lean proofs/LandCouncil.lean
+lean proofs/AuthorityReview.lean
 lean --run proofs/Scan.lean

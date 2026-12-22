@@ -1,0 +1,119 @@
+import Conflicts
+
+namespace Audit.StrategicApproval
+-- P0027. A valid positive decision, an outstanding first issue and
+-- the same relevant environmental approval throughout. An extension
+-- here means a valid grant covering the interval, not a pending request.
+structure Record where
+  missedStep : Bool
+  coveredByExtension : Bool
+  revoked : Bool
+  issueDue : Bool
+
+def ended (f : Record) :=
+  (f.missedStep && !f.coveredByExtension) || f.revoked
+
+def issue (f : Record) (survives : Bool) : Decision :=
+  ⟨f.issueDue && (survives || !ended f), ended f⟩
+
+theorem boundary (f : Record) (survives : Bool) :
+    (¬ ∃ sign, compliant (issue f survives) sign = true) ↔
+    f.issueDue = true ∧ survives = true ∧
+      ((f.missedStep = true ∧ f.coveredByExtension = false) ∨ f.revoked = true) := by
+  rw [← criterion]
+  have h : conflict (issue f survives) = (f.issueDue && survives && ended f) := by
+    cases e : ended f <;> simp [conflict, issue, e]
+  rw [h]
+  simp [ended, and_assoc]
+
+theorem restored (due s : Bool) :
+    conflict (issue ⟨true,true,false,due⟩ s) = false := by
+  simp [conflict, issue, ended]
+
+theorem revocationIsSeparate :
+    conflict (issue ⟨true,true,true,true⟩ true) = true ∧
+    conflict (issue ⟨true,true,true,true⟩ false) = false := by decide
+
+-- s 94(4). Integer weeks after the original end. Only test the
+-- outer limit. Timely power to extend does not entail an extension.
+def inWindow (weeks : Nat) := decide (weeks ≤ 12)
+theorem outerLimit : inWindow 12 = true ∧ inWindow 13 = false := by decide
+end Audit.StrategicApproval
+
+namespace Audit.InterimOrder
+-- P0031/P0032. Fix satisfaction of s 16(a) and (b), a prepared
+-- practically deliverable plan and the relevant s 38 or s 44 assessment.
+-- Exclude competing grounds and other statutory routes. Distinguish
+-- assent to agency implementation from assent to custodial implementation.
+structure Facts where
+  agency : Bool
+  prisoner : Bool
+  corrections : Bool
+
+def custody (f : Facts) := !f.prisoner || f.corrections
+def assent (f : Facts) := f.agency && custody f
+
+inductive Capability where | practical | agencyOnly | allRequired
+
+def capable (f : Facts) : Capability → Bool
+  | .practical => true
+  | .agencyOnly => f.agency
+  | .allRequired => assent f
+
+-- In this restricted fact pattern the release limb requires failure of
+-- the community criteria. Section 45(2) always constrains actual entry.
+def hasListedOutcome (f : Facts) (meaning : Capability) :=
+  !capable f meaning || (capable f meaning && assent f)
+
+theorem custodyGap (f : Facts) :
+    hasListedOutcome f .agencyOnly = false ↔
+      f.agency = true ∧ f.prisoner = true ∧ f.corrections = false := by
+  simp [hasListedOutcome, capable, assent, custody]
+  <;> grind
+
+theorem noGap (f : Facts) : hasListedOutcome f .allRequired = true := by
+  cases a : assent f <;> simp [hasListedOutcome, capable, a]
+
+theorem agencyAlone :
+    let f : Facts := ⟨true,true,false⟩
+    hasListedOutcome f .agencyOnly = false ∧ hasListedOutcome f .allRequired = true := by
+  decide
+end Audit.InterimOrder
+
+namespace Audit.ReleaseNotice
+-- Additional comparison T1 from P0032. Non-prisoner, s 44(2)(d) release,
+-- risk opinion within s 44(4), no earlier effective notice, no separate
+-- authority to hold past the cap. Ignore any stricter prompt-release duty:
+-- impossibility even with this relaxation also excludes earlier release.
+-- Time units are elapsed hours. 'first' is the earliest possible effective
+-- notification, not necessarily the first time staff considered release.
+def schedule (first cap : Nat) : Prop :=
+  ∃ notify release : Nat, first ≤ notify ∧ notify + 12 ≤ release ∧ release ≤ cap
+
+theorem exactWindow (first cap : Nat) :
+    schedule first cap ↔ first + 12 ≤ cap := by
+  constructor
+  · rintro ⟨notify, release, a, b, c⟩
+    omega
+  · exact fun h => ⟨first, first + 12, Nat.le_refl _, Nat.le_refl _, h⟩
+
+theorem cutoff (first : Nat) : ¬ schedule first 72 ↔ 60 < first := by
+  rw [exactWindow]
+  omega
+
+theorem noTimeEvenWithPromptNotice (first cap : Nat) (late : cap < first + 12) :
+    ¬ schedule first cap := by rw [exactWindow]; omega
+
+theorem witness :
+    schedule 60 72 ∧ ¬ schedule 61 72 ∧ schedule 61 73 := by
+  simp only [exactWindow]
+  decide
+
+-- Keep the risk and release predicates separate. An independent
+-- restriction on extension cannot be overridden by the notice duty.
+theorem noExtraAuthority (first endOfAuthority : Nat)
+    (h : endOfAuthority < first + 12) :
+    ¬ ∃ release, first + 12 ≤ release ∧ release ≤ endOfAuthority := by
+  rintro ⟨_,a,b⟩
+  omega
+end Audit.ReleaseNotice
