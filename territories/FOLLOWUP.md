@@ -159,3 +159,5 @@ We revisited 31 groups where the initial words concealed the actual remedy, fact
 - **G808** · The [Equal Opportunity Act 2010](https://www.legislation.vic.gov.au/in-force/acts/equal-opportunity-act-2010/032) has five matched fields in ss 44, 50, 52, 53 and 71 and three possible grounds under ss 79, 82B and 85. Section 13 recognises applicable exceptions and assigns the burden to the person relying on them. `VicEquality` tests each field and ground assuming proof of applicability. It does not establish that a particular exception succeeds.
 
 For comparison, G174 concerns temporary council administration under [Local Government Act 2020 s 232](https://www.legislation.vic.gov.au/in-force/acts/local-government-act-2020/027). The restriction in s 238 targets specified s 235 restructuring actions. G283's caveat, planning and sublease entries are distinct from a memorial of surrender of a mortgaged lease.
+
+See the [individual pair assessments](PAIRS.md) for the next stage of review.

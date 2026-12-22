@@ -37,7 +37,7 @@ Run `sh verify.sh` here with Lean 4.35.0 and Python 3.10 or later. The checks re
 | [Permissions](proofs/Permissions.lean) | Separates power from obligation and tests historical publication rules |
 | [Procedure](proofs/Procedure.lean) | Tests procedural timing and the scope of orders |
 
-The eight model files contain 139 theorems. The scanner checks completeness relative to supplied keys and tests. Extracting those keys and interpreting legal language are separate tasks.
+The eight original and follow-up model files contain 139 theorems. See also the [individual pair assessments](PAIRS.md). The scanner checks completeness relative to supplied keys and tests. Extracting those keys and interpreting legal language are separate tasks.
 
 ## Snapshot coverage
 

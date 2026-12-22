@@ -4,6 +4,7 @@ cd "$(dirname "$0")"
 lean --version
 python3 src/verify.py
 python3 src/followup.py
+python3 src/pair_audit.py
 lean proofs/Scope.lean
 lean proofs/Controls.lean
 build=$(mktemp -d)
@@ -15,4 +16,5 @@ lean proofs/Within.lean
 lean proofs/CrossDocuments.lean
 lean proofs/Permissions.lean
 lean proofs/Procedure.lean
+lean proofs/PairScope.lean
 lean --run proofs/Scan.lean
