@@ -2,6 +2,8 @@
 
 Review of 22 December 2026 · [Evidence register](data/field_evidence.tsv) · [Lean proofs](proofs/FieldEvidence.lean) · [Legal background](AUTHORITIES.md)
 
+**No verified unavoidable conflict in the 23 entries reviewed.** The strongest NT evidence concerns the limits of a detention power. The public accounts do not establish a matching police warning. The [ACT returns](#e1--act-declaration-votes) lack individual roll histories. The [Victorian reports](#v1--victorian-annual-audit-reports) permit a workable timetable. These are nine NT episodes, six election returns and eight annual reports. They are not 23 judicial decisions.
+
 A missed deadline shows what happened. To establish impossibility, reconstruct the alternatives open **before** the missed step. Check the law on the incident date, the decision-maker, the statutory route and all lawful ways of satisfying the same obligations. A timing failure, a duty excused by law and an unavoidable unexcused conflict are three different findings.
 
 The Lean test `FieldEvidence.established` requires a nonempty set of histories consistent with the evidence. A claim must hold on every such history. One possible lawful alternative defeats the inference. A gap in a public report is left open. The proofs check the implications of the readings and the transcribed facts, without authenticating the facts or deciding disputed law.
@@ -42,7 +44,7 @@ The [NT Health issues paper, §6.9, pp 39–40](https://digitallibrary.health.nt
 
 * [Two visitor case studies](https://cvp.nt.gov.au/our-programs/mental-health/case-studies/timely-review-of-involuntary-admission) distinguish a missed Wednesday referral followed by 48 hours beyond expiry from a late s 42 examination that led to an apology. The latter is undated. The site's 72-hour description cannot establish either the applicable edition or a warning time.
 * The events examined in [A0011/2018](https://justice.nt.gov.au/__data/assets/pdf_file/0004/735403/A00112018-Jordan-Allen.pdf#page=10) and [A0066/2017](https://agd.nt.gov.au/media/docs/inquest-finding-pubications/2019/A00662017-Linden-Kunoth.pdf#page=9) involved leave. [D0160/2020](https://agd.nt.gov.au/media/docs/inquest-finding-pubications/2022/D01602020-Reginald-Roy.pdf#page=4) records voluntary status before discharge. None supplies the specified release event.
-* I searched indexed passages of visitor reports for 2001–02 through 2025–26, excluding the inaccessible 2023–24 PDF, and searched published inquests, tribunal material and judgments for s 44(4), police notice, mental disturbance, discharge and delay. No matching warning episode was established. The search cannot cover confidential clinical notes, police logs or all unreported decisions.
+* I searched indexed passages of [visitor reports](https://cvp.nt.gov.au/resources/publications) for 2001–02 through 2025–26, including [2023–24](https://cvp.nt.gov.au/resources/publications/annual-reports/cvp-annual-report-2023-2024.pdf), and searched published inquests, tribunal material and judgments for s 44(4), police notice, mental disturbance, discharge and delay. No matching warning episode was established. The search cannot cover confidential clinical notes, police logs or all unreported decisions.
 
 ### The closest records involving a threat and a precise duration
 

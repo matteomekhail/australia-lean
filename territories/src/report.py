@@ -269,6 +269,20 @@ for row in authorities:
     name = row["model"]
     row["proof"] = f"{modules[name]}#L{locations[name]}"
 
+evidence = rows("data/field_evidence.tsv", "\t")
+expected = {
+    f"{area}{i:02d}": test
+    for area, test, count in (("NT", "T1", 9), ("ACT", "E1", 6), ("VIC", "V1", 8))
+    for i in range(1, count + 1)
+}
+assert len(evidence) == len(expected)
+assert {r["id"]: r["test"] for r in evidence} == expected
+for item in evidence:
+    assert all(item.values()) and item["url"].startswith("https://")
+    name = item["model"]
+    assert modules[name] == "FieldEvidence.lean"
+    item["proof"] = f"{modules[name]}#L{locations[name]}"
+
 payload = [
     areas,
     new_cases + rows("results/cases.csv"),
@@ -278,6 +292,7 @@ payload = [
     pairs,
     topics,
     authorities,
+    evidence,
 ]
 encoded = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace(
     "<", "\\u003c"

@@ -1,6 +1,6 @@
 # Australia in Lean 4
 
-**[Public records and timing tests](territories/FIELDWORK.md)** trace the NT police-warning question to dated records. A June 2012 review fell outside the section 42 detention window but within the general Tribunal review period. The record does not establish a police-warning conflict.
+**[Public records and timing tests](territories/FIELDWORK.md)** examine nine NT episodes, six ACT elections and eight Victorian audit reports. No record establishes an unavoidable breach. A 2012 review exceeded the detention time available under NT section 42 alone, yet fell within the general Tribunal review period. [Explore the evidence](territories/Report.html#evidence) or [check the 35 new theorems](territories/proofs/FieldEvidence.lean).
 
 This project searches Australian legislation for duties that may conflict. It uses Python to identify passages for review and Lean 4 to check what follows from specific interpretations of those passages.
 
