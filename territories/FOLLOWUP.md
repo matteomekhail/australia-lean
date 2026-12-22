@@ -1,5 +1,7 @@
 # Second review of the 599 groups
 
+For the later treatment of each pair, see [individual assessments after exceptions and priority](PAIRS.md). No unconditional contradiction was established in the 2,458 pairs. The conditional cases below preserve the hypotheses that prompted further review.
+
 The review identified **ten additional conditional conflicts** across Victoria (six), the Northern Territory (two), the Australian Capital Territory (one) and Norfolk Island (one). Together with the [original six](README.md#six-initial-questions-for-legal-review), the [interactive report](Report.html) now presents 16 scenarios. Five new modules add 74 Lean theorems, including controls and alternative readings.
 
 | Group | Area | Question | Lean namespace under `Audit` |

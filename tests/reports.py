@@ -76,7 +76,27 @@ def territories(page):
     page.click("#body button[data-pairs]")
     assert page.text_content("#count") == "1–2 of 2"
     assert "Building Regulations" in page.text_content("#body")
-    page.select_option("#finding", "")
+    assert page.is_hidden("#finding") and page.is_visible("#result")
+    page.click("#openQuestions")
+    assert page.text_content("#count") == "1–6 of 6"
+    assert page.locator("#body b").all_text_contents() == [
+        "P0027", "P0031", "P0032", "P0234", "P0347", "P1927"
+    ]
+    page.fill("#search", "P0031")
+    assert page.text_content("#count") == "1–1 of 1"
+    pair = page.text_content("#body")
+    assert "s 38(2)(c)" in pair and "s 45(2)" in pair and "capable plan" in pair
+    assert page.locator("#body a").count() == 2
+    for width in (375, 1280):
+        page.set_viewport_size({"width": width, "height": 850})
+        assert page.locator(".scroller").evaluate("el => el.scrollWidth <= el.clientWidth")
+    page.fill("#search", "")
+    page.select_option("#result", "signal")
+    assert page.text_content("#count") == "1–4 of 4"
+    page.click("#openPairs")
+    assert page.text_content("#count") == "1–10 of 2,458"
+    page.fill("#search", "P2458")
+    assert page.text_content("#count") == "1–1 of 1"
     page.fill("#search", "G458")
     assert page.text_content("#count") == "1–10 of 492"
     assert "s 873" in page.text_content("#body")
