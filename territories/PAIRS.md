@@ -107,3 +107,13 @@ The second test assumes **no import by procedure**. Consider one validly challen
 If one paper legally falls under both provisions and both commands bind without qualification, no compliant admission decision remains. Treating the grounds as alternative legal routes avoids the conflict. Giving priority to residence evidence requires exclusion in the example, while giving priority to the successful challenge requires admission. Neither legal attribution nor priority is proved. The [2024 election report, p 16](https://www.elections.act.gov.au/__data/assets/pdf_file/0008/2557367/2024-ATSIEB-Election-Report.pdf#page=16) supplies aggregate figures and does not establish this combination of facts.
 
 Source coordinates in a-2008-12 include lines 669–684, 691–712, 1025–1035 and 1036–1038. Read them with a-1992-71 lines 1426–1442 and 3951–3988. The test changes the analysis of one existing pair. It adds no new pair to the count.
+
+## P0298 and P0334 · Sign application and a defence
+
+[Victoria](https://www.legislation.vic.gov.au/in-force/statutory-rules/road-safety-road-rules-2017/027) and the [ACT](https://www.legislation.act.gov.au/sl/2017-43/) are compared separately. [SignEffect](proofs/PairPowers.lean) refines the earlier [TurnSigns](proofs/Within.lean) test for rr 88(1) and 91(1). It addresses one movement at an intersection where both commands would otherwise concern the same driver. A lane-specific sign under r 88(2) is a different case.
+
+* Apply rr 318–320 to each sign. Check the location, substantial compliance after presumptions, and the limits indicated for days, times, circumstances and vehicles. A specified weekday does not ordinarily include a public holiday at that place unless indicated. Disjoint operating conditions remove the overlap.
+* Apply rr 339–340. A sign facing the driver may be positioned for another lane. Check any independent ground of application. Express exclusion under r 339(2) prevails over other grounds in the division under (3).
+* If both signs remain effective, a qualifying direction under r 304(1) must be obeyed. Subrule (2) provides a defence for obedience. In the model the direction settles the turn and the person complies with it. The proof distinguishes the availability of that defence from compliance with both signs. It does not decide liability, the validity of a specific sign or the availability of other defences.
+
+The register supplies neither an installation nor the operative facts for a particular movement. These remain conditional tests. Extract lines in Victoria include 1510, 1550, 5495–5501, 6359–6389 and 6613–6634. ACT lines include 881, 896, 3953–3955, 4204–4229 and 4384–4400.
