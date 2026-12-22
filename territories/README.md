@@ -50,7 +50,7 @@ Run `sh verify.sh` here with Lean 4.35.0 and Python 3.10 or later. The checks re
 | [AuthorityReview](proofs/AuthorityReview.lean) | Tests updated statutory conditions and release timing in the [authority review](AUTHORITIES.md) |
 | [FieldEvidence](proofs/FieldEvidence.lean) | Tests what incomplete records establish about release and review deadlines |
 
-The 15 model files contain 259 theorems, including 53 added in the [individual pair review](PAIRS.md). The scanner checks completeness relative to supplied keys and tests. Extracting those keys and interpreting legal language are separate tasks.
+The 15 model files contain 267 theorems, including 53 added in the [individual pair review](PAIRS.md). The scanner checks completeness relative to supplied keys and tests. Extracting those keys and interpreting legal language are separate tasks.
 
 ## Snapshot coverage
 
