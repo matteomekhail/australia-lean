@@ -2,6 +2,24 @@
 
 Review date 22 December 2026. The [original pair register](PAIRS.md) preserves the historical screening decisions. This supplement tests the six open pairs and three further comparisons against the most recent texts I could identify. A register entry shows the version located, not a guarantee that all later amendments, commencements, instruments or decisions have been indexed.
 
+## Results at a glance
+
+**None of the nine original comparisons was established to require an unavoidable breach.** The [assessment table](data/authority_review.tsv) and [interactive report](Report.html) keep the six original questions, three Land Council routes and three additional tests distinct. The initial 2,458-pair register is unchanged.
+
+| Reference | What survives | What prevents a stronger conclusion |
+|---|---|---|
+| P0027 | Possible delay after a valid decision | Continuing authority at issue and retrospective extension |
+| P0031 | An outcome gap under a practical-only plan test | Legal implementability may require agency agreement |
+| P0032 | A custodial gap even with agency agreement | Commissioner agreement, continuation grounds and discharge rules |
+| P0234 | A content problem if every permissible form fails | No fixed completion date established for a discretionary s 56 report |
+| P0347 | Two independent grounds for issuing one declaration | Independent requirements can operate at different stages |
+| P1927 | A disputed boundary for supplying a transcript | Statutory access conditions, document type and court orders |
+| M1 | A separate contract approval issue | A miner's time limit is distinct from a Council deadline |
+| M2 | Approval of a covered contractual variation | Its own terms and amount must be established |
+| M3 | Discretionary substitution can leave the agreement outstanding | No matching factual record or unconditional duty established |
+
+**Additional comparisons.** T1 proves a release-warning timetable can fail even after the order prohibition takes priority. Whether the impossible timing is excused remains open. V1 tests a mandatory annual report where no lawful agreed response is available. E1 tests the scrutiny instruction without a challenge or dual status. Neither example establishes a breach in an actual report or election.
+
 ## What counts as a surviving contradiction
 
 For one person, act, subject and time, both commands must operate after their conditions, exceptions and applicable priority rules. To call the conflict established, there must be support for the joint facts and for the continued force of **both** commands. A hypothetical example in Lean proves what follows on those inputs. It cannot prove those legal or factual inputs.

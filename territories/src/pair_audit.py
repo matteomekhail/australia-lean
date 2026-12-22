@@ -54,6 +54,19 @@ def check():
     for link in links:
         assert link["pair"] in expected and link["model"] in models
         assert link["relation"] in {"model", "referenced duty", "additional comparison"}
+    authorities = read("data/authority_review.tsv", "\t")
+    ids = {r["pair"] for r in reviewed if r["result"] == "unresolved"}
+    ids.update({"M1", "M2", "M3", "T1", "V1", "E1"})
+    assert len(authorities) == len(ids) and {r["id"] for r in authorities} == ids
+    for review in authorities:
+        assert review["model"] in models
+        assert all(v and v.strip() == v for v in review.values())
+        assert all(review[k].startswith("https://") for k in ("source", "judgment"))
+        if review["id"].startswith("P"):
+            assert any(
+                link["pair"] == review["id"] and link["model"] == review["model"]
+                for link in links
+            )
     mapped = {link["pair"] for link in links if link["relation"] == "model"}
     assert all(
         r["pair"] in mapped

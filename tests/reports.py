@@ -43,6 +43,36 @@ def national(page):
 def territories(page):
     open_report(page, "territories")
     assert page.locator("#regions details").count() == 11
+    for index, expected in enumerate(
+        (
+            ["P0027", "P0031", "P0032", "P0234", "P0347", "P1927"],
+            ["M1", "M2", "M3"],
+            ["T1", "V1", "E1"],
+        )
+    ):
+        page.locator("#reviewModes button").nth(index).click()
+        assert page.locator("#authorityRows .chip").all_text_contents() == expected
+        for card in page.locator("#authorityRows details").all():
+            card.locator("summary").click()
+            assert card.locator("a[href^='https://']").count() == 3
+            assert card.locator("a[href*='.lean#L']").count() == 1
+        for width in (375, 1280):
+            page.set_viewport_size({"width": width, "height": 850})
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    for first, delay, excuse, finding in [
+        (60, 0, False, "It fits"),
+        (61, 0, False, "No schedule"),
+        (61, 0, True, "is excused"),
+        (59, 2, True, "was missed"),
+        (65, 1, True, "left open"),
+        (72, 0, True, "is excused"),
+    ]:
+        page.fill("#firstHour", str(first))
+        page.fill("#waitHours", str(delay))
+        page.set_checked("#allowExcuse", excuse)
+        reply = page.text_content("#noticeResult")
+        assert f"hour {first + delay + 12}." in reply and finding in reply, reply
+    page.locator("#reviewModes button").first.click()
     for index, count in enumerate((16, 8, 4, 2, 2)):
         page.locator("#filters button").nth(index).click()
         assert page.locator("#cards details").count() == count

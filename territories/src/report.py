@@ -264,6 +264,11 @@ assert (
     == len({row["group"] for row in new_cases})
     == sum(g.get("finding") == "conditional" for g in groups)
 )
+authorities = rows("data/authority_review.tsv", "\t")
+for row in authorities:
+    name = row["model"]
+    row["proof"] = f"{modules[name]}#L{locations[name]}"
+
 payload = [
     areas,
     new_cases + rows("results/cases.csv"),
@@ -272,6 +277,7 @@ payload = [
     groups,
     pairs,
     topics,
+    authorities,
 ]
 encoded = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace(
     "<", "\\u003c"
